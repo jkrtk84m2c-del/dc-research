@@ -1,0 +1,93 @@
+{
+  "site_id": "8",
+  "swis": "01-AA-0010",
+  "facility_name": "Vasco Road Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Republic Services Vasco Road, LLC (Republic Services)",
+  "owner": "Republic Services Vasco Road, LLC",
+  "public_private": "Private",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 2,
+    "commercial_timing": 1,
+    "technical_relevance": 3
+  },
+  "strongest_signal": "Water Board tentative WDR (June 2022) documents future lined cells DU-13B (3.86 ac) and DU-13C (14 ac), each requiring a Subtitle D LCRS, plus a proposed 145-ft vertical expansion (closure 2031 -> 2051); five LCRS sumps already pumped daily by automatic pumps and condensate (~199 GPD) collected in sump SV-1. Construction timing of DU-13B/13C and current status not verified; no current pumping problem or procurement found.",
+  "watch_trigger": "Construction/CQA notice or Water Board report for DU-13C (14-acre lined cell with LCRS); final adopted Vasco Road WDR or WDR amendment for the refuse volume increase; any BAAQMD NOV or 8-34 well/temperature item at Plant 5095; GCCS expansion into the vertical-expansion lifts (DU-14 to DU-16).",
+  "review_date": "2027-03-01",
+  "searches": [
+    {
+      "query": "Statewide feeds ca/feeds/*.json for Vasco Road",
+      "result": "nothing"
+    },
+    {
+      "query": "Vasco Road Landfill Livermore closure expansion remaining capacity Republic Services",
+      "result": "useful"
+    },
+    {
+      "query": "BAAQMD Vasco Road Landfill Title V permit plant 2066 gas collection wells",
+      "result": "useful"
+    },
+    {
+      "query": "Vasco Road Landfill refuse volume increase approved Alameda County 2022 2023 2024 DU-13B DU-13C liner construction",
+      "result": "useful"
+    },
+    {
+      "query": "\"Vasco Road\" landfill BAAQMD notice of violation / 8-34 / temperature / higher operating value 2024-2026",
+      "result": "nothing"
+    },
+    {
+      "query": "curl BAAQMD 2025 Republic Services settlement page (check if Vasco Road)",
+      "result": "nothing"
+    },
+    {
+      "query": "curl CalRecycle public notice 4985 (revised SWFP Vasco Road, 2023)",
+      "result": "blocked"
+    },
+    {
+      "query": "Vasco Road Landfill 2025 2026 gas collection expansion OR RNG OR new cell OR leachate Republic Services Livermore",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Vasco Road Landfill\" Order R2-2022 waste discharge requirements adopted",
+      "result": "nothing"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/june/VascoRoad/Tentative_Order.pdf",
+      "title": "SF Bay RWQCB Tentative Order - Updated Waste Discharge Requirements, Vasco Road Landfill (agenda item 5C)",
+      "date": "2022-06-08"
+    },
+    {
+      "url": "https://www.baaqmd.gov/News-and-Events/Page-Resources/2025-News/102825-Republic-Services-Settlement",
+      "title": "BAAQMD: Air District fines Republic Services $159,000 for landfill gas violations (Sonoma Central Landfill - not Vasco Road)",
+      "date": "2025-10-28"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Vasco Road Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Republic Services Vasco Road, LLC (Republic Services)",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2022-06-08",
+      "summary": "Water Board tentative WDR lists future lined cells DU-13B (3.86 ac) and DU-13C (14 ac) with required LCRS, and a proposed vertical expansion extending closure from 2031 to 2051. Existing five LCRS sumps use automatic pumps; condensate collects in sump SV-1. Construction timing and current status not verified.",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/june/VascoRoad/Tentative_Order.pdf",
+      "source_date": "2022-06-08",
+      "evidence_grade": "A",
+      "facts": "DOCUMENTED (RWQCB Tentative Order, 2022-06-08): Operator Republic Services Vasco Road, LLC. DU-13A completed 2019 and was the active cell; once full, disposal moves to 3.86-acre DU-13B, then 14-acre DU-13C (Finding 39); future units must meet containment/LCRS spec B.20. Vertical refuse volume increase proposed: +145 ft, +7,237,100 cy, closure 2031 -> 2051; Water Board had not yet approved it (Finding 42). Lined-area leachate collected in five LCRS sumps (SV-1, -2, -3, -4, -6) and removed daily by automatically controlled pumps; peak Oct 2020-Sep 2021 SV-6 2,045 GPD, SV-2 1,908 GPD (Finding 55); stored in five 10,000-gal tanks and recirculated. GCTB at toe has a submersible pump feeding a 16,000-gal tank; WST inflow avg 7,908 GPD Q3 2021. Underdrains pumped to tanks (UN-4 avg 9,287 GPD). LFG condensate collected in SV-1, avg 199 GPD Q3 2021. GCCS regulated by BAAQMD (PTO Plant 5095, 2021-03-05); ~4 MW LFGTE plant run by an independent company.",
+      "inferences": "INFERENCE: At ~2-3 years per disposal unit, DU-13B may already be built and DU-13C (14 ac, new LCRS sump) could be in design or construction 2025-2028 - unverified. Search excerpts indicate Alameda County Planning Commission approved the refuse volume increase (Res. 2022-05, 2022-06-06) and a revised SWFP was noticed 2023-04-07; these documents were not opened. Whether the tentative WDR was adopted as written is not verified. The DU-14 to DU-16 vertical lifts would need GCCS extension over time, with possible condensate scope - unknown. No current pump problem, liquid-loaded wells or procurement found.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from SF Bay RWQCB (GeoTracker / file review) the adopted Vasco Road WDR and the latest construction/CQA report or design submittal for DU-13B/DU-13C to see whether a new LCRS sump and pump are being specified, and when."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21: Downgraded from possible Tier 2 - the LCRS sump pumps are routine existing equipment, not a documented problem or replacement, and condensate existence (199 GPD) is not a pumping requirement. The DU-13B/13C cell sequence comes from a 2022 tentative order; I did not assume it was funded, scheduled or not already built (temporal safeguard: status unknown). County approval of the vertical expansion is from search excerpts only, so it stays in inferences. Checked that the BAAQMD 2025 Republic fine was Sonoma Central, not Vasco Road, and excluded it. No elevated-temperature or HOV item found (consistent with statewide feed). Timing scored 1 (no identifiable buying event). Tier 3 kept only because a permit document names specific future lined cells requiring LCRS; no Lorentz fit claimed.",
+  "limitations": "www2.calrecycle.ca.gov refused (proxy 403) - revised SWFP notice not read. WebFetch could not resolve www.baaqmd.gov (curl worked). Adopted WDR, BAAQMD Plant 5095 Title V/permit file and NOV list not reviewed directly.",
+  "checked_date": "2026-12-02"
+}

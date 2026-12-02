@@ -1,0 +1,36 @@
+{
+  "site_id": "7",
+  "swis": "01-AA-0009",
+  "facility_name": "Altamont Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Waste Management of Alameda County, Inc. (subsidiary of Waste Management, Inc.)",
+  "owner": "Waste Management of Alameda County, Inc.",
+  "public_private": "Private",
+  "disposition": "SCREENED - NO CURRENT PRIORITY SIGNAL",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 0, "commercial_timing": 0, "technical_relevance": 0},
+  "strongest_signal": "No current liquid-management signal. Strongest related items are regulatory: EPA R9 settlement 4/29/2026 ($215,000) for venting treated landfill gas from storage tanks at the LFG treatment plant, 2019-2023 (gas-plant issue, not wellfield/liquids; verified on epa.gov); CARB LMR settlement 1/2026 ($33,000) for surface methane exceedances at 11 locations (CARB page not reachable; feed/search text only).",
+  "watch_trigger": "Any new Central Valley Water Board WDR/tentative order or CEQA/CalRecycle permit notice for Altamont Fill Area 2 next phase (new lined cell = LCRS sumps/riser pumps); BAAQMD or EPA action on wellhead temperature, liquids or wellfield (e.g., CARB LMR wellhead monitoring that takes effect 1/1/2027); closure or status of CDO R5-2021-0020 items (solidification basins, leachate storage capacity at compost facility).",
+  "review_date": "2027-04-05",
+  "searches": [
+    {"query": "FETCH https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations (WebFetch failed DNS; curl succeeded)", "result": "useful"},
+    {"query": "FETCH https://ww2.arb.ca.gov/waste-management-alameda-county-inc-settlement (WebFetch DNS fail; curl returned CARB rate-limit error page)", "result": "blocked"},
+    {"query": "Altamont Landfill Livermore landfill gas wells liquids OR leachate OR temperature BAAQMD 2025 2026", "result": "nothing"},
+    {"query": "Altamont Landfill expansion new cell OR Fill Area 2 OR leachate Alameda County 2025 2026", "result": "useful"},
+    {"query": "Altamont Landfill BAAQMD Plant 2066 / A2066 Title V permit renewal OR violation OR notice of violation 2024-2026", "result": "nothing"},
+    {"query": "Altamont Landfill R5-2021-0020 OR solidification OR Fill Area 2 Phase 2 leachate 2025 2026 Central Valley Water Board", "result": "nothing"},
+    {"query": "Altamont landfill LNG RNG plant Waste Management Livermore 2025 2026 upgrade OR expansion OR gas collection", "result": "useful"},
+    {"query": "FETCH https://www.mitchellwilliamslaw.com/air-enforcement-us-environmental-protection-agency-and-livermore-california-landfill-operator-enter-into-consent-agreement (proxy 403)", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations", "title": "EPA Takes Action Against Two Northern California Landfills for Clean Air Act Violations", "date": "2026-04-29"},
+    {"url": "https://www.waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/alameda/r5-2024-0018_wdr.pdf", "title": "WDR Order R5-2024-0018, Altamont Solidification Facility (Central Valley Water Board)", "date": "2024-04-19"}
+  ],
+  "signals": [],
+  "contacts": [],
+  "audit": "Section 21 audit: (1) EPA $215K settlement (verified on epa.gov, 4/29/2026): violation was venting treated LFG from storage tanks at the gas treatment plant 2019-2023; gas now routed to the flare. Not treated as a wellfield, condensate-pumping or liquids signal; no equipment opportunity identified. A law-firm summary (search text only, grade C) says the LNG plant (High Mountain Fuels, ~2010-6/2023) was taken out of service and removed, so no current RNG/LNG-plant condensate opportunity is assumed; WM's undated web page still describes LNG - conflict unresolved. (2) CARB $33K LMR settlement (1/2026, 11 surface exceedance locations): CARB page could not be opened (rate-limited), so kept as feed/search evidence only; surface exceedances are a regulatory condition, not proof of liquid-loaded wells - not promoted to a signal. (3) BAAQMD: only 2004-2008 archived Title V documents found (incl. a 2008 alternative 145F wellhead temperature limit for some wells); elevated temperature is NOT liquid loading and the record is 18 years old - ignored for scoring. No 2024-2026 BAAQMD NOV/abatement for Altamont found (Newby Island's 2026 abatement order is a different site). (4) Leachate/expansion: WDR R5-2024-0018 (read) permits new concrete-lined Class II solidification basins with LCRS and leachate storage tanks (15,000 gal and 500 gal) under CDO R5-2021-0020; construction/completion status not found and the scope is small - not treated as an upcoming pump specification. CDO R5-2021-0020 also cites Fill Area 2 Phase 2 construction and leachate storage capacity at the compost facility (search text only); no 2025-2026 design, bid or new-cell order for FA2 found. (5) Considered Tier 3 on size (Bay Area's largest active landfill) plus regulatory activity, but rejected it: no documented liquid condition and no defined project; ranking a large site on weak evidence is what s.21 warns against. Result: SCREENED - NO CURRENT PRIORITY SIGNAL, with a watch trigger and quarterly re-check. No LORENTZ technical fit declared. No signal rows written (no-signal site).",
+  "limitations": "Hosts that refused: www.epa.gov and ww2.arb.ca.gov via WebFetch (DNS not resolved; epa.gov then succeeded with curl); ww2.arb.ca.gov via curl returned a CARB rate-limit page (CARB settlement not read); www.mitchellwilliamslaw.com (proxy 403). BAAQMD current permit/enforcement records not found by search (only 2004-2008 web-archive copies); BAAQMD permit database not browsed directly. CDO R5-2021-0020 and ALRRF WDR R5-2016-0042-01 not opened (budget). Absence in search is not proof of absence.",
+  "checked_date": "2026-12-02"
+}
