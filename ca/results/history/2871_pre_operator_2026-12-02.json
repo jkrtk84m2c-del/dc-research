@@ -1,0 +1,72 @@
+{
+  "site_id": "2871",
+  "swis": "37-AA-0023",
+  "facility_name": "Sycamore Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Sycamore Landfill, Inc. (Republic Services subsidiary)",
+  "owner": "Sycamore Landfill, Inc. (Republic Services)",
+  "public_private": "Private",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 2},
+  "strongest_signal": "Expansion permitting is active: CalRecycle concurred in a revised SWFP (NOD 11/25/2025; 5,000 to 7,500 tpd), and SDAPCD issued a preliminary decision (April 2026, per search excerpt) on ATC NSR 008534 raising permitted waste capacity by about 95.5 million cubic yards, with a new flare in the application. The 2018 WDR (R9-2018-0069) requires every new lined cell to have an LCRS draining to downgradient leachate sumps that are pumped. No current evidence of watered-in gas wells, pump problems or a defined cell/GCCS bid.",
+  "watch_trigger": "SDAPCD final ATC for NSR 008534 and any new-well or flare construction; the Design Report for the next Sycamore cell/phase submitted to the San Diego Water Board (LCRS sump and pump design); any Republic GCCS-expansion or dewatering bid; an EPA R9 HOV request or SDAPCD semi-annual report citing liquid-impacted wells.",
+  "review_date": "2027-04-01",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Sycamore / 37-AA-0023", "result": "nothing"},
+    {"query": "Sycamore Landfill San Diego APCD landfill gas wells liquid watered-in 2026", "result": "useful"},
+    {"query": "Sycamore Landfill Santee expansion new cell 2026 Republic Services", "result": "useful"},
+    {"query": "curl/WebFetch www.sdapcd.org NSR 008534 Evaluation / Draft ATC / Public Notice PDFs", "result": "blocked"},
+    {"query": "\"Sycamore Landfill\" NSR 008534 evaluation flare gas collection wells condensate leachate", "result": "useful"},
+    {"query": "\"Sycamore Landfill\" San Diego Water Board order leachate collection 2025 OR 2026", "result": "nothing"},
+    {"query": "San Diego Water Board 2026 EO reports (Apr item 6, Jun item 4, Sep item 7, Nov item 7) grep Sycamore", "result": "nothing"},
+    {"query": "\"Sycamore\" landfill Santee higher operating value OR temperature exceedance OR liquid EPA Region 9", "result": "nothing"},
+    {"query": "Sycamore Landfill master development plan expansion 2026 Santee CEQA / managers", "result": "useful"},
+    {"query": "WebFetch ceqanet.lci.ca.gov/Project/2003041057 (DNS refused); curl ceqanet.lci.ca.gov/2003041057/12 succeeded", "result": "useful"}
+  ],
+  "documents_read": [
+    {"url": "https://ceqanet.lci.ca.gov/2003041057/12", "title": "NOD - Concurrence in the issuance of a Revised SWFP for the Sycamore Landfill, SWIS 37-AA-0023 (CalRecycle as responsible agency)", "date": "2025-11-25"},
+    {"url": "https://www.waterboards.ca.gov/sandiego/board_decisions/adopted_orders/2018/R9-2018-0069.pdf", "title": "San Diego Water Board Order R9-2018-0069, WDRs for Sycamore Landfill", "date": "2018-12-12"},
+    {"url": "https://www.waterboards.ca.gov/sandiego/board_info/agendas/2026/september/item7/item7_eosr.pdf", "title": "San Diego Water Board Executive Officer Summary Report, Sept 2026 (no Sycamore mention; Apr, Jun and Nov 2026 EO reports also checked, no mention)", "date": "2026-09"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Sycamore Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Sycamore Landfill, Inc. (Republic Services)",
+      "signal_type": "Permit action",
+      "event_date": "2026-04",
+      "summary": "SDAPCD application APCD2024-APP-008534 (NSR 008534): preliminary decision (April 2026, per search excerpt) to approve an Authority to Construct modifying Sycamore's permit to raise permitted waste capacity by about 95.5 million cubic yards; the application includes an added flare. The draft conditions include 62.8 C (145 F) interior wellhead temperature limits. Final ATC issuance not verified.",
+      "source_url": "https://www.sdapcd.org/content/dam/sdapcd/documents/permits/public-notices/Sycamore-Landfill-NSR-008534-Evaluation.pdf",
+      "source_date": "2026-04",
+      "evidence_grade": "B",
+      "facts": "[DOCUMENTED SIGNAL, kept at grade B: official SDAPCD document but NOT opened because www.sdapcd.org is refused by this session's network; content known only from search-result excerpts] SDAPCD NSR 008534 (application APCD2024-APP-008534) for Sycamore Landfill, Inc.: an ATC to modify the existing permit to operate; per excerpts it raises permitted waste capacity by about 95.5 million cubic yards, lists the addition of a new flare, covers construction of LFG collection and monitoring wells, and sets interior wellhead temperature below 62.8 C (145 F). LFG goes first to Sycamore Energy turbines, with excess to enclosed flares. The excerpts named Jesus Torres as facility contact (Environmental Manager); the document date is not confirmed. Related: CalRecycle concurred in a revised SWFP (NOD posted 11/25/2025, approved 11/24/2025; maximum tonnage 5,000 to 7,500 tpd; extended hours), opened at https://ceqanet.lci.ca.gov/2003041057/12 (grade A).",
+      "inferences": "[INFERENCE] More capacity and tonnage plus a new flare imply ongoing GCCS expansion (new vertical/horizontal wells, header, condensate drainage) across future phases. No source documents liquid-loaded wells, dual-phase wells, condensate pumping scope or a construction schedule. The 145 F wellhead limit is a standard HOV-type condition and is NOT evidence of liquid. The final ATC status is UNKNOWN.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from SDAPCD (public records) the final ATC/evaluation for NSR 008534 and Sycamore's two most recent semi-annual NSPS/EG gas-system reports; check them for wells listed as liquid-impacted or watered-in and for planned new wells or collectors."
+    },
+    {
+      "facility_name": "Sycamore Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Sycamore Landfill, Inc. (Republic Services)",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2018-12-12",
+      "summary": "WDR Order R9-2018-0069 covers the Master Development Plan expansion: eleven more phases within the approved footprint. Each new lined cell needs an LCRS draining to downgradient leachate sumps, with sump fluid kept at or below 6 inches ('the minimum needed to ensure efficient pump operation') and monthly leachate volumes reported semi-annually. The current phase and next-cell schedule are not verified.",
+      "source_url": "https://www.waterboards.ca.gov/sandiego/board_decisions/adopted_orders/2018/R9-2018-0069.pdf",
+      "source_date": "2018-12-12",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, grade A, opened] Order R9-2018-0069 (adopted 12/12/2018): Sycamore Landfill is owned and operated by Sycamore Landfill Inc., a Republic Services subsidiary. The landfill is to be developed in eleven more phases within the approved footprint. Each new cell needs a composite liner with an LCRS that conveys leachate to lined sumps downgradient of the waste. Spec 10.c says LCRS sump fluid depth must be kept at or below six inches, 'the minimum needed to ensure efficient pump operation'. Leachate production must not exceed 85% of LCRS design capacity. A Design Report is required for each new cell. Landfill gas and leachate releases from unlined portions have impaired groundwater beneficial uses (corrective-action context; extraction well ITSY-6R appears in the monitoring network).",
+      "inferences": "[INFERENCE] Each future cell/phase brings a new LCRS sump pump plus level-control specification, and the corrective-action program may involve groundwater/leachate extraction pumping. Which phase is now under design or construction, and the next cell's timing, are UNKNOWN; no 2025-2026 Water Board action for Sycamore was found.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from the San Diego Water Board (Land Disposal Unit, GeoTracker) Sycamore's latest semi-annual monitoring report (monthly LCRS volumes) and any Design Report for the next cell/phase, then ask Republic's site environmental manager when the next cell's LCRS sump pumps will be specified."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21 audit: (1) The 145 F wellhead-temperature permit condition was NOT treated as liquid loading or an ETLF signal; no EPA R9 HOV item for Sycamore was found. (2) The 2018 WDR pump-operation language is a generic regulatory requirement. It proves that LCRS sumps are pumped by design, not that a pump replacement or problem exists, so it is graded historical, with timing 2. (3) The capacity increase in the SDAPCD ATC and the new flare are documented only through search excerpts (sdapcd.org blocked), so they stay at grade B, and final issuance is marked not verified. (4) No assumption that any expansion phase is funded or scheduled; the current construction phase is unknown. (5) A large site with weak liquid evidence was kept at Tier 3 (watch), not Tier 2. (6) No LORENTZ technical fit is claimed. No contacts are listed because the site is Tier 3; the excerpt naming Jesus Torres as Environmental Manager is noted in facts only, current role unconfirmed.",
+  "limitations": "www.sdapcd.org refused (DNS not allowed) for both WebFetch and curl, so the NSR 008534 evaluation, draft ATC and public notice could not be opened, and SDAPCD semi-annual gas-system reports could not be searched. WebFetch to ceqanet.lci.ca.gov failed (DNS), but curl worked. The full CEQAnet document list for SCH 2003041057 was not reviewed beyond doc 12. GeoTracker was not checked.",
+  "checked_date": "2026-12-02"
+}

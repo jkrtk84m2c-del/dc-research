@@ -1,0 +1,201 @@
+{
+  "site_id": "1038",
+  "swis": "19-AA-0053",
+  "facility_name": "Puente Hills Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
+  "owner": "County Sanitation Districts of Los Angeles County (LACSD)",
+  "public_private": "Public",
+  "disposition": "TIER 3",
+  "eligibility_note": "ELIGIBLE. Closed site (waste disposal ceased 2013-10-31) that still runs active gas and liquid systems under post-closure care. Source: LA Water Board WDR Order R4-2013-0156 (read; grade A, 2013-10-09). The order requires LACSD to: (a) run landfill gas collection and extraction as a corrective action, with enhanced Main Canyon extraction since about Jan 2000; (b) collect gas condensate, with any change or expansion to the condensate system designed to collect it; (c) intercept and remove any liquid in all LCRSs (Canyon 9 and Eastern Canyons); (d) keep pumping groundwater at Subsurface Barriers 1 and 3. Post-closure maintenance continues until the Board finds the waste no longer threatens water quality. A 2023-24 LACSD air-compressor purchase (award $175,000) is linked by the statewide feed to pneumatic liquid pumps; the gas-well link is unconfirmed. Whether R4-2013-0156 has since been amended or replaced was not checked.",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 2,
+    "commercial_timing": 2,
+    "technical_relevance": 2
+  },
+  "strongest_signal": "Unconfirmed: LACSD's own bid listing (seen as a search excerpt) shows a 2023 solicitation 'Furnish and Install an Air Compressor at the Puente Hills Landfill' (bids due 2023-11-13; awarded to Vicon Enterprise Inc., $175,000), and the statewide feed says the Jan 2024 board report describes pneumatic pumps used to clear liquids. On re-check the feed's wording does not say the liquids are in gas wells; that link was an inference. The board report still could not be opened (lacsd.org returns an Akamai 403 to curl and does not resolve in WebFetch), so recurring gas-well liquid removal is not confirmed by a primary source. A vendor case study (QED, undated, via search excerpt) says Puente Hills piloted 6 submersible pneumatic pumps in Canyon 9 in 1999 and later ordered 30 Iron Horse pumps after carbonate fouling. That is historical, and it does not say whether the pumps are in gas wells or LCRS sumps. Separately, the LA County Puente Hills Regional Park build (opening about 2027) includes landfill gas collection system relocation and protection, but its liquid scope is unknown.",
+  "watch_trigger": "lacsd.org becomes reachable: open the Jan 2024 board report (showpublisheddocument/11896) and RFP 470 bid package. If they state pneumatic pumps remove liquid from gas extraction wells, restore Tier 2. Also watch for: an LACSD Board or Purchasing item naming Puente Hills for gas-well pumps, compressors, wells, header, condensate or LCRS; a new cycle of the on-call 'Landfill Gas Wells and Header Line Repair at Various District Landfills' contract; County Board of Supervisors contracts for Puente Hills Regional Park LFG system relocation or protection; any Puente Hills item from SCAQMD, EPA R9 (HOV), CARB LMR or the LA Water Board.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {
+      "query": "Statewide feeds ca/feeds/*.json for Puente Hills / 19-AA-0053",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH lacsd.org/home/showpublisheddocument/11896/638400442433330000 (2024 compressor board report; curl CONNECT 403 on lacsd.org and www.lacsd.org; WebFetch DNS not resolved)",
+      "result": "blocked"
+    },
+    {
+      "query": "Puente Hills Landfill gas collection pneumatic pumps liquids Sanitation Districts board 2025 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH dpw.lacounty.gov 12092025_Final_SOFA.pdf (SCAQMD Hearing Board order mentioning liquids extraction; proxy 403). Context indicates it concerns Chiquita Canyon, not Puente Hills.",
+      "result": "blocked"
+    },
+    {
+      "query": "Puente Hills Landfill waste discharge requirements post-closure order Los Angeles Regional Water Quality Control Board leachate",
+      "result": "useful"
+    },
+    {
+      "query": "\"Puente Hills\" landfill gas wells liquid OR dewatering OR \"well replacement\" OR \"gas collection system\" Sanitation Districts 2025 OR 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Puente Hills Landfill Gas Collection System\" bid OR contract",
+      "result": "useful"
+    },
+    {
+      "query": "\"Landfill Gas Wells and Header Line Repair at Various District Landfills\" Sanitation Districts Los Angeles (aggregator listing; projects.constructconnect.com DNS not resolved)",
+      "result": "useful"
+    },
+    {
+      "query": "\"Puente Hills\" landfill SCAQMD Rule 1150.1 OR \"higher operating value\" OR \"notice of violation\" OR temperature 2024 2025 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "RECHECK FETCH lacsd.org and www.lacsd.org /home/showpublisheddocument/11896/638400442433330000 via curl (proxy CONNECT now succeeds; site returns Akamai 'Access Denied' 403) and WebFetch (DNS not resolved)",
+      "result": "blocked"
+    },
+    {
+      "query": "lacsd.org showpublisheddocument 11896 air compressor Puente Hills",
+      "result": "useful"
+    },
+    {
+      "query": "Puente Hills Landfill gas collection system air compressor pneumatic pumps liquids gas wells Sanitation Districts",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Furnish and install an air compressor at the Puente Hills Landfill\" pneumatic pumps liquids",
+      "result": "useful"
+    },
+    {
+      "query": "site:lacsd.org Puente Hills landfill gas wells header repair 2025 OR 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Landfill Gas Wells and Header Line Repair at Various District Landfills\" 2024 OR 2025 OR 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "Sanitation Districts Los Angeles County board agenda 2025 Puente Hills landfill gas collection system contract award",
+      "result": "useful"
+    },
+    {
+      "query": "Puente Hills landfill park \"landfill gas\" infrastructure improvements Sanitation Districts wells relocation 2025",
+      "result": "useful"
+    },
+    {
+      "query": "Puente Hills Landfill SCAQMD facility ID 1150.1 gas collection permit liquids wells",
+      "result": "nothing"
+    },
+    {
+      "query": "aqmd.gov \"Puente Hills\" landfill 2025 OR 2026 notice of violation OR permit OR hearing board",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH environmental-expert.com QED Puente Hills case study; file.lacounty.gov BOS letters 199972/210278; pw.lacounty.gov Task Force FPRS 2025-04 minutes",
+      "result": "blocked"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.waterboards.ca.gov/losangeles/board_decisions/adopted_orders/docs/2294_R4-2013-0156_WDR_PKG.pdf",
+      "title": "LA Regional Water Board Order R4-2013-0156 - Revised WDRs for closure, post-closure maintenance and corrective action, Puente Hills Landfill (CI-2294, File 57-220)",
+      "date": "2013-10-09"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Puente Hills Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
+      "signal_type": "Capital project",
+      "event_date": "2024-01",
+      "summary": "LACSD bought and installed an air compressor at Puente Hills Landfill (solicitation bids due 2023-11-13; award to Vicon Enterprise Inc., $175,000, per LACSD RFP listing excerpt; board report Jan 2024). Per the statewide feed, the report says the gas collection system uses pneumatic pumps to clear liquids. Re-check: the report still could not be opened, and the feed does not say the liquids are in gas wells, so recurring gas-well dewatering is NOT confirmed. Kept at grade B.",
+      "source_url": "https://lacsd.org/home/showpublisheddocument/11896/638400442433330000",
+      "source_date": "2024-01",
+      "evidence_grade": "B",
+      "facts": "[DOCUMENTED SIGNAL, LACSD RFP listing 'FURNISH AND INSTALL AN AIR COMPRESSOR AT THE PUENTE HILLS LANDFILL', www.lacsd.org/Home/Components/RFP/RFP/470/488, seen as a search excerpt only] Scope: furnish and install an air compressor with associated equipment and mechanical/electrical installation. Mandatory job walk 2023-10-27, bids due 2023-11-13, awarded to Vicon Enterprise Inc. for $175,000. [DOCUMENTED SIGNAL, ca/feeds/municipal_bids_agendas_ceqa.json summary of the Jan 2024 board report, NOT opened] The report states the site's GCCS uses pneumatic pumps to clear liquids. [DOCUMENTED SIGNAL, QED/environmental-expert.com case study 'Rugged Pumps Survive at Puente Hills Landfill', undated, search excerpt only] 6 QED AutoPump AP2/TL submersible pneumatic pumps were piloted in Canyon 9 in 1999; after calcium carbonate problems, Puente Hills ordered 30 Iron Horse pumps.",
+      "inferences": "[INFERENCE] A compressor supplying pneumatic pumps implies an installed pneumatic pump fleet, likely in gas extraction wells (EPA LFG handbook ch. 8 says this is the usual use), but the pumps could also serve LCRS sumps or condensate. Location, current count, make and age are UNKNOWN. [INFERENCE] The 1999 to 2000s pump purchases are historical; whether those pumps remain installed is not known. No Lorentz fit is claimed.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from LACSD Solid Waste Dept / Purchasing the Jan 2024 Puente Hills air-compressor board report and RFP 470 bid package; ask how many pneumatic pumps run at Puente Hills, in which wells or sumps, and how much liquid they remove."
+    },
+    {
+      "facility_name": "Puente Hills Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2013-10-09",
+      "summary": "LA Water Board Order R4-2013-0156 (closure/post-closure/corrective action WDRs) requires ongoing liquids management: gas condensate collection (any system change must be designed to collect condensate), removal of any liquid detected in all LCRSs, and continued groundwater extraction at Subsurface Barriers 1 and 3, with gas collection as a corrective action. This confirms long-term liquid-handling obligations, not a project.",
+      "source_url": "https://www.waterboards.ca.gov/losangeles/board_decisions/adopted_orders/docs/2294_R4-2013-0156_WDR_PKG.pdf",
+      "source_date": "2013-10-09",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, Order R4-2013-0156, adopted 10/3/2013, letter dated 10/9/2013] Discharger: County Sanitation Districts of Los Angeles County. Waste disposal ceased 2013-10-31. Prohibition/Spec 13: gas condensate from the gas collection system shall not be returned to the landfill unless approved, and modifications or expansions shall allow collection, testing and treatment or disposal of all condensate. Spec 14: the Discharger shall intercept and remove any liquid detected in all LCRSs to a legal point of disposal. Spec 16: continue the CAP, including extraction of contaminated groundwater at Barriers 1 and 3 and proper management of the gas collection system; extracted groundwater and landfill liquids are reused onsite or sent to sewer. The Canyon 9 and Eastern Canyons areas have LCRSs; the Main Canyon is unlined. Post-closure maintenance continues until the Board determines the waste no longer threatens water quality. GeoTracker Global ID L10009779056 (per search excerpt of tentative order).",
+      "inferences": "[INFERENCE] LCRS sump removal, condensate handling and barrier extraction wells likely use pumps, but the order does not describe pump types, counts or condition. [INFERENCE] Whether this order has been amended since 2013 is UNKNOWN. No current equipment event is documented.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Pull the latest Puente Hills semi-annual/annual monitoring report from GeoTracker (L10009779056) to see LCRS liquid volumes, condensate quantities and how liquids are pumped."
+    },
+    {
+      "facility_name": "Puente Hills Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
+      "signal_type": "Bid / RFP (incl. municipal)",
+      "event_date": "2019",
+      "summary": "Aggregator listing for LACSD's on-call contract 'Landfill Gas Wells and Header Line Repair at Various District Landfills - 2019'. It covers Calabasas, Palos Verdes, Puente Hills, Scholl Canyon and Spadra, for up to 25 extraction wells and header line repair or installation for Rule 1150.1/NESHAP compliance. This is a recurring procurement vehicle that includes Puente Hills. The current cycle and its award are not verified, and the listing names no pump scope.",
+      "source_url": "https://projects.constructconnect.com/details/4602732-landfill-gas-wells-and-header-line-repair-at-various-district-landfills-2019&find_loc=california-90601",
+      "source_date": "2019",
+      "evidence_grade": "B",
+      "facts": "[DOCUMENTED SIGNAL, ConstructConnect listing via search excerpt only; page not opened, host not resolvable] LACSD solicited an on-call contract for gas extraction wells and PVC/HDPE header line repair at five District landfills including Puente Hills; quantities and well types are at District discretion. A later listing (ID 5811017, dates unclear; a similar page was updated June 2022) appears to repeat the contract.",
+      "inferences": "[INFERENCE] LACSD likely re-bids this on-call contract every few years, so a new cycle may be due; not verified. [INFERENCE] New wells may later need pumps, but the listing shows no pump scope. COMPLETION/CURRENT STATUS NOT VERIFIED. RECHECK 2026-12-02: no 2024-26 cycle found in search; constructconnect not reopened. The only current LACSD gas-collection bid seen is 'Calabasas Landfill Gas Collection System 2026' (75D-G-0077), which is not Puente Hills.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Check the LACSD Purchasing 'Listing of Advertised Projects' page for the current 'Landfill Gas Wells and Header Line Repair at Various District Landfills' cycle (bid date, awardee, whether pump work is included)."
+    },
+    {
+      "facility_name": "Puente Hills Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
+      "signal_type": "Capital project",
+      "event_date": "2025",
+      "summary": "LA County is building Puente Hills Regional Park on the closed landfill (opening about 2027). The project includes landfill gas collection system relocation and protection, a methane mitigation system under buildings, and 'landfill gas infrastructure improvements'. In 2025 the Board of Supervisors approved up to $2,000,000 for Phase 1A site utility infrastructure. Whether well-field liquids or pumps are in scope is unknown, and so is LACSD's role in procuring the work.",
+      "source_url": "https://www.hdrinc.com/node/11787",
+      "source_date": "2025",
+      "evidence_grade": "B",
+      "facts": "[DOCUMENTED SIGNAL, HDR project page and hildalsolis.org project page, search excerpts only; County BOS letters at file.lacounty.gov/SDSInter/bos/supdocs/199972.pdf and 210141.pdf not opened (host not resolvable)] The next design phase covers grading, LFG collection system relocation and protection systems, and access road reconstruction. A 2025 Board approval set aside up to $2,000,000 for Phase 1A site utility infrastructure. A Feb 2025 BOS construction contract for the Park mentions additional landfill gas infrastructure improvements.",
+      "inferences": "[INFERENCE] GCCS relocation may bring new or modified wells, header and condensate points, and so possibly pump work, but this is not documented. The work may go through County Public Works rather than LACSD. The stage of each phase is unverified.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Pull the County BOS letters for the Puente Hills Regional Park construction contracts (2025) and check whether the LFG relocation scope includes wells, condensate or pumps, and who designs it."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21 (re-check 2026-12-02): (1) Eligibility unchanged: the 2013 WDR (grade A) shows active gas collection, condensate collection, LCRS liquid removal and barrier extraction under post-closure care. (2) The Tier 2 basis was 'recurring liquid removal from gas wells' from the Jan 2024 board report. The report still could not be opened. Re-reading the feed shows it says only that pneumatic pumps 'clear liquids'; 'from gas wells' was the feed's inference, carried into v1. Audit question 'Did I rank a large landfill highly despite weak evidence?': yes. Per the coordinator rule (drop to Tier 3 if the report does not support recurring gas-well liquid removal), the claim is unsupported by any primary source, so the site drops to TIER 3. (3) The QED case study is historical (1999 onward) and vendor-written. I did not assume those pumps remain installed. (4) The compressor purchase is complete and is not treated as an upcoming specification. (5) Condensate and LCRS obligations in the WDR were not treated as proof of pumps. (6) The park GCCS relocation is a real capital programme but its liquid scope is unknown, which fits Tier 3 ('upcoming closure/GCCS work whose liquid scope is unknown'). It is not a buying event for pumps. (7) No SCAQMD, EPA R9 HOV or CARB item for Puente Hills was found; absence in search is not absence of records. (8) Restore Tier 2 if the board report or bid package, once read, says the pumps remove liquid from gas extraction wells. (9) No contacts added (Tier 3; none named in documents opened). No Lorentz fit declared.",
+  "limitations": "Hosts that refused on re-check 2026-12-02: lacsd.org and www.lacsd.org (proxy CONNECT now succeeds, but the site's Akamai edge returns 403 Access Denied to curl; WebFetch DNS not resolved). I did not attempt to bypass the block (browser user-agent or archive mirrors). The 2024 board report, the RFP 470 page, LACSD Board agendas 2025-26 and the advertised-projects list were NOT read; LACSD items are known only from search excerpts. pw.lacounty.gov (curl 403; WebFetch DNS not resolved); file.lacounty.gov (curl and WebFetch could not resolve); www.environmental-expert.com (DNS not resolved); dpw.lacounty.gov and projects.constructconnect.com not retried. No SCAQMD (www.aqmd.gov) permit, NOV or Hearing Board record for Puente Hills surfaced in search; the SCAQMD FIND permit database was not queried directly. GeoTracker monitoring reports were not read. Whether R4-2013-0156 has been amended was not checked.",
+  "checked_date": "2026-12-02",
+  "recheck": {
+    "date": "2026-12-02",
+    "previous_disposition": "TIER 2",
+    "changes": [
+      "Tier 2 to Tier 3: the Jan 2024 board report still could not be opened, and the feed's own wording says pneumatic pumps 'clear liquids', not that they remove liquid from gas wells. Recurring gas-well liquid removal is unsupported by any primary source.",
+      "Scores 3/2/3 to 2/2/2.",
+      "Corrected signal 1: added the LACSD RFP listing details (air compressor; bids due 2023-11-13; Vicon Enterprise Inc., $175,000), and labelled the gas-well link as inference.",
+      "Added a historical corroboration excerpt: QED case study (1999 Canyon 9 pilot of 6 pneumatic pumps, later 30 Iron Horse pumps), location unspecified.",
+      "New grade B signal: the Puente Hills Regional Park build includes LFG collection system relocation and protection (2025-27); liquid scope unknown.",
+      "No 2025-26 Puente Hills gas-well, pump, header or leachate item and no new on-call wells/header contract cycle found. The current LACSD gas-collection bid found is for Calabasas, not Puente Hills.",
+      "No SCAQMD record for Puente Hills found.",
+      "2026-12-02 merge QA: signal_type 'Other operating condition' (not a CRM value) corrected to 'Capital project', matching v1."
+    ],
+    "still_unverified": [
+      "Jan 2024 LACSD board report (showpublisheddocument/11896): pump count, type, and whether the pumps remove gas-well liquid. Blocked by lacsd.org (Akamai 403).",
+      "LACSD RFP 470 award details (search excerpt only).",
+      "Current cycle of 'Landfill Gas Wells and Header Line Repair at Various District Landfills'.",
+      "QED case study (host not resolvable).",
+      "Park LFG relocation scope and agency (County BOS letters on file.lacounty.gov not resolvable)."
+    ]
+  }
+}

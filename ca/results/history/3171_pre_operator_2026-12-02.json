@@ -1,0 +1,54 @@
+{
+  "site_id": "3171",
+  "swis": "40-AA-0004",
+  "facility_name": "Cold Canyon Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Cold Canyon Landfill, Inc. (Waste Connections, Inc.)",
+  "owner": "Corral de Piedra Land Company, Inc. (Waste Connections, Inc.)",
+  "public_private": "Private",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 2},
+  "strongest_signal": "Central Coast Water Board WDR Order R3-2015-0021 (July 2015) authorizes a lateral expansion from 80 to 121 acres: seven new lined Modules 10-16, built in phases, each with a composite liner and LCRS. Modules 10, 11, 12 and 14 are to have leachate sumps, with leachate pumped to onsite storage tanks. The Module 6 sump already pumps leachate to two 10,000-gal tanks. No evidence was found of which new modules have been built or designed since 2015, so current status is UNKNOWN. No current gas-well liquid, pump-problem, HOV or procurement signal was found.",
+  "watch_trigger": "Any Central Coast Water Board design report, CQA report, revised WDR or enrollment for Cold Canyon Modules 10-16; an SLO County APCD permit action (PTO 37-4 or successor) for GCCS expansion, new wells, condensate or flare work; an EPA R9 HOV or wellhead-temperature item; a CalRecycle SWFP revision or emergency-waiver notice; the Toro Energy LFGTE or RNG project.",
+  "review_date": "2027-04-05",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Cold Canyon / 40-AA-0004", "result": "nothing"},
+    {"query": "Cold Canyon Landfill San Luis Obispo gas collection wells leachate expansion 2025 2026", "result": "useful"},
+    {"query": "\"Cold Canyon Landfill\" Central Coast Water Board waste discharge requirements leachate order", "result": "useful"},
+    {"query": "Cold Canyon Landfill San Luis Obispo County APCD permit landfill gas wells Title V 2024 OR 2025 OR 2026", "result": "nothing"},
+    {"query": "Cold Canyon Landfill Waste Connections 2026 news expansion OR new cell OR Module OR flare OR RNG", "result": "nothing"},
+    {"query": "slocleanair.org Cold Canyon Landfill", "result": "nothing"},
+    {"query": "\"Cold Canyon\" landfill \"higher operating value\" OR temperature EPA Region 9 well", "result": "nothing"},
+    {"query": "\"Cold Canyon\" landfill \"Module 10\" OR \"Module 11\" OR \"Module 12\" construction liner LCRS", "result": "nothing"},
+    {"query": "FETCH https://www.slocleanair.org/ (curl: proxy CONNECT 403)", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://www.waterboards.ca.gov/centralcoast/board_decisions/adopted_orders/2015/cold_canyon/wdr_order_2015_0021.pdf", "title": "Waste Discharge Requirements Order No. R3-2015-0021, Cold Canyon Class III Landfill (Central Coast Water Board)", "date": "2015-07"},
+    {"url": "https://www2.calrecycle.ca.gov/PublicNotices/Details/1548", "title": "CalRecycle Public Notice: Cold Canyon Landfill, Inc. - Revised Solid Waste Facilities Permit", "date": "2015-08-31"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Cold Canyon Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Cold Canyon Landfill, Inc. (Waste Connections, Inc.)",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2015-07",
+      "summary": "Water Board WDR R3-2015-0021 authorizes seven future lined Modules 10-16 (about 41 acres, built in phases). Each needs an LCRS, and Modules 10, 11, 12 and 14 get leachate sumps pumped to onsite tanks. Construction and design status since 2015 is not verified as of 2026-12-02. This is a watch item for new-cell LCRS sump pumps and level controls, not a current project.",
+      "source_url": "https://www.waterboards.ca.gov/centralcoast/board_decisions/adopted_orders/2015/cold_canyon/wdr_order_2015_0021.pdf",
+      "source_date": "2015-07",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, WDR Order R3-2015-0021, Central Coast Water Board, 2015] Owner is Corral de Piedra Land Company, Inc., owned by Waste Connections Inc. The 80-acre footprint has nine modules: 1-4 are unlined, 5 is vertical over 1, 6-8 are lined with LCRS, and 9 is vertical over 6-8. The proposed 121-acre expansion adds Modules 10-16 (5.6, 8.1, 6.6, 5.0, 7.2, 4.0 and 4.5 ac), each 'composite liner and LCRS; future', built in seven phases. Remaining capacity is about 10.9 million cy, with a 51-year life at then-current rates (findings 11-13). Modules 7 and 8 drain to the Module 6 sump. Leachate is pumped from that sump into two 10,000-gal tanks and used for dust control over lined areas or disposed (findings 41, 45). Modules 10, 11, 12 and 14 'will be constructed with leachate sumps so the leachate can be collected and pumped', into onsite storage tanks (finding 45). Groundwater is as shallow as about 10 ft bgs in the expansion area, so an engineered alternative for groundwater separation is required (findings 32, 37). The gas system has 59 vertical extraction wells, 2 extraction wells outside the waste footprint and several horizontal collectors. Gas goes to the Toro Energy LFGTE facility and offsite to Freeport-McMoRan, with a backup flare (finding 42). A landfill gas condensate collection system drains toward sampling point HD1 (finding 46a). SLO County APCD PTO 37-4 (1/27/2009) covers the gas collection and flare system (finding 61). [VERIFIED HISTORICAL FACT, CalRecycle public notice 8/31/2015] The revised SWFP application proposed raising disposal area from 88 to 121 ac, capacity from 10.9 to 23.9 million cy, and peak tonnage from 1,200 to 1,650 tpd.",
+      "inferences": "[INFERENCE] More than 11 years have passed, so one or more of Modules 10-16 may already be built, in design, or not yet started. No construction, CQA or design evidence was found: status UNKNOWN, COMPLETION STATUS NOT VERIFIED. [INFERENCE] Shallow groundwater in the expansion area and the required engineered alternative may make the new cells' LCRS and sub-drain pumping more significant, but this is not documented. [INFERENCE] Gas-well liquid conditions are unknown: no APCD report, HOV letter or dewatering evidence was found, and a condensate collection system existing does not prove a pumping need. No Lorentz fit is claimed.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask the Central Coast Water Board (San Luis Obispo office, Land Disposal Program; WDID 3 400310001, GeoTracker case file) for any Module 10-16 design report or CQA report submitted since 2015 and the latest semi-annual monitoring report with leachate volumes. In parallel, request from SLO County APCD the current PTO for the Cold Canyon gas system and recent NSPS/LMR semi-annual reports (well liquid or dewatering notes)."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21: (1) The only signal is a 2015 WDR authorization for future lined modules, not a current project. No evidence was found that any of Modules 10-16 was built, designed or bid, so it is labeled UNKNOWN / COMPLETION NOT VERIFIED and is not treated as an upcoming specification opportunity. Timing is held at 2 and evidence at 2. (2) The existing Module 6 sump pump is documented only in 2015; it is not assumed to still be installed or to need replacement. (3) The condensate collection system is not treated as a pumping requirement, and no gas-well liquid, HOV, temperature or NOV item was found (the statewide feed also lists Cold Canyon among sites with none). (4) Site size and the 2015 capacity increase were not used to raise the rating. (5) Tier 3 rather than SCREENED - NO CURRENT PRIORITY SIGNAL because a permitted, phased new-cell program with defined pumped leachate sumps exists, consistent with how comparable sites (e.g., site 1035) were tiered. One records request can confirm its status; if all modules near term are already built with no further phases close, downgrade to no-signal. The SLO County APCD file, the highest-value source for watered-in wells, was not reachable. No contacts (Tier 3). No Lorentz fit declared.",
+  "limitations": "Hosts that refused: www.slocleanair.org (curl proxy CONNECT 403), so SLO County APCD permit records and semi-annual GCCS/LMR reports were NOT read; this is the main gap for gas-well liquids. No post-2015 Central Coast Water Board order or GeoTracker monitoring report for Cold Canyon was found or read; the Board's 2020 general order (R3-2020-0001) may now cover the site, but enrollment was not confirmed. The Waste Connections Q3 2026 filing was not reviewed for site-level detail. Absence in search is not absence of records. Budget: 8 web searches, 2 documents read, 1 blocked fetch.",
+  "checked_date": "2026-12-02"
+}

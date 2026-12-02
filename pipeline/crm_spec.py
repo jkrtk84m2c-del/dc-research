@@ -22,6 +22,9 @@ FUNCTIONAL_ROLES = {"Site decision-maker (EM/GOM)", "Regional approver", "Projec
                     "Corporate finance/engineering/gas ops", "O&M lead", "Procurement", "Partner", "Regulator", "Other"}
 CONTACT_STATUSES = {"Verified", "Unverified", "Bounced"}  # research-found = Unverified, always
 STATES = {"CA", "NV", "OR", "WA", "AZ", "UT", "ID"}
+# operator = parent company as named in the CRM, or the agency name for public sites (David, 2026-12-02).
+PARENT_OPERATORS = {"WM", "Republic Services", "Waste Connections", "Recology"}
+LEGAL_ENTITY_MARKERS = ("(", ")", " Inc", "Inc.", " LLC", "L.L.C", " Corp", "d/b/a", "Waste Management of", "Waste Management, Inc", "Browning-Ferris")
 
 
 def validate_signal(r):
@@ -33,6 +36,9 @@ def validate_signal(r):
         errs.append(f"bad suggested_disposition {r['suggested_disposition']!r}")
     if r.get("state") not in STATES: errs.append(f"bad state {r.get('state')!r}")
     if not r.get("facility_name", "").strip(): errs.append("facility_name missing")
+    op = r.get("operator", "")
+    if op not in PARENT_OPERATORS and any(m in op for m in LEGAL_ENTITY_MARKERS):
+        errs.append(f"operator looks like a legal entity, not a parent/agency name: {op!r}")
     return errs
 
 

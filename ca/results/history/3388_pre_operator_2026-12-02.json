@@ -1,0 +1,314 @@
+{
+  "site_id": "3388",
+  "swis": "43-AN-0003",
+  "facility_name": "Newby Island Sanitary Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "International Disposal Corp. of California (landfill owner/operator) / Browning-Ferris Industries of California (Recyclery MRF) - Republic Services subsidiaries",
+  "owner": "International Disposal Corp. of California owns and operates the landfill (Respondents' verified Answer, 4/24/2026); BFI of California operates the Recyclery; both are subsidiaries of a Delaware corporation headquartered in Arizona (Republic Services), per the petition.",
+  "public_private": "private",
+  "disposition": "TIER 2",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 3,
+    "commercial_timing": 2,
+    "technical_relevance": 3
+  },
+  "strongest_signal": "Water Board WDR Order R2-2005-0020 (still operative per R2-2022-0031) requires Newby Island's gas wells in the unlined bay-margin area to be full-depth with leachate extraction pumps, augmented yearly until leachate drops to 0 ft MSL. 18 dual-purpose gas/leachate wells in 2005; the Aug 2026 Title V report still shows gas extraction through leachate components and a 'well with pump' symbol. On top of that, the 8/26/2026 BAAQMD Order for Abatement (Docket 3772) mandates automated real-time wellfield monitoring/adjustment, and the wellfield keeps growing (25 collectors Feb 2025, 17 in Feb-Jul 2026). No current watered-in-well or pump-failure record found.",
+  "watch_trigger": "Upgrade to Tier 1 if the signed Docket 3772 order or the operator's automation plan includes liquid-level monitoring or in-well pump control, or if Water Board leachate reports show heads above 0 ft MSL, pump failures or a pumped-well expansion program. Downgrade to Tier 3 if current leachate reports show the in-well pumping program has ended or been replaced by perimeter extraction.",
+  "review_date": "2027-02-15",
+  "searches": [
+    {
+      "query": "(feed) ca/feeds/epa_r9_hov_and_carb.json findings [8],[9] for site 3388",
+      "result": "useful"
+    },
+    {
+      "query": "curl/WebFetch baaqmd.gov 082626 Newby Island news release and 3772 petition PDF",
+      "result": "blocked"
+    },
+    {
+      "query": "Newby Island landfill hearing board order abatement 2026 gas wells liquid leachate",
+      "result": "useful"
+    },
+    {
+      "query": "Newby Island landfill petition conditional order abatement 53 notices of violation temperature wells",
+      "result": "useful"
+    },
+    {
+      "query": "WebFetch localnewsmatters.org and nbcbayarea.com coverage of the order",
+      "result": "blocked"
+    },
+    {
+      "query": "Newby Island landfill leachate liquid levels gas extraction wells Regional Water Board Republic Services",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Newby Island\" landfill gas collection system automation wellfield 2026 Republic compliance schedule",
+      "result": "useful"
+    },
+    {
+      "query": "curl sbosg.info SBOSG_Supplemental_011625.pdf and waterboards.ca.gov rwqcb2 2005 5C_TO.pdf",
+      "result": "blocked"
+    },
+    {
+      "query": "(recheck) curl BAAQMD news release 082626 Newby Island + linked PDF 2026-017",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) BAAQMD Hearing Board Agendas-Reports-Orders pages (2025/2026 year pages 404; list JS-driven)",
+      "result": "nothing"
+    },
+    {
+      "query": "(recheck) BAAQMD site search q=3772 / Newby Island petition / abatement / semi-annual",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) WebSearch baaqmd.gov hearing board docket 3772 Newby Island order for abatement pdf",
+      "result": "nothing"
+    },
+    {
+      "query": "(recheck) curl Docket 3772 petition, answer, continued-hearing notice, 8/25/2026 calendar",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) curl Newby (A9013) Title V semi-annual reports 8/31/2026, 2/27/2026, 8/29/2025",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) WebSearch Newby Island SF Bay Regional Water Board order WDR leachate",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) WebSearch waterboards sanfranciscobay Newby Island tentative order 2024-2026",
+      "result": "nothing"
+    },
+    {
+      "query": "(recheck) curl SF Bay Water Board tentative orders / public notices / adopted orders pages (grep Newby)",
+      "result": "nothing"
+    },
+    {
+      "query": "(recheck) curl 2005 Newby Island tentative WDR (5C_TO.pdf) and R2-2022-0031 Bayfront amendment",
+      "result": "useful"
+    },
+    {
+      "query": "(recheck) curl 2020 July 6_rto.pdf (landfill list)",
+      "result": "nothing"
+    },
+    {
+      "query": "(recheck) GeoTracker search for Newby Island monitoring reports",
+      "result": "blocked"
+    },
+    {
+      "query": "(recheck) WebSearch Newby Island WDR R2-2015/2016/2017/2023 vertical expansion",
+      "result": "nothing"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/communications-and-outreach/publications/news-releases/2026/2026_17_newby-island-landfill-abatement-order_08182026-pdf.pdf?rev=356c1b5daccf4d2ca615a712abd209e5&sc_lang=en",
+      "title": "BAAQMD news release 2026-017: Hearing Board order mandates stronger pollution controls and odor monitoring at Newby Island landfill",
+      "date": "2026-08-26"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/3772-petition-for-conditional-order-for-abatement-pdf.pdf?rev=89ecd2afe7204e539919065d936273d5&sc_lang=en",
+      "title": "Docket 3772 Petition and Request for a Conditional Order for Abatement (APCO v. IDC and BFI of California)",
+      "date": "2026-04-09"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/3772-answer-to-petition-from-respondent-pdf.pdf?rev=1b21107bfeb043569964195f9cf58a9e&sc_lang=en",
+      "title": "Docket 3772 Respondents' Answer to Petition (verified by Enrique Perez, GM)",
+      "date": "2026-04-24"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/20260601-notice-of-continued-hearing-pdf.pdf?rev=77c9538b2d344d7ab2cbf3e856f5e2ed&sc_lang=en",
+      "title": "Docket 3772 Notice of Continued Hearing (6/9 to 7/21/2026)",
+      "date": "2026-06-01"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/hbcalendar-082526-pdf.pdf?rev=2091578ee8c94fe9a4397199e23fee64&sc_lang=en",
+      "title": "BAAQMD Hearing Board calendar 8/25/2026 (Docket 3772)",
+      "date": "2026-08-25"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "title": "Newby Island NSPS/NESHAP/Rule 8-34, SSM and Title V Semi-Annual Report, Feb 1-Jul 31 2026 (Facility 9013), incl. RCAs, 75-day notifications, GCCS layout",
+      "date": "2026-08-31"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_newby_island_landfill_022726_2025_a-pdf.pdf?rev=18bb20e6d16d444984d115e3dbe7259d&sc_lang=en",
+      "title": "Newby Island semi-annual report, Aug 1 2025-Jan 31 2026 (Facility 9013)",
+      "date": "2026-02-27"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_newby_island_landfill_082925_2024_b-pdf.pdf?rev=cf34560a0c8c429993709459026ccfd6&sc_lang=en",
+      "title": "Newby Island semi-annual report, Feb 1-Jul 31 2025 (Facility 9013)",
+      "date": "2025-08-29"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2005/may/5C_TO.pdf",
+      "title": "SF Bay RWQCB Tentative Order, Newby Island Class III Landfill updated WDRs (May 2005 agenda item 5C; adopted as R2-2005-0020)",
+      "date": "2005-05-01"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2022/R2-2022-0031.pdf",
+      "title": "SF Bay RWQCB Order R2-2022-0031, Bayfront landfills long-term flood protection amendment (lists Newby Island, R2-2005-0020)",
+      "date": "2022-10-12"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "International Disposal Corp. of California (landfill owner/operator) / Browning-Ferris Industries of California (Recyclery MRF) - Republic Services subsidiaries",
+      "signal_type": "Permit action",
+      "event_date": "2005-05-01",
+      "summary": "SF Bay Water Board WDRs (Order R2-2005-0020, still the operative Newby Island order per the Board's 10/12/2022 Bayfront amendment R2-2022-0031) require that existing and future landfill gas wells in the unlined area be installed full-depth and equipped with leachate extraction pumps, with the number of pumped wells augmented each year until leachate volume demonstrably declines; leachate must be held at or below 0 ft MSL (inward gradient). The 2005 order records 18 dual-purpose gas/leachate wells with pumps set to 0 ft MSL. The Aug 2026 Title V report confirms the GCCS still extracts gas through leachate collection components and its wellfield drawing legend has a 'vertical LFG well with pump' symbol.",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2005/may/5C_TO.pdf",
+      "source_date": "2005-05-01",
+      "evidence_grade": "A",
+      "facts": "VERIFIED HISTORICAL FACT (Water Board tentative order for Newby Island, May 2005 board agenda item 5C, opened): Finding 30 - unlined Area 1 has no functioning LCRS; a dewatering system of 18 dual-purpose landfill gas/leachate wells was installed, with pumps set to a target extraction elevation of 0 ft MSL. Specification B.8 - leachate buildup/mounding prohibited; leachate kept at or below 0 ft MSL in unlined areas and within 12 in. of the liner in lined areas. Specification D.14(a) - existing and future LFG wells shall be installed through the full waste depth if feasible and equipped with leachate extraction pumps; the number of leachate extraction wells shall be augmented each year until a consistent decrease in leachate volume is empirically verified; D.14(b) leachate reduced to an acceptable level over 5 years. Leachate is pumped to tanks and trucked off site. VERIFIED CURRENT FACT (R2-2022-0031, adopted 10/12/2022, opened): Newby Island is listed under WDR Order R2-2005-0020 and is the only operating landfill on the Bayfront list; the amendment requires a Long-Term Flood Protection Plan (due 270 days after adoption, updated every 5 years) that must consider groundwater/sea-level rise effects on leachate amounts and landfill gas. DOCUMENTED SIGNAL (Title V semi-annual report Feb-Jul 2026, SCS Engineers, 8/31/2026, opened): 'LFG is extracted ... through a combination of vertical gas extraction wells and horizontal gas extraction trenches/pipes, as well as leachate collection system components'; Appendix B GCCS layout legend includes 'EXISTING VERTICAL LFG WELL WITH PUMP' (example EW-937), condensate sumps and a force-main condensate line. That legend item does not appear in the Feb-Jul 2025 or Aug 2025-Jan 2026 reports' drawings.",
+      "inferences": "INFERENCE: Newby Island runs a permit-driven, pumped leachate-extraction-from-gas-wells program in the unlined bay-margin area, an installed base of in-well pumps (and probably level controls) that needs maintenance and replacement. The current number of pumped wells, the pump type (pneumatic vs electric) and the current leachate head relative to 0 ft MSL are UNKNOWN: the adopted 2005 order text, later leachate monitoring reports (GeoTracker blocked) and the 2022-23 flood-protection plan were not read. Whether the 2026 drawing's 'well with pump' symbol marks one well or many was not determined. HYPOTHESIS: rising groundwater/sea level (the 2022 amendment) could increase the leachate volume that has to be pumped.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Request from the SF Bay Regional Water Board (Land Disposal program, Newby Island case, Order R2-2005-0020) the latest semi-annual/annual groundwater and leachate monitoring report and the Long-Term Flood Protection Plan, and check the count of pumped gas/leachate wells, leachate levels vs 0 ft MSL and pump problems."
+    },
+    {
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "International Disposal Corp. of California (landfill owner/operator) / Browning-Ferris Industries of California (Recyclery MRF) - Republic Services subsidiaries",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2026-08-26",
+      "summary": "Bay Area Air District Hearing Board Order for Abatement (Docket 3772, heard 8/25/2026, announced 8/26/2026) requires the operators to automate the landfill gas collection system for continuous, real-time monitoring and adjustment of gas wells, install an H2S CEMS, use drone methane inspections and deploy fenceline odor monitors, with enforceable deadlines. The Air District's 4/9/2026 petition lists 119 wellhead violations in 2021-2024 and names condensate buildup in piping and blocked/collapsed wells among the causes. The final order's compliance schedule was not found online.",
+      "source_url": "https://www.baaqmd.gov/~/media/files/communications-and-outreach/publications/news-releases/2026/2026_17_newby-island-landfill-abatement-order_08182026-pdf.pdf?rev=356c1b5daccf4d2ca615a712abd209e5&sc_lang=en",
+      "source_date": "2026-08-26",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (BAAQMD news release 2026-017, 8/26/2026, opened): the Hearing Board issued an Order for Abatement against International Disposal Corp. of California and Browning-Ferris Industries of California Inc.; measures include an H2S CEMS, 'automating the landfill gas collection system to enable continuous, real-time monitoring and adjustments of gas wells', drone-based methane inspections and fenceline monitors; the order 'sets deadlines'; fines will be handled separately. VERIFIED FACT (Petition, Docket 3772, filed 4/9/2026, opened): GCCS has 251 vertical wells, 23 horizontal collectors and 2 John Zink enclosed flares (ZULE, ZTOF); 53 NOVs; 74 GCCS/flare shutdowns (14 NOVs), mainly PG&E power outages, no backup power; 2021-2024 wellhead violations 119 (74 oxygen, 28 temperature, 17 pressure), causes listed include 'blocked, damaged, or collapsed wells and lateral piping, condensate buildup in piping', closed/misadjusted valves, insufficient blower capacity and air intrusion; 90 methane leaks (7 NOVs); H2S measured on a wet basis; requested condition (a)(ii) 'equipment that monitors and adjusts conditions at the landfill gas wells'. VERIFIED FACT (Respondents' Answer, 4/24/2026, opened): 280 wells subject to District oversight; IDC is piloting automated APIS wellheads (solar, wireless, real-time gas composition/temperature/pressure, automatic vacuum adjustment) on ten wells and intends to expand if successful; a stationary backup generator is still being evaluated; the vertical expansion to 57.5 million cu yd is approved by the city, LEA, CalRecycle and the Water Board, but the Air District ATC/Title V revision is pending. Hearing continued from 6/9 to 7/21/2026 (notice, opened) and calendared 8/25/2026 (calendar, opened).",
+      "inferences": "INFERENCE: The order mandates a wellfield automation project (automated wellheads, sensors, telemetry and controls across about 250-280 wells), probably built on the APIS pilot, so a controls/monitoring procurement is likely in 2026-2027. Whether its scope includes liquid-level sensing or in-well pump control is UNKNOWN; the deliverable as stated is gas-quality/vacuum control. The condensate-buildup cause is a generic list item in the petition (one of many), not proof of a current liquid problem. The compliance deadlines are UNKNOWN: the signed Findings and Decision/Order for Abatement for Docket 3772 is not posted where the petition and answer are.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Ask the BAAQMD Clerk of the Boards for the signed Order for Abatement in Docket 3772 (with its increments-of-progress schedule) and check whether the wellfield automation plan covers liquid levels or in-well pumps and when it must be installed."
+    },
+    {
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "International Disposal Corp. of California (landfill owner/operator) / Browning-Ferris Industries of California (Recyclery MRF) - Republic Services subsidiaries",
+      "signal_type": "Capital project",
+      "event_date": "2026-07-31",
+      "summary": "Wellfield build-out is continuous and confirmed in Title V reports: 25 new collectors (17 vertical, 8 horizontal) were started up 2/13-2/18/2025, which confirms the 'Gas Improvements 2025' installation, with 31 new and 12 abandoned in Feb-Jul 2025 overall; 17 new and 3 abandoned in Feb-Jul 2026. No watered-in or liquid-loaded wells and no pump problems are reported: 2026 pressure exceedances were blamed on lost lateral vacuum in construction areas, and all wells were under 131 F at period end.",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "source_date": "2026-08-31",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (NSPS/NESHAP/Rule 8-34 and Title V semi-annual report, Feb 1-Jul 31 2026, SCS Engineers for IDC, 8/31/2026, opened): 20 wellfield SSM events, 3 collectors abandoned and 17 new collectors started up (e.g., NILEW944-961 on 3/23 and 4/3/2026; NILHC249-251 abandoned); RCAs for pressure exceedances (NILEW725, 929, 786, 624, 815, NILCO002, NILHC274) give 'lack of vacuum on lateral riser, due to construction event in area' (one also geomembrane), with remedy 'vacuum lateral will be installed'; 75-day notification for NILEW479 (positive pressure 5/7-7/24/2026); 14 wells above 5% O2 at period end; temperature exceedances only at NILEW762, NILEW797, NILHC268 (131.9-133.9 F), all wells below 131 F at period end, no wells above 145 F (no enhanced monitoring); 145 F HOV requests pending at USEPA since 2020. No mention of watered-in wells, liquid levels, dewatering or pump failures. VERIFIED HISTORICAL FACT (report Feb 1-Jul 31 2025, 8/29/2025, opened): new collectors NILEW920-938 and NILHC268-276 started up 2/13-2/18/2025 (25), plus NILEW939, NILCO004 (4/16/2025) and NILEW940-943 (6/10/2025); 38 wellfield SSM events. Report Aug 2025-Jan 2026 (2/27/2026, opened): 2 new and 1 abandoned.",
+      "inferences": "INFERENCE: The 2025 'Gas Improvements' (23 wells per SBOSG) were built in February 2025 and are completed construction, not an upcoming specification opportunity. However, Newby adds about 15-30 collectors a year as filling continues (and the vertical expansion is pending), and the 2005 WDR requires new gas wells in the unlined area to get leachate extraction pumps, so recurring pump/wellhead demand is plausible but not documented for any specific new well. Positive pressure from construction is NOT liquid loading.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask BAAQMD (or the Republic site environmental manager) for the next semi-annual report (Aug 2026-Jan 2027, due about Feb 2027) and the current well construction plan; check which new wells get leachate pumps."
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Nick Colley",
+      "organization": "Republic Services - Newby Island Sanitary Landfill (International Disposal Corp. of California)",
+      "org_type": "Waste operator",
+      "title": "Interim Environmental Manager",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "ncolley@republicservices.com",
+      "email_status": "Unverified",
+      "phone": "(925) 588-5919",
+      "phone_status": "Unverified",
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "notes": "Signed the 8/31/2026 75-day pressure-exceedance notifications to BAAQMD; named contact for wellfield compliance. Site office on letterhead: 408.586.2263. 'Interim' title, so the role may change."
+    },
+    {
+      "name": "Richard Elkins",
+      "organization": "Republic Services - Newby Island Sanitary Landfill (International Disposal Corp. of California)",
+      "org_type": "Waste operator",
+      "title": "General Manager (Responsible Official)",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "notes": "Signed the Title V responsible-official certification dated 8/31/2026. The 4/24/2026 Hearing Board answer was verified by Enrique Perez as General Manager, so the GM may have changed in mid-2026; confirm who is current."
+    },
+    {
+      "name": "Jon Freedman",
+      "organization": "Republic Services - Newby Island Sanitary Landfill",
+      "org_type": "Waste operator",
+      "title": "Not stated (attention line on 2026 source-test reports)",
+      "functional_role": "Other",
+      "email": "jfreedman@republicservices.com",
+      "email_status": "Unverified",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "notes": "Named as 'Attn' for the Blue Sky Environmental flare source-test reports in the 2026 Title V submittal; role not stated."
+    },
+    {
+      "name": "Sean Bass",
+      "organization": "SCS Field Services",
+      "org_type": "O&M contractor",
+      "title": "Not stated (SCS Field Services wellfield contact)",
+      "functional_role": "O&M lead",
+      "email": "SBass@scsengineers.com",
+      "email_status": "Unverified",
+      "phone": "(209) 345-2458",
+      "phone_status": "Unverified",
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "notes": "Named with Nick Colley as the contact for wellfield exceedance notifications (8/31/2026); SCS Field Services runs wellfield monitoring/O&M at Newby. The likely person who knows about pumped wells and liquids."
+    },
+    {
+      "name": "Maria Bowen",
+      "organization": "SCS Engineers",
+      "org_type": "Civil engineering firm",
+      "title": "Project Manager",
+      "functional_role": "Project engineer",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Newby Island Sanitary Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a9013-a5472old/a9013_international_disposal_corp_083126_b-pdf.pdf?rev=4a885904244d4b92a6bbed6df45053ef&sc_lang=en",
+      "notes": "Project manager on the Feb-Jul 2026 Newby semi-annual report (SCS project 01205162.09); cc'd on the 75-day notifications. SCS Pleasanton office 562-426-9544 is on the report cover (main line, not hers)."
+    }
+  ],
+  "audit": "Process A s.21 audit (recheck 2026-12-02): (1) Elevated temperature: the 2021-24 temperature NOVs and 3 minor 2026 exceedances were NOT treated as liquid loading; all wells were under 131 F at period end. (2) Positive pressure: 2026 RCAs blame construction-related loss of lateral vacuum, not liquids, so they are not counted as liquid evidence. (3) Dual-phase does not prove a pump: here the pump evidence is a Water Board requirement (2005 WDR D.14 says gas wells in the unlined area 'shall be equipped with leachate extraction pumps') plus 18 documented pumped dual-purpose wells in 2005 and a 2026 drawing legend 'vertical LFG well with pump'. (4) Old pump still installed? Current pump count and condition are NOT verified: the 2005 text read is the tentative order, and current leachate reports are on GeoTracker, which was blocked. Evidence strength is therefore 3, not 4. (5) Condensate existing does not mean a pumping requirement: the petition's 'condensate buildup in piping' is one generic cause in a list and is kept in inferences only. (6) Completed construction: the 2025 gas improvements (25 collectors, Feb 2025) are confirmed complete and are not treated as an upcoming opportunity. (7) Regulatory condition without an equipment opportunity: the abatement order does create a mandated automation project, but its stated scope is gas monitoring and vacuum adjustment (APIS-type wellheads), not liquids, so commercial timing for pumping is 2 and the site is not Tier 1. (8) Big site, weak evidence? The Tier 2 rests on the permit-mandated pumped-well program on a bay-margin site, not on the site's size or profile. (9) Lorentz fit is not declared; pump type and duty are unknown. Result: TIER 3 moved to TIER 2 (credible pumped liquid-management condition, no pump-specific buying event yet).",
+  "checked_date": "2026-12-02",
+  "limitations": [
+    "Signed Docket 3772 Findings and Decision/Order for Abatement not found on www.baaqmd.gov (only petition, answer, notice, calendar and news release are posted); compliance schedule unknown.",
+    "geotracker.waterboards.ca.gov returned a Cloudflare challenge (403), so current leachate monitoring reports and leachate-level data were not read.",
+    "The 2005 WDR text read is the tentative order; the adopted R2-2005-0020 text and any later amendments other than R2-2022-0031 were not located.",
+    "2020 Water Board agenda PDF (agendas/2020/July/6_rto.pdf) downloaded empty.",
+    "sbosg.info not re-tried; the 2025 well installation was confirmed from BAAQMD primary records instead.",
+    "WDR event/source date set to 2005-05-01: the May 2005 Board agenda's exact meeting/adoption day was not stated in the tentative order."
+  ],
+  "recheck": {
+    "date": "2026-12-02",
+    "previous_disposition": "TIER 3",
+    "changes": [
+      "Abatement order signal CONFIRMED and upgraded B to A: opened the BAAQMD news release PDF (2026-017), the Docket 3772 petition (4/9/2026), the answer (4/24/2026), the continued-hearing notice and the 8/25/2026 calendar. Added well count (251 vertical + 23 horizontal; 280 per operator), the 119 wellhead violations 2021-24 with 'condensate buildup in piping' among the causes, and the APIS automated-wellhead pilot on 10 wells.",
+      "2025 gas improvements CONFIRMED BUILT (C upgraded to A, source changed from SBOSG to BAAQMD Title V reports): 25 collectors started up 2/13-2/18/2025, 31 new in Feb-Jul 2025; another 17 new in Feb-Jul 2026.",
+      "NEW signal (grade A): SF Bay Water Board WDR R2-2005-0020 requires full-depth gas wells with leachate extraction pumps in the unlined area, augmented yearly, leachate at or below 0 ft MSL; 18 dual-purpose pumped wells in 2005. Still the operative order per R2-2022-0031 (Bayfront flood-protection amendment, which also requires 5-yearly plans considering leachate increases).",
+      "Latest Title V semi-annual report (Feb-Jul 2026) checked: no watered-in or liquid-loaded wells and no pump problems reported; pressure exceedances were construction-related; GCCS extracts gas through leachate collection components; drawing legend now includes 'vertical LFG well with pump'.",
+      "Re-tiered TIER 3 to TIER 2; scores changed from E2/T3/R2 to E3/T2/R3 (timing lowered because the order's mandated project is gas-control automation, not pumping).",
+      "Owner corrected: IDC owns and operates the landfill and BFI operates the Recyclery (verified answer). Added 5 Unverified contacts from the 8/31/2026 Title V report."
+    ],
+    "still_unverified": [
+      "Signed Order for Abatement text and compliance deadlines (Docket 3772), so grade A rests on the official release plus petition and answer.",
+      "Current number, type and condition of in-well leachate pumps, and current leachate levels vs 0 ft MSL (GeoTracker blocked).",
+      "Whether the mandated wellfield automation includes liquid-level monitoring or pump control.",
+      "Adopted (vs tentative) text of R2-2005-0020 and the Long-Term Flood Protection Plan content."
+    ]
+  }
+}

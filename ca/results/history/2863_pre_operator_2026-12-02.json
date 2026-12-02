@@ -1,0 +1,102 @@
+{
+  "site_id": "2863",
+  "swis": "37-AA-0010",
+  "facility_name": "Otay Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Otay Landfill, Inc. (subsidiary of Republic Services, Inc.)",
+  "owner": "Otay Landfill, Inc. (Republic Services)",
+  "public_private": "Private",
+  "disposition": "TIER 2",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 3, "commercial_timing": 2, "technical_relevance": 3},
+  "strongest_signal": "San Diego Water Board Addendum No. 5 to Order 90-09 (adopted 12/13/2023) records, from the operator's Leachate Investigation Technical Report, that Otay Landfill installed 102 dual-purpose (gas + leachate) extraction wells in lined Canyon 3 because waste generates more leachate than the LCRS was designed to manage; the wells now recover about 90% of the site's leachate (LCRS about 10%). Pump type/presence in those wells and current (2026) status are not documented. Separately, the LEA's 10/20/2025 RFI amendment updates the LCRS, groundwater extraction system and LFG flare station (content not seen).",
+  "watch_trigger": "Text of the 2025 RFI amendment (LCRS, groundwater extraction and flare-station updates; revised closure date); any Water Board follow-up on the 7/20/2022 information request about the dual-purpose wells or new WDR/addendum; SDAPCD permit actions for new/replacement extraction wells or flare work; any well replacement, new Canyon 3 phase, or closure/final-cover GCCS project.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Otay / 37-AA-0010", "result": "useful"},
+    {"query": "Otay Landfill gas collection wells liquid OR leachate OR expansion San Diego APCD 2025 2026", "result": "useful"},
+    {"query": "FETCH https://ceqanet.lci.ca.gov/2025100849 (WebFetch DNS fail; curl succeeded)", "result": "useful"},
+    {"query": "FETCH sdapcd.org Otay-Landfill-Statement-of-Basis.pdf (curl: proxy 403 CONNECT)", "result": "blocked"},
+    {"query": "\"Otay Landfill\" leachate OR \"gas wells\" OR \"higher operating value\" OR \"new cell\" Republic Services Chula Vista 2026", "result": "nothing"},
+    {"query": "San Diego Regional Water Board Otay Landfill order R9 waste discharge requirements leachate update", "result": "useful"},
+    {"query": "Otay Landfill \"dual-purpose\" OR \"dual phase\" extraction wells leachate Republic Services San Diego Water Board 2024 OR 2025 OR 2026", "result": "useful"},
+    {"query": "EPA Region 9 Otay Landfill higher operating value temperature wellhead request Chula Vista", "result": "nothing"}
+  ],
+  "documents_read": [
+    {"url": "https://ceqanet.lci.ca.gov/2025100849", "title": "NOE - Otay Landfill SWIS# 37-AA-0010; Report of Facility Information Amendment (San Diego County Solid Waste LEA)", "date": "2025-10-20"},
+    {"url": "https://waterboards.ca.gov/sandiego/board_decisions/adopted_orders/1990/90-09_add_no5.pdf", "title": "Addendum No. 5 to Order No. 90-09, WDRs for the Otay Annex Landfill, Otay Landfill Inc. - Republic Services (San Diego Water Board)", "date": "2023-12-13"},
+    {"url": "https://www.waterboards.ca.gov/sandiego/board_info/agendas/2023/dec/item6/item6_sd5.pdf", "title": "Item 6 Responses to Comments, Tentative Addendum No. 5 / MRP R9-2023-0095 (San Diego Water Board)", "date": "2023-12-13"},
+    {"url": "https://waterboards.ca.gov/sandiego/board_decisions/adopted_orders/2023/r9_2023_0095.pdf", "title": "Monitoring and Reporting Program R9-2023-0095, Otay Landfill (scanned for well/pump/leachate terms only)", "date": "2023-12-13"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Otay Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Otay Landfill, Inc. (Republic Services)",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2023-12-13",
+      "summary": "Water Board WDR Addendum No. 5 documents that 102 dual-purpose gas/leachate extraction wells in lined Canyon 3 recover ~90% of Otay's leachate because waste generates more leachate than the LCRS was designed to handle; Board requested more information on the wells (7/20/2022), not provided as of the addendum.",
+      "source_url": "https://waterboards.ca.gov/sandiego/board_decisions/adopted_orders/1990/90-09_add_no5.pdf",
+      "source_date": "2023-12-13",
+      "evidence_grade": "A",
+      "facts": "VERIFIED HISTORICAL FACT (Addendum No. 5 to Order 90-09, adopted 12/13/2023, findings 5.a-5.d): Water Board NOV/Investigative Order R9-2016-0067 (7/11/2016) and Investigative Order R9-2020-0047 (4/30/2020) addressed excessive leachate production. Operator's LITR (12/30/2020; supplements 10/25/2021, 5/26/2022) reported waste generates more leachate than the LCRS is designed to manage, correlated with wet-waste acceptance; operator installed 102 dual-purpose extraction wells in lined Canyon 3 (without Board authorization) designed to remove landfill gas and leachate; LCRS recovers ~10% and dual-purpose wells ~90% of leachate generated; leachate head on Canyon 3 liner peaked Aug 2016 and is now below one foot. Board letter of 7/20/2022 requested more information on the wells; not provided at time of addendum. Canyon 3 (75.7 ac, composite liner + LCRS) receives all current waste. Operator comment (Responses to Comments, item6_sd5, 12/13/2023): wells installed 'to expedite leachate removal from the waste while maintaining LFG extraction' and Otay 'will continue to install/remove/modify GCCS as necessary'.",
+      "inferences": "INFERENCE: removing ~90% of site leachate through vertical extraction wells very likely uses downhole pumps (pneumatic or electric) and a liquids conveyance/control system, making this a large existing well-dewatering application with replacement/expansion potential; NOT documented - no source names pumps, pump type, count or vendor. INFERENCE: ongoing wet-waste acceptance and the operator's statement that it will keep modifying the GCCS suggest continuing well additions/replacements. Current (2026) status of the wells and leachate volumes is not verified.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Call Jesus Torres (GM, Otay Landfill Inc.) to ask how liquids are removed from the 102 dual-purpose extraction wells (pump type, count, failure/replacement rate, who services them); in parallel request from the San Diego Water Board the operator's response to the 7/20/2022 dual-purpose well information request and the latest semi-annual monitoring report (leachate volumes)."
+    },
+    {
+      "facility_name": "Otay Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Otay Landfill, Inc. (Republic Services)",
+      "signal_type": "Permit action",
+      "event_date": "2025-10-20",
+      "summary": "LEA Notice of Exemption for an amended Report of Facility Information: updates to the leachate collection and removal system, groundwater extraction system and LFG flare station, plus revised remaining capacity and estimated closure date (amendment content not seen).",
+      "source_url": "https://ceqanet.lci.ca.gov/2025100849",
+      "source_date": "2025-10-20",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (CEQAnet SCH 2025100849, NOE posted 10/20/2025, lead agency San Diego County Solid Waste LEA): RFI amendment includes updates to remaining site capacity and estimated closure date, and updates to the leachate collection and removal system, groundwater extraction system and landfill gas flare station; also removes HHW center, sludge mixing area and limited-volume transfer operation, and adds a proposed MRF and Type A/CDI recycling center. Applicant contact: Jesus Torres, General Manager, Otay Landfill, Inc.",
+      "inferences": "UNKNOWN/INFERENCE: whether the LCRS, groundwater-extraction and flare 'updates' describe new or changed pumping equipment or simply document existing systems is not known - the RFI amendment itself was not read. STATUS UNKNOWN; no construction or procurement found.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request the amended Report of Facility Information (Oct 2025) from Catherine Dean, San Diego County Solid Waste LEA, and read its LCRS, groundwater-extraction and flare-station sections for pump details and planned work."
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Jesus Torres",
+      "organization": "Otay Landfill, Inc. (Republic Services)",
+      "org_type": "Waste operator",
+      "title": "General Manager",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "jtorres@republicservices.com",
+      "email_status": "Unverified",
+      "phone": "(623) 340-2520",
+      "phone_status": "Unverified",
+      "facility_name": "Otay Landfill",
+      "state": "CA",
+      "source_url": "https://ceqanet.lci.ca.gov/2025100849",
+      "notes": "Named as Project Applicant on the 10/20/2025 RFI-amendment NOE (RECENT - CONTINUING ROLE UNCONFIRMED). Phone has a 623 (Arizona) area code, possibly a Republic regional/mobile number; site address 1700 Maxwell Road, Chula Vista, CA 91911. Ask: how leachate is removed from the 102 dual-purpose wells, pump type/count/failure rate, and who handles GCCS O&M."
+    },
+    {
+      "name": "Catherine Dean",
+      "organization": "San Diego County Solid Waste Local Enforcement Agency",
+      "org_type": "Regulator",
+      "title": "Supervising Environmental Health Specialist",
+      "functional_role": "Regulator",
+      "email": "Catherine.Dean@sdcounty.ca.gov",
+      "email_status": "Unverified",
+      "phone": "(619) 204-0702",
+      "phone_status": "Unverified",
+      "facility_name": "Otay Landfill",
+      "state": "CA",
+      "source_url": "https://ceqanet.lci.ca.gov/2025100849",
+      "notes": "Lead-agency contact on the 10/20/2025 RFI-amendment NOE; 5500 Overland Ave., Suite 170, San Diego, CA 92123. Source for a records request for the amended RFI."
+    }
+  ],
+  "audit": "Section 21 audit: (1) Dual-phase is not proof of a pump - the Water Board addendum says only that the 102 wells are 'designed to remove landfill gas and leachate' and recover ~90% of leachate; pump presence/type stays an INFERENCE and no LORENTZ technical fit is declared. Kept Technical Relevance at 3 (likely pumped application, major unknown = how liquid is lifted). (2) Currency: the well data come from the 2020-2022 LITR, cited in a 12/2023 order; nothing from 2024-2026 confirms the wells' current status or leachate volumes - Evidence held at 3, not 4, and the row is labeled VERIFIED HISTORICAL FACT. (3) No buying event: no bid, design package, well-replacement project or SDAPCD permit action found, so Timing = 2 and the site is Tier 2 (strong operating signal), not Tier 1. (4) The 2025 RFI amendment was not read; its LCRS/groundwater-extraction/flare 'updates' were NOT treated as a project - kept as a separate Monitor row with STATUS UNKNOWN. (5) Temperature: the only temperature item is the operator's 2023 comment about HOV/145F corrective-action reporting; no EPA R9 or SDAPCD HOV determination for Otay was found, and temperature was not treated as liquid evidence. (6) Did not rank on size alone - the tier rests on an agency-documented, site-specific leachate-extraction-via-wells condition. (7) Contacts limited to people named in the NOE; marked Unverified; the GM's 623 area code flagged.",
+  "limitations": "Hosts that refused: www.sdapcd.org (proxy 403 CONNECT) - SDAPCD Title V Statement of Basis, permit, semi-annual NSPS/NESHAP reports and the 2026 air-toxics presentation could not be read, so wellfield liquid/temperature records from the air district are unchecked; ceqanet.lci.ca.gov failed via WebFetch (DNS) but succeeded via curl. The amended RFI (Oct 2025) and its NOE PDF attachment were not read. Operator's response to the 7/20/2022 Water Board information request and any 2024-2026 semi-annual reports (GeoTracker) not located. No EPA R9 HOV letter for Otay surfaced (feeds and one search); absence in search is not proof of absence.",
+  "checked_date": "2026-12-02"
+}

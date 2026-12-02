@@ -4,45 +4,89 @@
   "facility_name": "West Contra Costa Landfill",
   "state": "CA",
   "epa_facility_id": "",
-  "operator": "West Contra Costa Sanitary Landfill, Inc. (Republic Services)",
+  "operator": "Republic Services",
   "owner": "West County Landfill, Inc. (Republic Services subsidiary, acquired May 2001) - per RWQCB Order R2-2022-0011",
   "public_private": "private",
   "disposition": "TIER 2",
   "eligibility_note": "ELIGIBLE. Closed 2010 (RWQCB closure certification 6/15/2011), but active liquid and gas systems documented: (1) RWQCB Order R2-2022-0011 (3/9/2022) - 10,000 ft perimeter LCRS drain, 8 electrically powered SCADA-controlled leachate sumps (QR-17S...QR-33S) plus 5 dual LFG/leachate extraction wells, leachate pumped to onsite tank and trucked to West County Wastewater District; condensate pumped via level sensors to the leachate system; Class II GCCS 106 wells (86 vertical, 20 horizontal). LCRS must be operated through post-closure and inward gradient maintained (Spec B.23, Prov. C.4). (2) BAAQMD Title V / Rule 8-34 semi-annual report (SCS Engineers for Republic, 5/31/2025): GCCS active with A-161 enclosed flare as the only control device; LFGTE engines S-5/S-6/S-37 decommission notice 10/16/2024; A-8 backup flare decommission notice 11/27/2023; BAAQMD PTO for a Leachate Treatment System (Cond. 25004). Capital/replacement work still possible (pump, controls, well rehabilitation).",
   "blocked_reason": "",
-  "scores": {"evidence_strength": 3, "commercial_timing": 2, "technical_relevance": 4},
+  "scores": {
+    "evidence_strength": 3,
+    "commercial_timing": 2,
+    "technical_relevance": 4
+  },
   "strongest_signal": "RWQCB Order R2-2022-0011 (3/9/2022, grade A, read): leachate inward gradient out of compliance at up to 8 well pairs since 2017, leachate mounding in the landfill interior, some LFG wells 'inundated'; since 2021 Republic reset pumps, video-surveyed and acid-washed clogged extraction wells, added level gauges/flow meters, upgraded SCADA and electrical; order required a work plan (due ~June 2022) and implementation of infrastructure changes to restore the inward gradient. Current (2023-2026) status of that corrective work is NOT VERIFIED.",
   "watch_trigger": "Upgrade toward Tier 1 if the Provision C.4(a)/(b) technical reports, the latest semi-annual groundwater/leachate monitoring report (Apr/Oct), or the new SF Bay closed-landfill General Order enrollment show new/replacement leachate extraction wells, pump replacement, or continued inward-gradient failures; also if a Long-Term Flood Protection Plan proposes LCRS/pump upgrades for sea-level rise. Downgrade if the gradient is shown consistently inward with no further work.",
   "review_date": "2027-02-15",
   "searches": [
-    {"query": "(feed) ca/feeds/epa_r9_hov_and_carb.json - BAAQMD Title V doc for site 216 (HOV wells)", "result": "useful"},
-    {"query": "(feed) ca/feeds/municipal_bids_agendas_ceqa.json - West Contra Costa (no findings in CEQA/bid sweep)", "result": "nothing"},
-    {"query": "curl BAAQMD a1840_wccc_landfill_053025 Title V semi-annual report PDF", "result": "useful"},
-    {"query": "West Contra Costa Sanitary Landfill Regional Water Board order post-closure leachate groundwater extraction", "result": "useful"},
-    {"query": "\"West Contra Costa\" landfill Richmond 2025 OR 2026 leachate pump OR gas collection OR closure project Republic", "result": "nothing"},
-    {"query": "curl waterboards.ca.gov R2-2022-0011.pdf and March 2022 item 6B staff summary", "result": "useful"},
-    {"query": "curl waterboards.ca.gov 2026 December tentative Closed Landfill General Order", "result": "useful"},
-    {"query": "\"West Contra Costa Sanitary Landfill\" inward gradient leachate extraction corrective action 2024 OR 2025 OR 2026", "result": "nothing"}
+    {
+      "query": "(feed) ca/feeds/epa_r9_hov_and_carb.json - BAAQMD Title V doc for site 216 (HOV wells)",
+      "result": "useful"
+    },
+    {
+      "query": "(feed) ca/feeds/municipal_bids_agendas_ceqa.json - West Contra Costa (no findings in CEQA/bid sweep)",
+      "result": "nothing"
+    },
+    {
+      "query": "curl BAAQMD a1840_wccc_landfill_053025 Title V semi-annual report PDF",
+      "result": "useful"
+    },
+    {
+      "query": "West Contra Costa Sanitary Landfill Regional Water Board order post-closure leachate groundwater extraction",
+      "result": "useful"
+    },
+    {
+      "query": "\"West Contra Costa\" landfill Richmond 2025 OR 2026 leachate pump OR gas collection OR closure project Republic",
+      "result": "nothing"
+    },
+    {
+      "query": "curl waterboards.ca.gov R2-2022-0011.pdf and March 2022 item 6B staff summary",
+      "result": "useful"
+    },
+    {
+      "query": "curl waterboards.ca.gov 2026 December tentative Closed Landfill General Order",
+      "result": "useful"
+    },
+    {
+      "query": "\"West Contra Costa Sanitary Landfill\" inward gradient leachate extraction corrective action 2024 OR 2025 OR 2026",
+      "result": "nothing"
+    }
   ],
   "documents_read": [
-    {"url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx", "title": "WCCSL combined NESHAP/NSPS/Rule 8-34 Semi-Annual, SSM and Title V Semi-Annual/ACC Report (Nov 2024-Apr 2025), SCS Engineers for Republic", "date": "2025-05-31"},
-    {"url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2022/R2-2022-0011.pdf", "title": "SF Bay RWQCB Order R2-2022-0011, Updated WDRs, West Contra Costa Sanitary Landfill", "date": "2022-03-09"},
-    {"url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/March/6b_ssr.pdf", "title": "RWQCB Staff Summary Report Item 6B (Nate Veale)", "date": "2022-03-09"},
-    {"url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2026/December/ClosedLandfill/closed_landfill_general_order.pdf", "title": "[Tentative] WDR General Order R2-2026-XXXX for Closed Landfill Facilities (enrolled facility list)", "date": "2026-12"}
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
+      "title": "WCCSL combined NESHAP/NSPS/Rule 8-34 Semi-Annual, SSM and Title V Semi-Annual/ACC Report (Nov 2024-Apr 2025), SCS Engineers for Republic",
+      "date": "2025-05-31"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2022/R2-2022-0011.pdf",
+      "title": "SF Bay RWQCB Order R2-2022-0011, Updated WDRs, West Contra Costa Sanitary Landfill",
+      "date": "2022-03-09"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/March/6b_ssr.pdf",
+      "title": "RWQCB Staff Summary Report Item 6B (Nate Veale)",
+      "date": "2022-03-09"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2026/December/ClosedLandfill/closed_landfill_general_order.pdf",
+      "title": "[Tentative] WDR General Order R2-2026-XXXX for Closed Landfill Facilities (enrolled facility list)",
+      "date": "2026-12"
+    }
   ],
   "signals": [
     {
       "facility_name": "West Contra Costa Landfill",
       "state": "CA",
       "epa_facility_id": "",
-      "operator": "West Contra Costa Sanitary Landfill, Inc. (Republic Services)",
+      "operator": "Republic Services",
       "signal_type": "Other regulatory / compliance",
       "event_date": "2022-03-09",
       "summary": "RWQCB Order R2-2022-0011 documents leachate-extraction performance problems at this closed bay-margin landfill: up to 8 monitoring well pairs often out of inward-gradient compliance since 2017, leachate mounding in the interior, inundated LFG wells; operator reset pumps, acid-washed clogged extraction wells, added level gauges/flow meters and upgraded SCADA/electrical (2021+). Order required a work plan and implementation of infrastructure changes to restore the inward gradient. Post-2022 status not verified.",
       "source_url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2022/R2-2022-0011.pdf",
       "source_date": "2022-03-09",
       "evidence_grade": "A",
-      "facts": "VERIFIED HISTORICAL FACT (Order R2-2022-0011, read): Finding 21 - leachate control relies on slurry-wall barrier and in-fill extraction; ~10,000 ft perimeter LCRS drain; extraction at 8 sumps (QR-17S, -20S, -21S, -22S, -24S, -26S, -28S, -33S) and 5 dual LFG/leachate extraction wells; sumps electrically powered and SCADA-controlled; as many as 8 well pairs often out of compliance since 2017; since Q1 2021 the Discharger re-set pumps, ran down-hole video surveys to identify well clogging, installed flow meters and live level gauges, improved check valves, audited/upgraded electrical, upgraded SCADA, re-developed and acid-washed extraction wells, redesigned the extraction plan. Finding 22 - leachate levels in the waste elevated vs surroundings, highest mid-landfill; certain LFG extraction wells are inundated. Finding 23 - 106 GCCS wells; condensate gravity-drained to low points and automatically pumped via level sensors to the leachate system (condensate:leachate ~1:280). Prohibition A.10 bans leachate buildup/mounding. Provision C.4(a) work plan for infrastructural changes due 90 days after adoption; C.4(b) implementation report 180 days after EO approval. Finding 20/Prov. C.5 - rising VOC trends outside barrier walls, investigation required. Prov. C.11 LTFPP (sea-level rise) due 3/31/2023, updated every 5 years. DOCUMENTED SIGNAL: Dec 2026 tentative SF Bay closed-landfill General Order lists this site (R2-2022-0011) as an enrolled facility with LTFPP, groundwater, FA and PFAS requirements, and requires annual LCRS testing and monthly sump inspection.",
+      "facts": "Operator legal entity: West Contra Costa Sanitary Landfill, Inc. (Republic Services). VERIFIED HISTORICAL FACT (Order R2-2022-0011, read): Finding 21 - leachate control relies on slurry-wall barrier and in-fill extraction; ~10,000 ft perimeter LCRS drain; extraction at 8 sumps (QR-17S, -20S, -21S, -22S, -24S, -26S, -28S, -33S) and 5 dual LFG/leachate extraction wells; sumps electrically powered and SCADA-controlled; as many as 8 well pairs often out of compliance since 2017; since Q1 2021 the Discharger re-set pumps, ran down-hole video surveys to identify well clogging, installed flow meters and live level gauges, improved check valves, audited/upgraded electrical, upgraded SCADA, re-developed and acid-washed extraction wells, redesigned the extraction plan. Finding 22 - leachate levels in the waste elevated vs surroundings, highest mid-landfill; certain LFG extraction wells are inundated. Finding 23 - 106 GCCS wells; condensate gravity-drained to low points and automatically pumped via level sensors to the leachate system (condensate:leachate ~1:280). Prohibition A.10 bans leachate buildup/mounding. Provision C.4(a) work plan for infrastructural changes due 90 days after adoption; C.4(b) implementation report 180 days after EO approval. Finding 20/Prov. C.5 - rising VOC trends outside barrier walls, investigation required. Prov. C.11 LTFPP (sea-level rise) due 3/31/2023, updated every 5 years. DOCUMENTED SIGNAL: Dec 2026 tentative SF Bay closed-landfill General Order lists this site (R2-2022-0011) as an enrolled facility with LTFPP, groundwater, FA and PFAS requirements, and requires annual LCRS testing and monthly sump inspection.",
       "inferences": "Recurring leachate-pump, well-clogging and level-control work on a large bay-margin site with an ongoing regulatory driver makes leachate extraction pumps, level sensors and controls a plausible recurring replacement need. COMPLETION STATUS NOT VERIFIED for the C.4 corrective actions (deadlines 2022-2023 have passed); whether new extraction wells or pumps were specified, and which pump types are installed, is UNKNOWN. Dual LFG/leachate wells are not proof of downhole pumps. Next LTFPP update (~2028) could drive LCRS changes - speculative.",
       "suggested_disposition": "Monitor",
       "suggested_next_action": "Request from SF Bay RWQCB (Land Disposal Program, GeoTracker file for R2-2022-0011) the Provision C.4(a) work plan, C.4(b) implementation report and the latest semi-annual corrective-action monitoring report; check for continued gradient failures and any pump/well replacement."
@@ -51,25 +95,82 @@
       "facility_name": "West Contra Costa Landfill",
       "state": "CA",
       "epa_facility_id": "",
-      "operator": "West Contra Costa Sanitary Landfill, Inc. (Republic Services)",
+      "operator": "Republic Services",
       "signal_type": "Other",
       "event_date": "2025-05-31",
       "summary": "BAAQMD semi-annual/Title V report (Nov 2024-Apr 2025): GCCS still active on a single flare (A-161) after LFG engines (notice 10/16/2024) and backup flare (11/27/2023) were decommissioned; ~20 wells/collectors temporarily disconnected for low methane/high oxygen; LCRS components connected to vacuum; all wells under 131 F. Shows a declining gas system, not a liquid problem.",
       "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
       "source_date": "2025-05-31",
       "evidence_grade": "A",
-      "facts": "VERIFIED CURRENT FACT (report read; period Nov 2024-Apr 2025): A-161 enclosed flare (installed Nov 2017) is the only control device; S-5/S-6/S-37 engines decommission notice 10/16/2024 and being removed; A-8 flare decommission notice 11/27/2023. GCCS includes vertical wells, horizontal collectors and LCRS components under vacuum (Cond. 25293 Part 7). 33 wells/collectors approved for 15% O2 HOV as of 10/31/2020. Table 2 lists many Class I/II wells temporarily disconnected under Cond. 25293 7(c)(ii) (low methane/high O2). No wellhead temperature over 131 F. One leak at the blower condensate drain (corrected). BAAQMD PTO exists for a Leachate Treatment System (Cond. 25004). Prepared by SCS Engineers (Meghan Caesar, PM); Environmental Manager Brent Beveridge.",
+      "facts": "Operator legal entity: West Contra Costa Sanitary Landfill, Inc. (Republic Services). VERIFIED CURRENT FACT (report read; period Nov 2024-Apr 2025): A-161 enclosed flare (installed Nov 2017) is the only control device; S-5/S-6/S-37 engines decommission notice 10/16/2024 and being removed; A-8 flare decommission notice 11/27/2023. GCCS includes vertical wells, horizontal collectors and LCRS components under vacuum (Cond. 25293 Part 7). 33 wells/collectors approved for 15% O2 HOV as of 10/31/2020. Table 2 lists many Class I/II wells temporarily disconnected under Cond. 25293 7(c)(ii) (low methane/high O2). No wellhead temperature over 131 F. One leak at the blower condensate drain (corrected). BAAQMD PTO exists for a Leachate Treatment System (Cond. 25004). Prepared by SCS Engineers (Meghan Caesar, PM); Environmental Manager Brent Beveridge.",
       "inferences": "Falling gas quality and decommissioned energy plant suggest little GCCS expansion capital; gas-side Lorentz opportunity is weak. Liquid opportunity rests on the leachate side. The HOV approvals reflect low methane/air intrusion, NOT liquid loading.",
       "suggested_disposition": "Monitor",
       "suggested_next_action": "When speaking with the site, ask whether any gas wells are taken off-line because of liquid (inundation) rather than low methane, and whether they dewater those wells."
     }
   ],
   "contacts": [
-    {"name": "Brent Beveridge", "organization": "West Contra Costa Sanitary Landfill (Republic Services)", "org_type": "Waste operator", "title": "Environmental Manager", "functional_role": "Site decision-maker (EM/GOM)", "email": "bbeveridge@republicservices.com", "email_status": "Unverified", "phone": "510-970-7246", "phone_status": "Unverified", "facility_name": "West Contra Costa Landfill", "state": "CA", "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx", "notes": "Signed the 5/31/2025 BAAQMD submittal cover letter. RECENT - CONTINUING ROLE UNCONFIRMED. Phone is the site letterhead number, not a direct line. Ask: status of the inward-gradient corrective work and any planned leachate pump/well replacement."},
-    {"name": "Ken Lewis", "organization": "West Contra Costa Sanitary Landfill (Republic Services)", "org_type": "Waste operator", "title": "", "functional_role": "Other", "email": "", "email_status": "", "phone": "", "phone_status": "", "facility_name": "West Contra Costa Landfill", "state": "CA", "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx", "notes": "cc'd on the 5/31/2025 submittal as site staff; title/role not stated. UNKNOWN role."},
-    {"name": "Meghan Caesar", "organization": "SCS Engineers (Pleasanton)", "org_type": "Civil engineering firm", "title": "Project Manager", "functional_role": "Project engineer", "email": "", "email_status": "", "phone": "925-426-0080", "phone_status": "Unverified", "facility_name": "West Contra Costa Landfill", "state": "CA", "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx", "notes": "PM for the air compliance (GCCS) report, May 2025; SCS Field Services does wellfield monitoring. Role proven only for air compliance reporting/monitoring, not leachate system design. Phone is the SCS Pleasanton office."},
-    {"name": "Nate Veale", "organization": "SF Bay Regional Water Quality Control Board", "org_type": "Regulator", "title": "Staff (author of Item 6B staff summary)", "functional_role": "Regulator", "email": "", "email_status": "", "phone": "", "phone_status": "", "facility_name": "West Contra Costa Landfill", "state": "CA", "source_url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/March/6b_ssr.pdf", "notes": "HISTORICAL (2022). Case staff for Order R2-2022-0011; current assignment unconfirmed. Use for records requests only."}
+    {
+      "name": "Brent Beveridge",
+      "organization": "West Contra Costa Sanitary Landfill (Republic Services)",
+      "org_type": "Waste operator",
+      "title": "Environmental Manager",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "bbeveridge@republicservices.com",
+      "email_status": "Unverified",
+      "phone": "510-970-7246",
+      "phone_status": "Unverified",
+      "facility_name": "West Contra Costa Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
+      "notes": "Signed the 5/31/2025 BAAQMD submittal cover letter. RECENT - CONTINUING ROLE UNCONFIRMED. Phone is the site letterhead number, not a direct line. Ask: status of the inward-gradient corrective work and any planned leachate pump/well replacement."
+    },
+    {
+      "name": "Ken Lewis",
+      "organization": "West Contra Costa Sanitary Landfill (Republic Services)",
+      "org_type": "Waste operator",
+      "title": "",
+      "functional_role": "Other",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "West Contra Costa Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
+      "notes": "cc'd on the 5/31/2025 submittal as site staff; title/role not stated. UNKNOWN role."
+    },
+    {
+      "name": "Meghan Caesar",
+      "organization": "SCS Engineers (Pleasanton)",
+      "org_type": "Civil engineering firm",
+      "title": "Project Manager",
+      "functional_role": "Project engineer",
+      "email": "",
+      "email_status": "",
+      "phone": "925-426-0080",
+      "phone_status": "Unverified",
+      "facility_name": "West Contra Costa Landfill",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
+      "notes": "PM for the air compliance (GCCS) report, May 2025; SCS Field Services does wellfield monitoring. Role proven only for air compliance reporting/monitoring, not leachate system design. Phone is the SCS Pleasanton office."
+    },
+    {
+      "name": "Nate Veale",
+      "organization": "SF Bay Regional Water Quality Control Board",
+      "org_type": "Regulator",
+      "title": "Staff (author of Item 6B staff summary)",
+      "functional_role": "Regulator",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "West Contra Costa Landfill",
+      "state": "CA",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2022/March/6b_ssr.pdf",
+      "notes": "HISTORICAL (2022). Case staff for Order R2-2022-0011; current assignment unconfirmed. Use for records requests only."
+    }
   ],
   "audit": "Process A s.21 audit: (1) Eligibility resolved from primary documents (both read), not from the feed excerpt: active LCRS with pumped sumps and active GCCS. (2) The feed's HOV oxygen approvals were NOT treated as a liquid signal - they reflect low methane/air intrusion; the gas system is shrinking (engines and backup flare decommissioned), so no gas-side capital opportunity is claimed. (3) The liquid signal is a documented, regulator-stated leachate extraction problem (pumps reset, clogged wells, mounding, inundated LFG wells) - genuine pumped application, hence relevance 4 - but it is from 2022; the C.4 corrective deadlines (2022-2023) have passed and completion/outcome is NOT VERIFIED, so it was held at Tier 2 (operating condition, no current buying event), timing 2, not Tier 1. (4) Dual LFG/leachate wells were not assumed to hold downhole pumps; pump type at sumps is unknown. (5) The Dec 2026 tentative General Order is a regulatory change, not an equipment project. (6) Consultant role limited to what is shown (SCS - air compliance/monitoring). (7) No 2023-2026 Water Board self-monitoring report was located or read - the main gap. No hosts refused this session.",
-  "checked_date": "2026-12-02"
+  "checked_date": "2026-12-02",
+  "operator_legal_entity": "West Contra Costa Sanitary Landfill, Inc. (Republic Services)"
 }

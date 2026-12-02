@@ -1,126 +1,127 @@
 {
- "site_id": "1000",
- "swis": "19-AA-0012",
- "facility_name": "Scholl Canyon Landfill",
- "state": "CA",
- "epa_facility_id": "",
- "operator": "Sanitation Districts of Los Angeles County (operator, under JPA with City of Glendale and County of Los Angeles)",
- "owner": "City of Glendale and County of Los Angeles (land also owned in part by Southern California Edison); per LARWQCB Order R4-2019-0037",
- "public_private": "Public",
- "disposition": "TIER 3",
- "eligibility_note": "",
- "blocked_reason": "",
- "scores": {
-  "evidence_strength": 2,
-  "commercial_timing": 2,
-  "technical_relevance": 2
- },
- "strongest_signal": "Active unlined Class III landfill nearing final closure. In 2019 LACSD projected final closure in 2027 (LARWQCB Order R4-2019-0037); an undated Glendale News-Press snippet (search excerpt only, not opened) puts closure in mid-to-late 2027. The existing liquid-handling infrastructure is documented as of 2019: 137 vertical LFG wells, ~82,000 ft of collection trenches, condensate management systems (~2,000 gpd condensate, air-stripped and sewered), and a toe-barrier leachate/groundwater extraction system with dedicated pumps plus Sump 2. Final closure and the GWP biogas engine plant (status unverified) could bring GCCS/condensate work, but no current design, bid or liquid-scope record was found. The feed's Glendale RFP 26-18 lead is Glendale, ARIZONA, not this site.",
- "watch_trigger": "LACSD/Glendale final closure plan or closure-construction bid for Scholl Canyon (final cover plus GCCS/condensate modifications); Glendale City Council item on Scholl Canyon closure, wasteshed or biogas plant; GWP Biogas Renewable Generation Project commissioning, or a new SCAQMD permit for the plant or for GCCS changes; a revised LARWQCB WDR or closure-plan approval.",
- "review_date": "2027-03-01",
- "searches": [
-  {
-   "query": "Statewide feeds ca/feeds/*.json for Scholl Canyon / 19-AA-0012",
-   "result": "useful"
+  "site_id": "1000",
+  "swis": "19-AA-0012",
+  "facility_name": "Scholl Canyon Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Sanitation Districts of Los Angeles County",
+  "owner": "City of Glendale and County of Los Angeles (land also owned in part by Southern California Edison); per LARWQCB Order R4-2019-0037",
+  "public_private": "Public",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 2,
+    "commercial_timing": 2,
+    "technical_relevance": 2
   },
-  {
-   "query": "Glendale City Council RFP 26-18 landfill gas collection system operations maintenance Scholl Canyon award 2026",
-   "result": "useful"
-  },
-  {
-   "query": "Scholl Canyon Landfill 2026 closure OR expansion decision Glendale",
-   "result": "useful"
-  },
-  {
-   "query": "FETCH highergov RFP 26-18 listing, glendaleca.gov showpublisheddocument 82006 and 82957, glendaleaz.gov Notice of Intent to Award (WebFetch DNS not resolved; curl through proxy returned no response)",
-   "result": "blocked"
-  },
-  {
-   "query": "FETCH ceqanet.lci.ca.gov/2026051147 (Scholl Canyon Landfill Rate Ordinance NOE)",
-   "result": "useful"
-  },
-  {
-   "query": "Scholl Canyon landfill closure 2027 Glendale council wasteshed analysis update March 2026",
-   "result": "useful"
-  },
-  {
-   "query": "Scholl Canyon biogas renewable generation project Glendale Water and Power construction status 2025 2026",
-   "result": "useful"
-  },
-  {
-   "query": "Scholl Canyon Landfill gas collection system SCAQMD permit condensate wells OR \"higher operating value\" OR leachate",
-   "result": "useful"
-  },
-  {
-   "query": "FETCH LARWQCB Order R4-2019-0037 WDR package (waterboards.ca.gov)",
-   "result": "useful"
-  },
-  {
-   "query": "Glendale Arizona landfill RFP 26-18 landfill methane gas collection system operations maintenance monitoring",
-   "result": "useful"
-  },
-  {
-   "query": "Glendale News-Press Scholl Canyon landfill 2026 biogas OR closure OR council",
-   "result": "nothing"
-  },
-  {
-   "query": "FETCH lacsd.org Scholl Canyon facility page (proxy 403)",
-   "result": "blocked"
-  }
- ],
- "documents_read": [
-  {
-   "url": "https://www.waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/2846_R4-2019-0037_WDR_PKG.pdf",
-   "title": "LARWQCB Revised WDRs, Scholl Canyon Landfill, Order No. R4-2019-0037 (CI-2846), with transmittal letter to LACSD",
-   "date": "2019-03-25"
-  },
-  {
-   "url": "https://ceqanet.lci.ca.gov/2026051147",
-   "title": "NOE - Scholl Canyon Landfill Rate Ordinance (LACSD), rates effective 7/1/2026",
-   "date": "2026-05-28"
-  }
- ],
- "signals": [
-  {
-   "facility_name": "Scholl Canyon Landfill",
-   "state": "CA",
-   "epa_facility_id": "",
-   "operator": "Sanitation Districts of Los Angeles County (operator, under JPA with City of Glendale and County of Los Angeles)",
-   "signal_type": "Other",
-   "event_date": "2019-03-14",
-   "summary": "This is a closure watch item, not a current project. The landfill is active and LACSD projected final closure in 2027 (2019 WDR). An undated news snippet, not opened, also says mid-to-late 2027. The WDR documents an extensive GCCS with condensate management, about 2,000 gpd of condensate, and a toe-barrier leachate/groundwater extraction system with dedicated pumps. Final closure may require GCCS and condensate changes and continued postclosure liquid pumping. No closure-construction design, bid or liquid scope was found.",
-   "source_url": "https://www.waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/2846_R4-2019-0037_WDR_PKG.pdf",
-   "source_date": "2019-03-25",
-   "evidence_grade": "A",
-   "facts": "[VERIFIED HISTORICAL FACT, LARWQCB Order R4-2019-0037, adopted 3/14/2019] Class III MSW landfill at 3001 Scholl Canyon Rd, Glendale. Owned by the City of Glendale and County of LA and operated by LACSD under a JPA. Unlined: no LCRS is described for the active Scholl Canyon area. Remaining capacity as of 9/2018 was ~3.4M tons; intake was ~1,271 tpd. LACSD projected final closure in 2027. A Partial Final Closure Plan (July 2018) proposed an ET final cover on ~45 acres of side slopes. The GCCS had 137 vertical LFG wells and ~82,000 lf of collection trenches with laterals, headers and condensate management systems, and the order said 'additional trenches and wells will be installed'. LFG was compressed on site and burned at the City's Grayson Power Plant, with excess going to a flare station (3 blowers, 12 flares). Condensate was ~2,000 gpd, treated by air stripper/degreaser and discharged to the Glendale sewer (IWD Permit W-3835). The 1987 toe barrier has extraction wells with dedicated pumps and a pump house to the sewer. Sump 2 (installed 2000) and CAP bedrock extraction wells EW1B-EW5B plus EW3R (2017) are also in place. [VERIFIED CURRENT FACT, CEQAnet NOE 2026051147, posted 5/28/2026] LACSD adopted a Scholl Canyon Landfill rate ordinance effective 7/1/2026 for operation, maintenance, repair and replacement of the facility (contact: Debra Bogdanoff, Senior Engineer, LACSD).",
-   "inferences": "[INFERENCE] Final closure around 2027 would likely include final cover construction with GCCS well/header/condensate modifications, and a 30+ year postclosure period with continued condensate and toe-barrier pumping. The liquid scope and timing are not documented. [UNKNOWN] Current well count, condensate volumes and any liquid-loading or pump issues. The 2019 figures may be outdated. [UNKNOWN] Whether the 2027 closure date still holds: the 2027 news snippet is undated and was not opened. Elevated-temperature or HOV records: none found (absence in search is not absence of records).",
-   "suggested_disposition": "Monitor",
-   "suggested_next_action": "Ask LACSD Solid Waste (Scholl Canyon closure engineering) for the final closure plan schedule and whether closure construction includes GCCS/condensate sump or pump work. Also request the current SCAQMD Rule 1150.1 GCCS reports for Scholl Canyon."
-  },
-  {
-   "facility_name": "Scholl Canyon Landfill",
-   "state": "CA",
-   "epa_facility_id": "",
-   "operator": "City of Glendale (Glendale Water & Power)",
-   "signal_type": "Capital project",
-   "event_date": "2023-08-29",
-   "summary": "GWP's Biogas Renewable Generation Project: an engine plant of about 11 MW net on about 2 acres at the landfill, using its LFG. The EIR was certified 11/30/2021 and SCAQMD filed an NOD on 8/29/2023. A search excerpt of the city timeline lists startup/commissioning for March-June 2025 and substantial completion for June 2026. Neither completion nor commissioning was verified (COMPLETION STATUS NOT VERIFIED). Gas conditioning would produce condensate, but no pump or liquid scope is documented.",
-   "source_url": "https://www.glendaleca.gov/government/departments/glendale-water-and-power/projects/biogas-timeline",
-   "source_date": "",
-   "evidence_grade": "B",
-   "facts": "[DOCUMENTED SIGNAL, statewide feed plus search excerpts; source page NOT opened because www.glendaleca.gov did not resolve, so kept at grade B] Glendale's Biogas Renewable Generation Project is ~11 MW net (12 MW in the CEQA filing, SCH 2017081062) on ~2 acres of Scholl Canyon Landfill, using its LFG. The Final EIR was certified and the CUP approved in November 2021. The SCAQMD responsible-agency NOD is dated 8/29/2023. The city timeline excerpt lists startup/TAB/commissioning for Mar-Jun 2025 and substantial completion for Jun 2026.",
-   "inferences": "[INFERENCE] If the plant is built, it is probably at or near completion, so the main equipment window has likely passed. Remaining value would be condensate handling at gas conditioning, or a GCCS tune-up to supply the engines. [UNKNOWN] Construction or commissioning status as of 12/2026, and the outcome of the resident lawsuit reported in 2023.",
-   "suggested_disposition": "Monitor",
-   "suggested_next_action": "Ask GWP (biogas project manager) whether the Scholl Canyon biogas plant is commissioned and who handles gas conditioning/condensate at the plant. Alternatively, request the SCAQMD permit to construct/operate for the engines."
-  }
- ],
- "contacts": [],
- "limitations": [
-  "Refused hosts: www.glendaleca.gov (WebFetch DNS not resolved; curl no response), www.highergov.com (same), www.glendaleaz.gov (curl no response), samsearch.co (curl no response), lacsd.org (proxy 403).",
-  "Glendale CA City Council agendas and staff reports could not be opened, so the March 2026 'Scholl Canyon Landfill Operations, Closure, and Wasteshed Analysis Update' forecast item and any 2026 closure decision are unverified.",
-  "No SCAQMD Scholl Canyon permit or Rule 1150.1 report was found by search, and no EPA R9 HOV item was found (consistent with the epa_r9_hov_and_carb.json feed).",
-  "Statewide feed error: municipal_bids_agendas_ceqa.json attributes 'Glendale RFP 26-18' (LFG O&M, posted 2/4/2026, due 2/23/2026) to Scholl Canyon. Search results (highergov URL slug 'az-rfp-26-18', SamSearch 'ARIZONA · GLENDALE', glendaleaz.gov Notice of Intent to Award) show it is a City of Glendale, Arizona solicitation for its municipal landfill (11480 W. Glendale Ave). It was dropped from this site. It may be a lead for the AZ sweep."
- ],
- "audit": "Process A s.21 audit. (1) Checked the feed's grade-B lead 'Glendale RFP 26-18' and REMOVED it: the listing is Glendale, AZ, not Glendale, CA. Keeping it would have wrongly shown Scholl Canyon as having a live procurement. (2) Treated condensate existence (2,000 gpd, 2019) as infrastructure, not a pumping requirement or a buying event. (3) Did not assume the toe-barrier 'dedicated pumps' are still installed or due for replacement. (4) Did not treat the biogas plant as an upcoming opportunity: its scheduled completion (June 2026) has passed, completion is unverified, and its source page could not be opened (grade B). (5) Treated the 2027 closure as a projection: the 2019 WDR is historical, and the 2027 news snippet is undated and unopened. Closure liquid scope is unknown, so this is Tier 3 (upcoming closure/GCCS work, liquid scope unknown), not Tier 2. (6) No temperature/HOV evidence was found and none was inferred. (7) No LORENTZ technical fit is claimed. No contacts were added (Tier 3). Debra Bogdanoff (LACSD) is named only in the NOE facts.",
- "checked_date": "2026-12-02"
+  "strongest_signal": "Active unlined Class III landfill nearing final closure. In 2019 LACSD projected final closure in 2027 (LARWQCB Order R4-2019-0037); an undated Glendale News-Press snippet (search excerpt only, not opened) puts closure in mid-to-late 2027. The existing liquid-handling infrastructure is documented as of 2019: 137 vertical LFG wells, ~82,000 ft of collection trenches, condensate management systems (~2,000 gpd condensate, air-stripped and sewered), and a toe-barrier leachate/groundwater extraction system with dedicated pumps plus Sump 2. Final closure and the GWP biogas engine plant (status unverified) could bring GCCS/condensate work, but no current design, bid or liquid-scope record was found. The feed's Glendale RFP 26-18 lead is Glendale, ARIZONA, not this site.",
+  "watch_trigger": "LACSD/Glendale final closure plan or closure-construction bid for Scholl Canyon (final cover plus GCCS/condensate modifications); Glendale City Council item on Scholl Canyon closure, wasteshed or biogas plant; GWP Biogas Renewable Generation Project commissioning, or a new SCAQMD permit for the plant or for GCCS changes; a revised LARWQCB WDR or closure-plan approval.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {
+      "query": "Statewide feeds ca/feeds/*.json for Scholl Canyon / 19-AA-0012",
+      "result": "useful"
+    },
+    {
+      "query": "Glendale City Council RFP 26-18 landfill gas collection system operations maintenance Scholl Canyon award 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Scholl Canyon Landfill 2026 closure OR expansion decision Glendale",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH highergov RFP 26-18 listing, glendaleca.gov showpublisheddocument 82006 and 82957, glendaleaz.gov Notice of Intent to Award (WebFetch DNS not resolved; curl through proxy returned no response)",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH ceqanet.lci.ca.gov/2026051147 (Scholl Canyon Landfill Rate Ordinance NOE)",
+      "result": "useful"
+    },
+    {
+      "query": "Scholl Canyon landfill closure 2027 Glendale council wasteshed analysis update March 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Scholl Canyon biogas renewable generation project Glendale Water and Power construction status 2025 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Scholl Canyon Landfill gas collection system SCAQMD permit condensate wells OR \"higher operating value\" OR leachate",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH LARWQCB Order R4-2019-0037 WDR package (waterboards.ca.gov)",
+      "result": "useful"
+    },
+    {
+      "query": "Glendale Arizona landfill RFP 26-18 landfill methane gas collection system operations maintenance monitoring",
+      "result": "useful"
+    },
+    {
+      "query": "Glendale News-Press Scholl Canyon landfill 2026 biogas OR closure OR council",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH lacsd.org Scholl Canyon facility page (proxy 403)",
+      "result": "blocked"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/2846_R4-2019-0037_WDR_PKG.pdf",
+      "title": "LARWQCB Revised WDRs, Scholl Canyon Landfill, Order No. R4-2019-0037 (CI-2846), with transmittal letter to LACSD",
+      "date": "2019-03-25"
+    },
+    {
+      "url": "https://ceqanet.lci.ca.gov/2026051147",
+      "title": "NOE - Scholl Canyon Landfill Rate Ordinance (LACSD), rates effective 7/1/2026",
+      "date": "2026-05-28"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Scholl Canyon Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Sanitation Districts of Los Angeles County",
+      "signal_type": "Other",
+      "event_date": "2019-03-14",
+      "summary": "This is a closure watch item, not a current project. The landfill is active and LACSD projected final closure in 2027 (2019 WDR). An undated news snippet, not opened, also says mid-to-late 2027. The WDR documents an extensive GCCS with condensate management, about 2,000 gpd of condensate, and a toe-barrier leachate/groundwater extraction system with dedicated pumps. Final closure may require GCCS and condensate changes and continued postclosure liquid pumping. No closure-construction design, bid or liquid scope was found.",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/2846_R4-2019-0037_WDR_PKG.pdf",
+      "source_date": "2019-03-25",
+      "evidence_grade": "A",
+      "facts": "Operator detail: Sanitation Districts of Los Angeles County (operator, under JPA with City of Glendale and County of Los Angeles). [VERIFIED HISTORICAL FACT, LARWQCB Order R4-2019-0037, adopted 3/14/2019] Class III MSW landfill at 3001 Scholl Canyon Rd, Glendale. Owned by the City of Glendale and County of LA and operated by LACSD under a JPA. Unlined: no LCRS is described for the active Scholl Canyon area. Remaining capacity as of 9/2018 was ~3.4M tons; intake was ~1,271 tpd. LACSD projected final closure in 2027. A Partial Final Closure Plan (July 2018) proposed an ET final cover on ~45 acres of side slopes. The GCCS had 137 vertical LFG wells and ~82,000 lf of collection trenches with laterals, headers and condensate management systems, and the order said 'additional trenches and wells will be installed'. LFG was compressed on site and burned at the City's Grayson Power Plant, with excess going to a flare station (3 blowers, 12 flares). Condensate was ~2,000 gpd, treated by air stripper/degreaser and discharged to the Glendale sewer (IWD Permit W-3835). The 1987 toe barrier has extraction wells with dedicated pumps and a pump house to the sewer. Sump 2 (installed 2000) and CAP bedrock extraction wells EW1B-EW5B plus EW3R (2017) are also in place. [VERIFIED CURRENT FACT, CEQAnet NOE 2026051147, posted 5/28/2026] LACSD adopted a Scholl Canyon Landfill rate ordinance effective 7/1/2026 for operation, maintenance, repair and replacement of the facility (contact: Debra Bogdanoff, Senior Engineer, LACSD).",
+      "inferences": "[INFERENCE] Final closure around 2027 would likely include final cover construction with GCCS well/header/condensate modifications, and a 30+ year postclosure period with continued condensate and toe-barrier pumping. The liquid scope and timing are not documented. [UNKNOWN] Current well count, condensate volumes and any liquid-loading or pump issues. The 2019 figures may be outdated. [UNKNOWN] Whether the 2027 closure date still holds: the 2027 news snippet is undated and was not opened. Elevated-temperature or HOV records: none found (absence in search is not absence of records).",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask LACSD Solid Waste (Scholl Canyon closure engineering) for the final closure plan schedule and whether closure construction includes GCCS/condensate sump or pump work. Also request the current SCAQMD Rule 1150.1 GCCS reports for Scholl Canyon."
+    },
+    {
+      "facility_name": "Scholl Canyon Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Sanitation Districts of Los Angeles County",
+      "signal_type": "Capital project",
+      "event_date": "2023-08-29",
+      "summary": "GWP's Biogas Renewable Generation Project: an engine plant of about 11 MW net on about 2 acres at the landfill, using its LFG. The EIR was certified 11/30/2021 and SCAQMD filed an NOD on 8/29/2023. A search excerpt of the city timeline lists startup/commissioning for March-June 2025 and substantial completion for June 2026. Neither completion nor commissioning was verified (COMPLETION STATUS NOT VERIFIED). Gas conditioning would produce condensate, but no pump or liquid scope is documented.",
+      "source_url": "https://www.glendaleca.gov/government/departments/glendale-water-and-power/projects/biogas-timeline",
+      "source_date": "",
+      "evidence_grade": "B",
+      "facts": "Project owner for this item: City of Glendale (Glendale Water & Power). Site operator: Sanitation Districts of Los Angeles County (under a JPA with the City of Glendale and County of Los Angeles). [DOCUMENTED SIGNAL, statewide feed plus search excerpts; source page NOT opened because www.glendaleca.gov did not resolve, so kept at grade B] Glendale's Biogas Renewable Generation Project is ~11 MW net (12 MW in the CEQA filing, SCH 2017081062) on ~2 acres of Scholl Canyon Landfill, using its LFG. The Final EIR was certified and the CUP approved in November 2021. The SCAQMD responsible-agency NOD is dated 8/29/2023. The city timeline excerpt lists startup/TAB/commissioning for Mar-Jun 2025 and substantial completion for Jun 2026.",
+      "inferences": "[INFERENCE] If the plant is built, it is probably at or near completion, so the main equipment window has likely passed. Remaining value would be condensate handling at gas conditioning, or a GCCS tune-up to supply the engines. [UNKNOWN] Construction or commissioning status as of 12/2026, and the outcome of the resident lawsuit reported in 2023.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask GWP (biogas project manager) whether the Scholl Canyon biogas plant is commissioned and who handles gas conditioning/condensate at the plant. Alternatively, request the SCAQMD permit to construct/operate for the engines."
+    }
+  ],
+  "contacts": [],
+  "limitations": [
+    "Refused hosts: www.glendaleca.gov (WebFetch DNS not resolved; curl no response), www.highergov.com (same), www.glendaleaz.gov (curl no response), samsearch.co (curl no response), lacsd.org (proxy 403).",
+    "Glendale CA City Council agendas and staff reports could not be opened, so the March 2026 'Scholl Canyon Landfill Operations, Closure, and Wasteshed Analysis Update' forecast item and any 2026 closure decision are unverified.",
+    "No SCAQMD Scholl Canyon permit or Rule 1150.1 report was found by search, and no EPA R9 HOV item was found (consistent with the epa_r9_hov_and_carb.json feed).",
+    "Statewide feed error: municipal_bids_agendas_ceqa.json attributes 'Glendale RFP 26-18' (LFG O&M, posted 2/4/2026, due 2/23/2026) to Scholl Canyon. Search results (highergov URL slug 'az-rfp-26-18', SamSearch 'ARIZONA \u00b7 GLENDALE', glendaleaz.gov Notice of Intent to Award) show it is a City of Glendale, Arizona solicitation for its municipal landfill (11480 W. Glendale Ave). It was dropped from this site. It may be a lead for the AZ sweep."
+  ],
+  "audit": "Process A s.21 audit. (1) Checked the feed's grade-B lead 'Glendale RFP 26-18' and REMOVED it: the listing is Glendale, AZ, not Glendale, CA. Keeping it would have wrongly shown Scholl Canyon as having a live procurement. (2) Treated condensate existence (2,000 gpd, 2019) as infrastructure, not a pumping requirement or a buying event. (3) Did not assume the toe-barrier 'dedicated pumps' are still installed or due for replacement. (4) Did not treat the biogas plant as an upcoming opportunity: its scheduled completion (June 2026) has passed, completion is unverified, and its source page could not be opened (grade B). (5) Treated the 2027 closure as a projection: the 2019 WDR is historical, and the 2027 news snippet is undated and unopened. Closure liquid scope is unknown, so this is Tier 3 (upcoming closure/GCCS work, liquid scope unknown), not Tier 2. (6) No temperature/HOV evidence was found and none was inferred. (7) No LORENTZ technical fit is claimed. No contacts were added (Tier 3). Debra Bogdanoff (LACSD) is named only in the NOE facts.",
+  "checked_date": "2026-12-02",
+  "operator_legal_entity": "Sanitation Districts of Los Angeles County (operator, under JPA with City of Glendale and County of Los Angeles)"
 }

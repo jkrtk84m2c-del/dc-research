@@ -4,43 +4,80 @@
   "facility_name": "Recology Hay Road Landfill",
   "state": "CA",
   "epa_facility_id": "",
-  "operator": "Recology Hay Road (Recology)",
+  "operator": "Recology",
   "owner": "Recology Hay Road (Recology)",
   "public_private": "Private",
   "disposition": "TIER 3",
   "eligibility_note": "",
   "blocked_reason": "",
-  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 3},
+  "scores": {
+    "evidence_strength": 2,
+    "commercial_timing": 2,
+    "technical_relevance": 3
+  },
   "strongest_signal": "Central Valley Water Board WDR R5-2022-0047 (adopted 10 June 2022) documents that every LF-3 and LF-4 LCRS sump has a dedicated submersible pump with a level sensor, external pump controls and min/max level switches, all powered by solar cells at each sump. It also lists planned Class II modules (DM-8.2, DM-8.3, DM-8.4, DM-9.2, DM-2.3, DM-10, DM-11.3), and the next DM-8 module will drain to a new LCRS sump. No 2023-2026 design, CQA, bid or construction record for any new module was found, so status is UNKNOWN. No current gas-well liquid, HOV or YSAQMD item was found.",
   "watch_trigger": "A design report, CQA plan or construction notice for the next DM-8 (south of DM-8.1, replacing temporary sumps), DM-9.2, DM-2.3, DM-10 or DM-11.3 module (new LCRS sump pump plus controls); the LCRS Sump O&M Plan Update or Landfill Gas Controls Evaluation and O&M Plan Update required by WDR R5-2022-0047 (Time Schedule L.15); any YSAQMD permit or semi-annual report, EPA R9 HOV request or CARB LMR item citing liquid-filled wells.",
   "review_date": "2027-04-05",
   "searches": [
-    {"query": "Statewide feeds ca/feeds/*.json for Hay Road / 48-AA-0002", "result": "nothing"},
-    {"query": "Recology Hay Road Landfill Yolo-Solano AQMD gas collection wells liquid OR watered OR leachate 2025 2026", "result": "useful"},
-    {"query": "Hay Road Landfill Central Valley Water Board waste discharge requirements order leachate new module DM-2", "result": "useful"},
-    {"query": "Recology Hay Road landfill new module DM-8 OR DM-9 construction 2025 2026 expansion Solano County", "result": "nothing"},
-    {"query": "\"Hay Road\" landfill Vacaville Title V permit Yolo-Solano air district OR higher operating value OR wellhead temperature OR landfill methane regulation", "result": "nothing"},
-    {"query": "\"Hay Road\" Recology DM-8.2 / DM-9.2 / DM-2.3 / DM-11.3 construction quality assurance report", "result": "nothing"},
-    {"query": "FETCH https://ceqanet.lci.ca.gov/Project/2018032031 (WebFetch: DNS not resolved)", "result": "blocked"}
+    {
+      "query": "Statewide feeds ca/feeds/*.json for Hay Road / 48-AA-0002",
+      "result": "nothing"
+    },
+    {
+      "query": "Recology Hay Road Landfill Yolo-Solano AQMD gas collection wells liquid OR watered OR leachate 2025 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Hay Road Landfill Central Valley Water Board waste discharge requirements order leachate new module DM-2",
+      "result": "useful"
+    },
+    {
+      "query": "Recology Hay Road landfill new module DM-8 OR DM-9 construction 2025 2026 expansion Solano County",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Hay Road\" landfill Vacaville Title V permit Yolo-Solano air district OR higher operating value OR wellhead temperature OR landfill methane regulation",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Hay Road\" Recology DM-8.2 / DM-9.2 / DM-2.3 / DM-11.3 construction quality assurance report",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH https://ceqanet.lci.ca.gov/Project/2018032031 (WebFetch: DNS not resolved)",
+      "result": "blocked"
+    }
   ],
   "documents_read": [
-    {"url": "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/solano/r5-2022-0047_wdrs.pdf", "title": "Central Valley Water Board WDR Order R5-2022-0047, Recology Hay Road Landfill and Jepson Prairie Organics (Findings 86-116, 209-215; Provision on O&M plans)", "date": "2022-06-10"},
-    {"url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/solano/r5-2026-0513_epl.pdf", "title": "Expedited Payment Letter offer, ACL R5-2026-0513, mandatory minimum penalties ($9,000) for 2025 effluent violations under Limited Threat NPDES General Order", "date": "2026-05-27"},
-    {"url": "https://www2.calrecycle.ca.gov/PublicNotices/Documents/13755", "title": "Proposed Solid Waste Facility Permit 48-AA-0002 (received by CalRecycle 12/7/2021): 640 ac total, 280 ac disposal, 42,139,000 cy, closure 2065, SEIR SCH 2018032031", "date": "2021-12-07"}
+    {
+      "url": "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/solano/r5-2022-0047_wdrs.pdf",
+      "title": "Central Valley Water Board WDR Order R5-2022-0047, Recology Hay Road Landfill and Jepson Prairie Organics (Findings 86-116, 209-215; Provision on O&M plans)",
+      "date": "2022-06-10"
+    },
+    {
+      "url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/solano/r5-2026-0513_epl.pdf",
+      "title": "Expedited Payment Letter offer, ACL R5-2026-0513, mandatory minimum penalties ($9,000) for 2025 effluent violations under Limited Threat NPDES General Order",
+      "date": "2026-05-27"
+    },
+    {
+      "url": "https://www2.calrecycle.ca.gov/PublicNotices/Documents/13755",
+      "title": "Proposed Solid Waste Facility Permit 48-AA-0002 (received by CalRecycle 12/7/2021): 640 ac total, 280 ac disposal, 42,139,000 cy, closure 2065, SEIR SCH 2018032031",
+      "date": "2021-12-07"
+    }
   ],
   "signals": [
     {
       "facility_name": "Recology Hay Road Landfill",
       "state": "CA",
       "epa_facility_id": "",
-      "operator": "Recology Hay Road (Recology)",
+      "operator": "Recology",
       "signal_type": "Expansion / new cell",
       "event_date": "2022-06-10",
       "summary": "WDR R5-2022-0047 lists planned Class II modules DM-8.2 (9.6 ac), DM-8.3 (8.7 ac), DM-8.4 (~8 ac), DM-9.2 (~13.5 ac), DM-2.3 (~12.5 ac), DM-10 (~23 ac) and DM-11.3 (~9.5 ac). Each new module drains to an LCRS sump, and existing sumps all have solar-powered submersible pumps with level controls. DM-8.1 (2019) still drained to temporary sumps in 2022, and the next DM-8 module is to drain to a new sump on the south perimeter. Construction status of any module since 2022 is UNKNOWN. Watch item for new-cell LCRS sump pumps and controls, not a current project.",
       "source_url": "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/solano/r5-2022-0047_wdrs.pdf",
       "source_date": "2022-06-10",
       "evidence_grade": "A",
-      "facts": "[VERIFIED HISTORICAL FACT, WDR R5-2022-0047, 10 June 2022] Active Class II/III landfill at 6426 Hay Road, Vacaville; discharger Recology. LF-4 Table 6 lists DM-8.2, DM-8.3, DM-8.4 and DM-9.2 as Planned; LF-3 lists DM-2.3, DM-10 and DM-11.3 as Planned. DM-8.1 (8.8 ac, built 2019) LCRS and LDS 'currently drain to temporary sumps on the southern end of the unit'; the discharger 'has recently received various approvals and updated their Use Permit' to build a module south of DM-8.1 draining to a single LCRS sump on the southern perimeter, and plans at least one more DM-8 module (~26.7 ac) west of DM-8.1 and a DM-9 module (~13.5 ac) west of DM-9.1. Findings 102 and 116: each LF-3 and LF-4 LCRS sump 'was equipped with a dedicated submersible pump, including liquid level sensor and 18\" HDPE riser pipe'; external pump controls with electronic displays; min/max level switches; volume pumped automatically recorded; 'All pump control systems are powered by solar cells installed near each module/sump'; LDS modules have a secondary riser for pumping. The order requires an LCRS Sump O&M Plan Update. [VERIFIED HISTORICAL FACT, proposed SWFP 48-AA-0002 received by CalRecycle 12/7/2021] 280-ac disposal area, 42,139,000 cy design capacity, closure 2065, supported by the June 2020 SEIR (SCH 2018032031).",
+      "facts": "Operator legal entity: Recology Hay Road (Recology). [VERIFIED HISTORICAL FACT, WDR R5-2022-0047, 10 June 2022] Active Class II/III landfill at 6426 Hay Road, Vacaville; discharger Recology. LF-4 Table 6 lists DM-8.2, DM-8.3, DM-8.4 and DM-9.2 as Planned; LF-3 lists DM-2.3, DM-10 and DM-11.3 as Planned. DM-8.1 (8.8 ac, built 2019) LCRS and LDS 'currently drain to temporary sumps on the southern end of the unit'; the discharger 'has recently received various approvals and updated their Use Permit' to build a module south of DM-8.1 draining to a single LCRS sump on the southern perimeter, and plans at least one more DM-8 module (~26.7 ac) west of DM-8.1 and a DM-9 module (~13.5 ac) west of DM-9.1. Findings 102 and 116: each LF-3 and LF-4 LCRS sump 'was equipped with a dedicated submersible pump, including liquid level sensor and 18\" HDPE riser pipe'; external pump controls with electronic displays; min/max level switches; volume pumped automatically recorded; 'All pump control systems are powered by solar cells installed near each module/sump'; LDS modules have a secondary riser for pumping. The order requires an LCRS Sump O&M Plan Update. [VERIFIED HISTORICAL FACT, proposed SWFP 48-AA-0002 received by CalRecycle 12/7/2021] 280-ac disposal area, 42,139,000 cy design capacity, closure 2065, supported by the June 2020 SEIR (SCH 2018032031).",
       "inferences": "[INFERENCE] With closure in 2065 and several planned modules, at least one new lined module (likely the DM-8 phase south of DM-8.1) may have been built or designed since 2022, which would add a new LCRS sump pump and controls; no record of this was found, so status is UNKNOWN / not verified. [INFERENCE] The existing solar-powered submersible sump-pump fleet (about 13-15 sumps) is an installed base whose age (modules from 1995-2019) may mean replacement demand; no pump failure or replacement record was found. No Lorentz technical fit is claimed; pump make, head, flow and power specs are unknown.",
       "suggested_disposition": "Monitor",
       "suggested_next_action": "Request from the Central Valley Water Board (Sacramento office, WDR R5-2022-0047 case file / GeoTracker) any new-module design report or CQA report submitted since June 2022 and the LCRS Sump O&M Plan Update, which describes each sump's pump, controls and power supply."
@@ -49,5 +86,6 @@
   "contacts": [],
   "audit": "Process A s.21: (1) Installed solar-powered LCRS sump pumps are a 2022 documented historical fact, not evidence of a current replacement or problem; no failure, replacement or bid was found, so evidence is held at 2 and timing at 2. (2) Planned modules are permitted/planned, not funded or under construction as far as any source shows; the 2022 'recently received approvals' for the module south of DM-8.1 is not treated as proof that it was built; COMPLETION/CONSTRUCTION STATUS NOT VERIFIED. (3) Five LFG condensate sumps and LCRS risers tied to the LFG header (WDR Findings 212-213) were not treated as a pumping requirement or as gas-well liquid loading. (4) VOC-impacted liquid in pan lysimeters beneath sumps (Finding 58) is a monitoring/corrective-action issue, not a pump opportunity. (5) The May 2026 $9,000 EPL concerns treated-wastewater (borrow-pit/surface discharge) effluent violations under the Limited Threat NPDES order, not leachate or gas-system liquids; not used as a signal. (6) No EPA R9 HOV, CARB or YSAQMD liquids/temperature item was found; the statewide feed also lists Hay Road with none. Absence in search is not absence of records. (7) Tier 3 rather than no-signal because a specific, permitted new-module program with defined sump pumps plus a solar-powered sump-pump installed base exists and can be checked with one records request; downgrade if the water board file shows no module construction planned before 2028. Site size not used to raise rating. No contacts (Tier 3); WDR/EPL name the GM, but contacts are only for Tier 1-2. No Lorentz fit declared.",
   "limitations": "ceqanet.lci.ca.gov refused WebFetch (DNS not resolved), so the SCH 2018032031 document list (expansion SEIR, LSAA) was not opened; only search titles seen (NOD 6/23/2020 for the 24-acre expansion area). Yolo-Solano AQMD permits and semi-annual NSPS/LMR gas-system reports were not found by search and not read; that is the main gap for gas-well liquids. GeoTracker semi-annual monitoring reports (leachate volumes pumped) not reviewed. The WDR MRP (r5-2022-0047_mrp.pdf) and Time Schedule due dates were not read in full.",
-  "checked_date": "2026-12-02"
+  "checked_date": "2026-12-02",
+  "operator_legal_entity": "Recology Hay Road (Recology)"
 }

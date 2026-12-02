@@ -1,149 +1,150 @@
 {
- "site_id": "742",
- "swis": "15-AA-0273",
- "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
- "state": "CA",
- "epa_facility_id": "",
- "operator": "Kern County Public Works (County of Kern)",
- "owner": "County of Kern (per CVRWQCB Order R5-2021-0027)",
- "public_private": "Public",
- "disposition": "TIER 3",
- "eligibility_note": "",
- "blocked_reason": "",
- "scores": {
-  "evidence_strength": 2,
-  "commercial_timing": 2,
-  "technical_relevance": 2
- },
- "strongest_signal": "Active county landfill with a lined, LCRS-equipped Phase 2A (Module 4 approved 2021 with a pumped LCRS sump; CVRWQCB R5-2021-0027, grade A) and ongoing GCCS work: a 5/2026 bid (#26022, grade B, aggregator only) to trench ~4,050 lf for horizontal collectors in Module 4 Lift 6, a 2/2026 enclosed-flare procurement (grade B), and a Waga Energy 3,000 scfm RNG unit due for commissioning in 2027 (grade C). No liquid-loading, pump-failure or condensate/leachate pump project was found; both bids have closed and their awards are unverified.",
- "watch_trigger": "Next Module 4 lift horizontal-collector bid or a GCCS expansion/new-well bid; a Kern County Board item on the Waga RNG lease or wellfield improvements before 2027 commissioning; an SJVAPCD ATC for S-3232 (flare/RNG); construction plans for the next Phase 2A module (new LCRS sump/pump); a revised CVRWQCB WDR for Bena.",
- "review_date": "2027-03-01",
- "searches": [
-  {
-   "query": "Statewide feeds ca/feeds/*.json for Bena / 15-AA-0273",
-   "result": "useful"
+  "site_id": "742",
+  "swis": "15-AA-0273",
+  "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Kern County Public Works",
+  "owner": "County of Kern (per CVRWQCB Order R5-2021-0027)",
+  "public_private": "Public",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 2,
+    "commercial_timing": 2,
+    "technical_relevance": 2
   },
-  {
-   "query": "Kern County Board of Supervisors Bena landfill gas collection wells contract 2026",
-   "result": "useful"
-  },
-  {
-   "query": "Waga Energy Bena landfill Kern County RNG agreement",
-   "result": "useful"
-  },
-  {
-   "query": "Central Valley Water Board WDR Bena Sanitary Landfill Kern order leachate Module",
-   "result": "useful"
-  },
-  {
-   "query": "FETCH CVRWQCB Order R5-2021-0027 WDRs (curl, waterboards.ca.gov)",
-   "result": "useful"
-  },
-  {
-   "query": "FETCH kerncounty.com county news item on Waga/RNG (DNS not resolved - host not allowed)",
-   "result": "blocked"
-  },
-  {
-   "query": "FETCH samsearch.co bid #26022 and flare listing 209073 (WebFetch DNS not resolved; curl no response)",
-   "result": "blocked"
-  },
-  {
-   "query": "FETCH app.govly.com opportunity 16471278 (DNS not resolved)",
-   "result": "blocked"
-  },
-  {
-   "query": "FETCH wastetodaymagazine.com and waga-energy.com Waga/Bena articles (curl no response)",
-   "result": "blocked"
-  },
-  {
-   "query": "San Joaquin Valley APCD Bena landfill flare ATC permit 2025 2026",
-   "result": "useful"
-  },
-  {
-   "query": "valleyair.org S-3232 Bakersfield Metropolitan Landfill Bena notice",
-   "result": "nothing"
-  },
-  {
-   "query": "Kern County Public Works Bena landfill bid 2026 gas/leachate/wells/flare award",
-   "result": "nothing"
-  },
-  {
-   "query": "FETCH CVRWQCB 27 Feb 2026 uncontested WDR agenda summary (checked for Bena revision)",
-   "result": "nothing"
-  },
-  {
-   "query": "Kern County Board of Supervisors agenda Waga Energy Bena landfill lease agreement",
-   "result": "nothing"
-  }
- ],
- "documents_read": [
-  {
-   "url": "https://www.waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/kern/r5-2021-0027_wdrs.pdf",
-   "title": "CVRWQCB WDR Order R5-2021-0027, County of Kern, Bakersfield Metropolitan (BENA) Sanitary Landfill",
-   "date": "2021-04-22"
-  },
-  {
-   "url": "https://www.waterboards.ca.gov/centralvalley/board_decisions/tentative_orders/2602/15_uncon_wdrs/15_uncon_wdr_sum.pdf",
-   "title": "CVRWQCB 27 Feb 2026 uncontested WDR agenda summary (no Bena item)",
-   "date": "2026-02-27"
-  }
- ],
- "signals": [
-  {
-   "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
-   "state": "CA",
-   "epa_facility_id": "",
-   "operator": "Kern County Public Works (County of Kern)",
-   "signal_type": "Bid / RFP (incl. municipal)",
-   "event_date": "2026-05-11",
-   "summary": "Kern County Public Works bid #26022: trenching services in Module 4, Phase 2, Lift 6 at Bena. Search excerpts describe ~4,050 lf of trench (2 ft wide x 4 ft deep) for installation of horizontal collectors; est. $165,200; posted 4/27/2026, bids due 5/11/2026. Closed; award and construction not verified. Small, trench-only scope; the listing as excerpted names no wells, condensate or pump work. Horizontal collectors are installed lift by lift in active Module 4, so later lifts may bring repeat bids.",
-   "source_url": "https://samsearch.co/gov-explore/sled/trenching-services-in-module-4-of-phase-2-lift-6-at-the-bena-sanitary-landfill/26022",
-   "source_date": "2026-04-27",
-   "evidence_grade": "B",
-   "facts": "[DOCUMENTED SIGNAL, aggregator listing via search excerpts; samsearch.co not reachable from this session, so kept at grade B and the county bid document was not opened] Bid #26022 posted 4/27/2026 by Kern County Public Works, due 5/11/2026, est. $165,200: trenching 4,050 lf (2 ft x 4 ft) for horizontal collectors, Module 4 of Phase 2, Lift 6, Bena Sanitary Landfill. [VERIFIED HISTORICAL FACT, CVRWQCB WDR Order R5-2021-0027, adopted 4/22/2021, opened] County of Kern owns and operates the Facility (2951 Neumarkel Rd, Bakersfield; WDID 5D150303030). Phase 1 (54 ac, Networks 1-4) closed May 2014 with ET cover; Phase 2A (175 ac) operating since April 2005. Both WMUs are lined with an LCRS, and an LFG collection system and flare serve both; leachate storage tanks are on site. The Order approved construction plans for Phase 2A Module 4 with an engineered-alternative composite liner and an LCRS (geocomposite or dendritic pipe network); the leachate sump, removal pump and pump controls must hold fluid at the minimum depth for efficient pump operation, and each LCRS is tested annually. Leachate/condensate may be returned only to composite-lined units with an LCRS.",
-   "inferences": "[INFERENCE] The horizontal collectors are most likely LFG collectors (the excerpt does not say gas). New horizontal collectors in an active lift create header low points and condensate drainage needs, but no condensate sump, pump or dewatering scope is documented. [INFERENCE] Lift-by-lift collector installation suggests recurring small bids (e.g., Lift 7) and a future GCCS/condensate expansion as Module 4 fills. [UNKNOWN] Award, contractor, whether pipe/collector materials were bid separately, and who designs the collector layout (in-house or consultant).",
-   "suggested_disposition": "Monitor",
-   "suggested_next_action": "Ask Kern County Public Works (Waste Management Division, Bena landfill engineering) for the bid #26022 package and award, and whether the Module 4 horizontal collectors drain to condensate sumps or need pumped liquid removal; ask when the next lift's collector bid is planned."
-  },
-  {
-   "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
-   "state": "CA",
-   "epa_facility_id": "",
-   "operator": "Kern County Public Works (County of Kern)",
-   "signal_type": "Bid / RFP (incl. municipal)",
-   "event_date": "2026-02-17",
-   "summary": "Kern County Public Works procurement for an ultra-low-emission enclosed ground flare (engineering, fabrication, delivery to Bena; installation excluded), bids due 2/17/2026. Closed; award, SJVAPCD permit and installation not verified. A flare is gas-control equipment, not a liquid-management scope; any condensate knockout with the flare station is not documented.",
-   "source_url": "https://samsearch.co/gov-explore/sled/flare-for-landfill/209073",
-   "source_date": "2026-02",
-   "evidence_grade": "B",
-   "facts": "[DOCUMENTED SIGNAL, statewide feed (aggregator); samsearch.co not reachable, so the listing was not opened and stays grade B. One search excerpt did not show the site name, so the Bena attribution rests on the feed] Kern County solicitation for an ultra-low-emissions enclosed ground flare, engineering/fabrication/delivery to Bena, installation excluded, bids due 2/17/2026. [VERIFIED HISTORICAL FACT, CVRWQCB R5-2021-0027] The Facility has an LFG collection system and flare. [VERIFIED HISTORICAL FACT, search excerpt of SJVAPCD letter S-151111] SJVAPCD facility S-3232; ATC S-3232-1-5 issued 7/17/2015 (equipment not confirmed). No 2025-2026 SJVAPCD notice for S-3232 was found.",
-   "inferences": "[INFERENCE] A new flare, combined with the RNG unit due in 2027, points to GCCS capacity/compliance upgrades (e.g., under CARB's methane rule) that could include a blower/flare-station condensate knockout. Not documented. [UNKNOWN] Award, vendor, installation contract and whether it replaces the existing flare.",
-   "suggested_disposition": "Monitor",
-   "suggested_next_action": "Request from SJVAPCD the current Authority to Construct / Permit to Operate file for facility S-3232 (Bena), including any 2026 flare or RNG ATC, and check whether it lists a condensate knockout or sump at the flare/blower station."
-  },
-  {
-   "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
-   "state": "CA",
-   "epa_facility_id": "",
-   "operator": "Kern County Public Works (County of Kern)",
-   "signal_type": "Capital project",
-   "event_date": "2025-01-16",
-   "summary": "Kern County Public Works selected Waga Energy (via competitive RFP) to build, own, operate and maintain a WAGABOX RNG unit at Bena, sized for 3,000 scfm of LFG, with a 20-year UC offtake and commissioning scheduled for 2027. Status AWARDED - CONSTRUCTION NOT VERIFIED. Gas treatment produces condensate, but the upgrader is Waga-owned, and no county GCCS well/condensate scope tied to it is documented.",
-   "source_url": "https://www.wastetodaymagazine.com/news/waga-energy-to-upgrade-landfill-gas-to-rng-at-bena-landfill-in-california",
-   "source_date": "2025-01-16",
-   "evidence_grade": "C",
-   "facts": "[DOCUMENTED SIGNAL, trade news and company release via search excerpts; neither page could be opened (wastetodaymagazine.com, waga-energy.com unreachable from this session)] Announced 1/16/2025: Kern County Public Works selected Waga Energy after a competitive RFP to build, own, operate and maintain an RNG unit at Bena; capacity 3,000 scfm LFG; >550,000 MMBtu/yr RNG into the Kinder Morgan pipeline; UC buys under a 20-year offtake; commissioning scheduled 2027. A local report (turnto23.com) says the county gets $5M for landfill operations and compliance (single source).",
-   "inferences": "[INFERENCE] Feeding a 3,000 scfm upgrader typically pushes the county to raise and stabilize wellfield gas quality and flow (more wells/collectors, liquid removal from wells, header condensate management) before 2027 commissioning. No such project is documented. [INFERENCE] Condensate at the Waga skid is Waga's equipment, not the county's. [UNKNOWN] County board approval date, construction start, and any SJVAPCD ATC for the unit.",
-   "suggested_disposition": "Monitor",
-   "suggested_next_action": "Ask Kern County Public Works whether wellfield improvements (new wells, dewatering, condensate handling) are planned ahead of the 2027 Waga RNG commissioning, and who the county's GCCS engineering/O&M consultant is."
-  }
- ],
- "contacts": [],
- "audit": "Process A s.21 audit. (1) Feed leads confirmed only to grade B/C: samsearch.co, govly, kerncounty.com, wastetodaymagazine.com and waga-energy.com were unreachable, so no Kern County Board agenda or official bid document was opened. The task asked for Board/bid confirmation, and that remains NOT DONE. (2) Did not treat 'horizontal collectors' as confirmed LFG work or as a condensate/pump scope; labeled it inference. (3) Did not treat the flare procurement as liquid-management work; it is gas-control equipment, installation was excluded, and the award is unverified. (4) Did not treat the Waga RNG unit as a county equipment opportunity: it is Waga build-own-operate, and the 2027 commissioning is a schedule, not proof. (5) Treated the Module 4 LCRS sump/pump as permitted infrastructure (2021), not a current pump-replacement event; filling of Lift 6 implies Module 4 is already built, so its LCRS is not an upcoming specification. (6) No liquid-loading, temperature, HOV or pump-failure evidence was found or inferred (feed: no EPA HOV/CARB record for Bena). (7) Both bids are past their due dates. Tier 3, not Tier 2: there are real GCCS projects but no documented liquid condition or liquid scope. No LORENTZ fit claimed. No contacts (Tier 3).",
- "limitations": [
-  "Hosts unreachable: www.kerncounty.com, samsearch.co, app.govly.com, www.wastetodaymagazine.com, waga-energy.com (DNS not resolved / no response). Kern County Board agendas and the Kern bid portal could not be checked directly.",
-  "SJVAPCD: only a 2015 ATC (S-3232-1-5) surfaced in search; the permit database was not queried directly. No 2025-2026 notice found (absence in search is not absence of records).",
-  "CVRWQCB MRP R5-2021-0027 and annual monitoring reports (leachate volumes) not read."
- ],
- "checked_date": "2026-12-02"
+  "strongest_signal": "Active county landfill with a lined, LCRS-equipped Phase 2A (Module 4 approved 2021 with a pumped LCRS sump; CVRWQCB R5-2021-0027, grade A) and ongoing GCCS work: a 5/2026 bid (#26022, grade B, aggregator only) to trench ~4,050 lf for horizontal collectors in Module 4 Lift 6, a 2/2026 enclosed-flare procurement (grade B), and a Waga Energy 3,000 scfm RNG unit due for commissioning in 2027 (grade C). No liquid-loading, pump-failure or condensate/leachate pump project was found; both bids have closed and their awards are unverified.",
+  "watch_trigger": "Next Module 4 lift horizontal-collector bid or a GCCS expansion/new-well bid; a Kern County Board item on the Waga RNG lease or wellfield improvements before 2027 commissioning; an SJVAPCD ATC for S-3232 (flare/RNG); construction plans for the next Phase 2A module (new LCRS sump/pump); a revised CVRWQCB WDR for Bena.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {
+      "query": "Statewide feeds ca/feeds/*.json for Bena / 15-AA-0273",
+      "result": "useful"
+    },
+    {
+      "query": "Kern County Board of Supervisors Bena landfill gas collection wells contract 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Waga Energy Bena landfill Kern County RNG agreement",
+      "result": "useful"
+    },
+    {
+      "query": "Central Valley Water Board WDR Bena Sanitary Landfill Kern order leachate Module",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH CVRWQCB Order R5-2021-0027 WDRs (curl, waterboards.ca.gov)",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH kerncounty.com county news item on Waga/RNG (DNS not resolved - host not allowed)",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH samsearch.co bid #26022 and flare listing 209073 (WebFetch DNS not resolved; curl no response)",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH app.govly.com opportunity 16471278 (DNS not resolved)",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH wastetodaymagazine.com and waga-energy.com Waga/Bena articles (curl no response)",
+      "result": "blocked"
+    },
+    {
+      "query": "San Joaquin Valley APCD Bena landfill flare ATC permit 2025 2026",
+      "result": "useful"
+    },
+    {
+      "query": "valleyair.org S-3232 Bakersfield Metropolitan Landfill Bena notice",
+      "result": "nothing"
+    },
+    {
+      "query": "Kern County Public Works Bena landfill bid 2026 gas/leachate/wells/flare award",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH CVRWQCB 27 Feb 2026 uncontested WDR agenda summary (checked for Bena revision)",
+      "result": "nothing"
+    },
+    {
+      "query": "Kern County Board of Supervisors agenda Waga Energy Bena landfill lease agreement",
+      "result": "nothing"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/kern/r5-2021-0027_wdrs.pdf",
+      "title": "CVRWQCB WDR Order R5-2021-0027, County of Kern, Bakersfield Metropolitan (BENA) Sanitary Landfill",
+      "date": "2021-04-22"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/centralvalley/board_decisions/tentative_orders/2602/15_uncon_wdrs/15_uncon_wdr_sum.pdf",
+      "title": "CVRWQCB 27 Feb 2026 uncontested WDR agenda summary (no Bena item)",
+      "date": "2026-02-27"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Kern County Public Works",
+      "signal_type": "Bid / RFP (incl. municipal)",
+      "event_date": "2026-05-11",
+      "summary": "Kern County Public Works bid #26022: trenching services in Module 4, Phase 2, Lift 6 at Bena. Search excerpts describe ~4,050 lf of trench (2 ft wide x 4 ft deep) for installation of horizontal collectors; est. $165,200; posted 4/27/2026, bids due 5/11/2026. Closed; award and construction not verified. Small, trench-only scope; the listing as excerpted names no wells, condensate or pump work. Horizontal collectors are installed lift by lift in active Module 4, so later lifts may bring repeat bids.",
+      "source_url": "https://samsearch.co/gov-explore/sled/trenching-services-in-module-4-of-phase-2-lift-6-at-the-bena-sanitary-landfill/26022",
+      "source_date": "2026-04-27",
+      "evidence_grade": "B",
+      "facts": "Operator detail: Kern County Public Works (County of Kern). [DOCUMENTED SIGNAL, aggregator listing via search excerpts; samsearch.co not reachable from this session, so kept at grade B and the county bid document was not opened] Bid #26022 posted 4/27/2026 by Kern County Public Works, due 5/11/2026, est. $165,200: trenching 4,050 lf (2 ft x 4 ft) for horizontal collectors, Module 4 of Phase 2, Lift 6, Bena Sanitary Landfill. [VERIFIED HISTORICAL FACT, CVRWQCB WDR Order R5-2021-0027, adopted 4/22/2021, opened] County of Kern owns and operates the Facility (2951 Neumarkel Rd, Bakersfield; WDID 5D150303030). Phase 1 (54 ac, Networks 1-4) closed May 2014 with ET cover; Phase 2A (175 ac) operating since April 2005. Both WMUs are lined with an LCRS, and an LFG collection system and flare serve both; leachate storage tanks are on site. The Order approved construction plans for Phase 2A Module 4 with an engineered-alternative composite liner and an LCRS (geocomposite or dendritic pipe network); the leachate sump, removal pump and pump controls must hold fluid at the minimum depth for efficient pump operation, and each LCRS is tested annually. Leachate/condensate may be returned only to composite-lined units with an LCRS.",
+      "inferences": "[INFERENCE] The horizontal collectors are most likely LFG collectors (the excerpt does not say gas). New horizontal collectors in an active lift create header low points and condensate drainage needs, but no condensate sump, pump or dewatering scope is documented. [INFERENCE] Lift-by-lift collector installation suggests recurring small bids (e.g., Lift 7) and a future GCCS/condensate expansion as Module 4 fills. [UNKNOWN] Award, contractor, whether pipe/collector materials were bid separately, and who designs the collector layout (in-house or consultant).",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask Kern County Public Works (Waste Management Division, Bena landfill engineering) for the bid #26022 package and award, and whether the Module 4 horizontal collectors drain to condensate sumps or need pumped liquid removal; ask when the next lift's collector bid is planned."
+    },
+    {
+      "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Kern County Public Works",
+      "signal_type": "Bid / RFP (incl. municipal)",
+      "event_date": "2026-02-17",
+      "summary": "Kern County Public Works procurement for an ultra-low-emission enclosed ground flare (engineering, fabrication, delivery to Bena; installation excluded), bids due 2/17/2026. Closed; award, SJVAPCD permit and installation not verified. A flare is gas-control equipment, not a liquid-management scope; any condensate knockout with the flare station is not documented.",
+      "source_url": "https://samsearch.co/gov-explore/sled/flare-for-landfill/209073",
+      "source_date": "2026-02",
+      "evidence_grade": "B",
+      "facts": "Operator detail: Kern County Public Works (County of Kern). [DOCUMENTED SIGNAL, statewide feed (aggregator); samsearch.co not reachable, so the listing was not opened and stays grade B. One search excerpt did not show the site name, so the Bena attribution rests on the feed] Kern County solicitation for an ultra-low-emissions enclosed ground flare, engineering/fabrication/delivery to Bena, installation excluded, bids due 2/17/2026. [VERIFIED HISTORICAL FACT, CVRWQCB R5-2021-0027] The Facility has an LFG collection system and flare. [VERIFIED HISTORICAL FACT, search excerpt of SJVAPCD letter S-151111] SJVAPCD facility S-3232; ATC S-3232-1-5 issued 7/17/2015 (equipment not confirmed). No 2025-2026 SJVAPCD notice for S-3232 was found.",
+      "inferences": "[INFERENCE] A new flare, combined with the RNG unit due in 2027, points to GCCS capacity/compliance upgrades (e.g., under CARB's methane rule) that could include a blower/flare-station condensate knockout. Not documented. [UNKNOWN] Award, vendor, installation contract and whether it replaces the existing flare.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from SJVAPCD the current Authority to Construct / Permit to Operate file for facility S-3232 (Bena), including any 2026 flare or RNG ATC, and check whether it lists a condensate knockout or sump at the flare/blower station."
+    },
+    {
+      "facility_name": "Bakersfield Metropolitan (Bena) Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Kern County Public Works",
+      "signal_type": "Capital project",
+      "event_date": "2025-01-16",
+      "summary": "Kern County Public Works selected Waga Energy (via competitive RFP) to build, own, operate and maintain a WAGABOX RNG unit at Bena, sized for 3,000 scfm of LFG, with a 20-year UC offtake and commissioning scheduled for 2027. Status AWARDED - CONSTRUCTION NOT VERIFIED. Gas treatment produces condensate, but the upgrader is Waga-owned, and no county GCCS well/condensate scope tied to it is documented.",
+      "source_url": "https://www.wastetodaymagazine.com/news/waga-energy-to-upgrade-landfill-gas-to-rng-at-bena-landfill-in-california",
+      "source_date": "2025-01-16",
+      "evidence_grade": "C",
+      "facts": "Operator detail: Kern County Public Works (County of Kern). [DOCUMENTED SIGNAL, trade news and company release via search excerpts; neither page could be opened (wastetodaymagazine.com, waga-energy.com unreachable from this session)] Announced 1/16/2025: Kern County Public Works selected Waga Energy after a competitive RFP to build, own, operate and maintain an RNG unit at Bena; capacity 3,000 scfm LFG; >550,000 MMBtu/yr RNG into the Kinder Morgan pipeline; UC buys under a 20-year offtake; commissioning scheduled 2027. A local report (turnto23.com) says the county gets $5M for landfill operations and compliance (single source).",
+      "inferences": "[INFERENCE] Feeding a 3,000 scfm upgrader typically pushes the county to raise and stabilize wellfield gas quality and flow (more wells/collectors, liquid removal from wells, header condensate management) before 2027 commissioning. No such project is documented. [INFERENCE] Condensate at the Waga skid is Waga's equipment, not the county's. [UNKNOWN] County board approval date, construction start, and any SJVAPCD ATC for the unit.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask Kern County Public Works whether wellfield improvements (new wells, dewatering, condensate handling) are planned ahead of the 2027 Waga RNG commissioning, and who the county's GCCS engineering/O&M consultant is."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21 audit. (1) Feed leads confirmed only to grade B/C: samsearch.co, govly, kerncounty.com, wastetodaymagazine.com and waga-energy.com were unreachable, so no Kern County Board agenda or official bid document was opened. The task asked for Board/bid confirmation, and that remains NOT DONE. (2) Did not treat 'horizontal collectors' as confirmed LFG work or as a condensate/pump scope; labeled it inference. (3) Did not treat the flare procurement as liquid-management work; it is gas-control equipment, installation was excluded, and the award is unverified. (4) Did not treat the Waga RNG unit as a county equipment opportunity: it is Waga build-own-operate, and the 2027 commissioning is a schedule, not proof. (5) Treated the Module 4 LCRS sump/pump as permitted infrastructure (2021), not a current pump-replacement event; filling of Lift 6 implies Module 4 is already built, so its LCRS is not an upcoming specification. (6) No liquid-loading, temperature, HOV or pump-failure evidence was found or inferred (feed: no EPA HOV/CARB record for Bena). (7) Both bids are past their due dates. Tier 3, not Tier 2: there are real GCCS projects but no documented liquid condition or liquid scope. No LORENTZ fit claimed. No contacts (Tier 3).",
+  "limitations": [
+    "Hosts unreachable: www.kerncounty.com, samsearch.co, app.govly.com, www.wastetodaymagazine.com, waga-energy.com (DNS not resolved / no response). Kern County Board agendas and the Kern bid portal could not be checked directly.",
+    "SJVAPCD: only a 2015 ATC (S-3232-1-5) surfaced in search; the permit database was not queried directly. No 2025-2026 notice found (absence in search is not absence of records).",
+    "CVRWQCB MRP R5-2021-0027 and annual monitoring reports (leachate volumes) not read."
+  ],
+  "checked_date": "2026-12-02",
+  "operator_legal_entity": "Kern County Public Works (County of Kern)"
 }

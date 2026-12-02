@@ -34,6 +34,8 @@ You are working on David's CRM. The research pipeline has produced a batch of fi
 `contacts.csv` columns, in this order:
 `name,organization,org_type,title,functional_role,email,email_status,phone,phone_status,facility_name,state,source_url,notes`
 
+`operator` is the parent company as named in the CRM (`WM`, `Republic Services`, `Waste Connections`, `Recology`) or the agency name for public sites. The legal entity (e.g. "Otay Landfill, Inc.") is at the start of `facts` as "Operator legal entity: …". Match accounts on `operator` as given.
+
 Values used (all from the spec): `signal_type` (7 of the 11 values), `evidence_grade` A=32 / B=15 / C=1, `suggested_disposition` Promote=9 / Monitor=39, `email_status`/`phone_status` = `Unverified` or blank, `state` = `CA`.
 
 ## Steps
