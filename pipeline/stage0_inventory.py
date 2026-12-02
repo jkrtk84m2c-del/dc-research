@@ -56,7 +56,7 @@ def main(path):
     for line in (ROOT / "config/excluded_other_cm.txt").read_text().splitlines():
         if line.strip() and not line.startswith("#"):
             sid, reason = line.split("\t", 1); other_cm[sid.strip()] = reason.strip()
-    customers = [l.strip().lower() for l in (ROOT / "config/customers.txt").read_text().splitlines()
+    customers = [l.split("\t")[0].strip().lower() for l in (ROOT / "config/customers.txt").read_text().splitlines()
                  if l.strip() and not l.startswith("#")]
 
     ledger = []
@@ -99,6 +99,13 @@ def main(path):
                        "tier": "", "result_file": "", "checked_date": "", "note": ""})
 
     out = ROOT / "ca/ledger.csv"; out.parent.mkdir(exist_ok=True)
+    # Keep research progress from an existing ledger: Stage 0 owns eligibility, not research results.
+    KEEP = ["in_scale_test", "disposition", "tier", "result_file", "checked_date", "note"]
+    if out.exists():
+        prev = {r["site_id"]: r for r in csv.DictReader(open(out, newline="", encoding="utf-8"))}
+        for x in ledger:
+            for k in KEEP:
+                if prev.get(x["site_id"], {}).get(k): x[k] = prev[x["site_id"]][k]
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, LEDGER_COLS); w.writeheader(); w.writerows(ledger)
     c = collections.Counter(x["status"] for x in ledger)
