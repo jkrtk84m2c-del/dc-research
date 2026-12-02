@@ -13,7 +13,7 @@ for s in ledger:
     lim = " ".join(map(str, d.get("limitations", []) if isinstance(d.get("limitations"), list) else [d.get("limitations", "")]))
     for h in HOST.findall(lim):
         if any(w in lim.lower() for w in ("refus", "block", "403", "resolve", "unreach")): host_sites[h.lower()].add(s["site_name"])
-    rows.append((order.get(d["disposition"], 9), s["site_id"], d.get("facility_name", s["site_name"]), s["in_scale_test"],
+    rows.append((order.get(d["disposition"], 9), s["site_id"], d.get("facility_name", s["site_name"]), s["in_scale_test"] + (" · customer" if s["is_customer"] else ""),
                  d["disposition"].replace("SCREENED - NO CURRENT PRIORITY SIGNAL", "No signal"),
                  f"{sc.get('evidence_strength','')}/{sc.get('commercial_timing','')}/{sc.get('technical_relevance','')}",
                  len(d.get("signals", [])), " ".join(f"{g}:{n}" for g, n in sorted(grades.items())),

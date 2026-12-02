@@ -66,7 +66,8 @@ def main(path):
         acts = sorted({r["Activity"].strip() for r in rs})
         aops = sorted({r["Activity Operational Status"].strip() for r in rs})
         text = " ".join([name] + acts)
-        is_cust = any(c == sid or c in name.lower() for c in customers)
+        # Numeric keys are CA Site IDs (exact match only); other keys are names (substring match).
+        is_cust = any(c == sid if c.isdigit() else c in name.lower() for c in customers)
         status, reason = None, ""
         if sid in other_cm:
             status, reason = "EXCLUDED", other_cm[sid]

@@ -24,9 +24,9 @@ Whole ledger: 542 Site IDs → {'EXCLUDED': 280, 'UNRESOLVED': 141, 'ELIGIBLE': 
 | Site ID | Site | Group | Disposition | Scores E/T/R | Signals | Grades | Contacts | Review date |
 |---|---|---|---|---|---|---|---|---|
 | 2085 | Prima Deshecha Landfill | lead | TIER 1 | 3/4/3 | 3 | A:3 | 12 | 2026-12-16 |
-| 4702 | Sunshine Canyon Landfill | private | TIER 1 | 4/3/4 | 3 | A:3 | 6 | 2027-01-15 |
+| 4702 | Sunshine Canyon Landfill | private · customer | TIER 1 | 4/3/4 | 3 | A:3 | 6 | 2027-01-15 |
 | 216 | West Contra Costa Landfill | closed | TIER 2 | 3/2/4 | 2 | A:2 | 4 | 2027-02-15 |
-| 2863 | Otay Landfill | private | TIER 2 | 3/2/3 | 2 | A:2 | 2 | 2027-03-01 |
+| 2863 | Otay Landfill | private · customer | TIER 2 | 3/2/3 | 2 | A:2 | 2 | 2027-03-01 |
 | 3388 | Newby Island Sanitary Landfill | private | TIER 2 | 3/2/3 | 3 | A:3 | 5 | 2027-02-15 |
 | 3393 | Kirby Canyon Recycling & Disposal Facility | private | TIER 2 | 3/2/3 | 3 | A:3 | 4 | 2027-02-15 |
 | 4033 | Yolo County Central Landfill | municipal | TIER 2 | 3/3/2 | 3 | A:2 B:1 | 1 | 2027-03-01 |
@@ -38,16 +38,16 @@ Whole ledger: 542 Site IDs → {'EXCLUDED': 280, 'UNRESOLVED': 141, 'ELIGIBLE': 
 | 2368 | Lamb Canyon Landfill | municipal | TIER 3 | 3/2/2 | 2 | A:2 | 0 | 2027-01-11 |
 | 2662 | Mid-Valley Sanitary Landfill | lead | TIER 3 | 2/2/2 | 3 | A:1 B:2 | 0 | 2027-02-01 |
 | 2868 | Miramar Landfill | municipal | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-03-01 |
-| 2871 | Sycamore Landfill | private | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-04-01 |
-| 3171 | Cold Canyon Landfill | private | TIER 3 | 2/2/2 | 1 | A:1 | 0 | 2027-04-05 |
+| 2871 | Sycamore Landfill | private · customer | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-04-01 |
+| 3171 | Cold Canyon Landfill | private · customer | TIER 3 | 2/2/2 | 1 | A:1 | 0 | 2027-04-05 |
 | 3582 | Recology Hay Road Landfill | private | TIER 3 | 2/2/3 | 1 | A:1 | 0 | 2027-04-05 |
 | 3733 | Fink Road Landfill | municipal | TIER 3 | 2/2/2 | 3 | A:1 B:2 | 0 | 2027-03-01 |
 | 742 | Bakersfield Metropolitan (Bena) Sanitary Landfill | municipal | TIER 3 | 2/2/2 | 3 | B:2 C:1 | 0 | 2027-03-01 |
 | 8 | Vasco Road Landfill | private | TIER 3 | 2/1/3 | 1 | A:1 | 0 | 2027-03-01 |
 | 1130 | Lopez Canyon Landfill | closed | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
 | 2093 | Olinda Alpha Landfill | municipal | No signal | 0/0/0 | 0 |  | 0 | 2027-12-01 |
-| 3954 | Simi Valley Landfill & Recycling Center | private | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
-| 7 | Altamont Landfill | private | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
+| 3954 | Simi Valley Landfill & Recycling Center | private · customer | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
+| 7 | Altamont Landfill | private · customer | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
 
 ## Data notes
 

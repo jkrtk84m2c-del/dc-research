@@ -18,6 +18,9 @@ Updated the same day after re-checking 5 sites against primary sources.*
 | Lamb Canyon | Tier 2 → **Tier 3** | B → A | Gas-well contract specs contain no pumps or sumps; only bid rejected 10/6/2026, re-bid 11/3/2026 |
 | Puente Hills | Tier 2 → **Tier 3** | still B | LACSD's website blocks automated access, so the 2024 pump report couldn't be read; gas-well dewatering is unconfirmed |
 
+## Customer sites in the test
+6 of the 25 are existing customers: Sunshine Canyon (Tier 1), Otay (Tier 2), Sycamore, Cold Canyon (Tier 3), Altamont and Simi Valley (no signal). For these, signals are account-expansion leads, not new prospects.
+
 ## Pursue / investigate
 | Site | Tier | Why | Suggested next action |
 |---|---|---|---|
@@ -25,7 +28,7 @@ Updated the same day after re-checking 5 sites against primary sources.*
 | Prima Deshecha (OCWR) | 1 | Header contract awarded/at award with condensate scope; construction not started | Confirm the 12/1 vote; ask OCWR PM Richard Trujillo / Tetra Tech BAS who furnishes condensate pumps and when submittals are due |
 | Newby Island (Republic) | 2 | Permit requires pumps in gas wells; automation order | Ask the Water Board for the latest leachate report; ask the site how in-well pumps are specified |
 | Kirby Canyon (WM) | 2 | Operator report: 3 watered-in wells; leachate pump trips | Ask how watered-in wells are handled; Jan–Jun 2026 semi-annual report |
-| Otay (Republic) | 2 | 102 dual-purpose wells recover ~90% of leachate | Ask the GM how liquid is lifted from the wells |
+| Otay (Republic, **customer**) | 2 | 102 dual-purpose wells recover ~90% of leachate | Account expansion: ask the GM how liquid is lifted from the 102 wells and what is Lorentz today |
 | West Contra Costa (Republic, closed) | 2 | Inundated gas wells, leachate mounding (2022 order) | Request the 2022–23 corrective work plan and implementation report |
 | Yolo Central (Yolo Co.) | 2 | RNG project includes gas-system upgrades and condensate/leachate piping | Ask who procures the wellfield work |
 
@@ -38,5 +41,5 @@ Updated the same day after re-checking 5 sites against primary sources.*
 
 ## Still open
 - Badlands: the shared contract row is out of date (bid rejected and re-bid), and its air permit shows leachate and condensate tanks. Worth a re-check.
-- Customer list: please return `templates/LORENTZ_Customer_Sites_Template.xlsx`.
+- Customer list received (16 sites: 10 CA, 6 other states). Eight CA sites were matched by name; please confirm them in `config/customers.csv`.
 - Partial `event_date` values (e.g. "2026-02"): confirm the CRM accepts them.
