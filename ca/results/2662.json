@@ -1,0 +1,81 @@
+{
+  "site_id": "2662",
+  "swis": "36-AA-0055",
+  "facility_name": "Mid-Valley Sanitary Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "San Bernardino County Department of Public Works - Solid Waste Management Division",
+  "owner": "County of San Bernardino",
+  "public_private": "Public",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 2},
+  "strongest_signal": "EPA Region 9 letter 2026-07-07 denied temperature HOVs (145F) for 12 of 14 GCCS wells and told SWMD to keep them below 131F or take immediate corrective action under 40 CFR 62.16720(a)(4); EPA's generic corrective-action list includes 'addressing any liquids in the well via a pump or other leachate collection improvement'. No site-specific liquid data in the letter.",
+  "watch_trigger": "Any SWMD corrective-action plan, SCAQMD permit change or county bid that names well liquids, dewatering pumps, new wells or well replacement at Mid-Valley; CARB LMR 145F wellhead limit and monitoring start 2027-01-01; Unit 4 Phase 2 liner award/construction (LCRS sump/pump scope).",
+  "review_date": "2027-02-01",
+  "searches": [
+    {"query": "Opened EPA R9 letter https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf (curl + pdftotext)", "result": "useful"},
+    {"query": "Mid-Valley Sanitary Landfill San Bernardino County 2026 gas collection well leachate project board", "result": "useful"},
+    {"query": "\"Mid-Valley\" landfill \"flare station\" San Bernardino County bid", "result": "useful"},
+    {"query": "San Bernardino County Board of Supervisors Mid-Valley Landfill contract award 2026 flare OR gas collection OR liner OR Unit 4", "result": "useful"},
+    {"query": "\"Mid-Valley\" landfill \"Unit 4 Phase 2\" composite liner leachate collection award 2026", "result": "useful"},
+    {"query": "WebFetch highergov.com flare listing; sukut.com Unit 4 Ph 2 page; constructconnect.com liner listing; main.sbcounty.gov board actions 12/16/2025", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf", "title": "EPA Region 9: Change of Permit Conditions Request, Temperature Higher Operating Value Request for LFG Extraction Wells at the Mid-Valley Sanitary Landfill (Facility ID No. 50299)", "date": "2026-07-07"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Mid-Valley Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "San Bernardino County Department of Public Works - Solid Waste Management Division",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2026-07-07",
+      "summary": "EPA Region 9 approved 145F temperature HOVs for only 2 of 14 requested GCCS wells (MVH0130W, MVV1444D) and denied 12 (MVV03021, MVV03024, MVV03031, MVV03032, MVV1411A, MVV1415A, MVV1440D, MVV1442D, MVV3004D, MVV3005D, MVV3015D, MVV3017D); denied wells must run below 131F or get immediate corrective action. Letter's corrective-action list includes pumping liquids from wells, but as generic EPA guidance, not a site finding.",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf",
+      "source_date": "2026-07-07",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (EPA R9 letter 7/7/2026, signed Matt Salazar PE, Acting Asst. Director, ECAD Air Waste & Chemicals Branch): (1) SWMD submitted the HOV request 8/29/2025 under 40 CFR 62.16716(c) and 63.1958(c)(2); EPA asked for more information 12/11/2025; Tetra Tech sent an updated data set 12/12/2025 requesting 145F. (2) Averaged Nov 2024-Dec 2025 gas temperatures: MVH0130W 139.6F and MVV1444D 139.8F (approved to 145F); denied wells 111.8-133.1F (e.g., MVV03021 128.8F, MVV03024 128.6F, MVV03031 128.7F, MVV1442D 133.1F, MVV1415A balance gas 14.9%). Denied because demonstrations were not made at or near the requested temperature. (3) EPA found no potential SSO/SAR in the reviewed wells' radii of influence but says temps above 131F warrant ongoing review by SWMD. (4) EPA recommends SWMD keep denied wells below 131F or take immediate corrective action per 62.16720(a)(4). (5) Generic corrective-action list item 4: 'Addressing any liquids in the well via a pump or other leachate collection improvement' (4a: SARs likely significantly increase leachate production); also cover integrity, more vacuum/flow, more well density, re-evaluating well-casing and wellhead materials, downwell temperature and camera monitoring. (6) EPA told SWMD to revise its practice of taking wells offline on a single CO reading over 100 ppmv. (7) Addressees: Johnny D. Gayman, P.E., Engineering Manager, SBC SWMD; Matthew Helo, Senior Project Manager, Tetra Tech. EPA contact Tyler Holybee. cc SCAQMD (T. Mann, J. Aspell) and CARB (J. Lindberg). The letter states no site-specific liquid levels, liquid loading or pumps.",
+      "inferences": "INFERENCE: Keeping 12 wells below 131F (and, from 1/1/2027, meeting CARB LMR wellhead limits and monitoring) may push SWMD toward well-field corrective work: more vacuum, new or replacement wells, casing/wellhead material changes and possibly liquids removal. Whether these wells hold liquid is UNKNOWN; elevated temperature is not proof of liquid loading. Tetra Tech appears to be SWMD's current consultant on the HOV/temperature work (role beyond the HOV submittal unconfirmed). LORENTZ TECHNICAL FIT NOT YET ESTABLISHED.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask SBC SWMD (Johnny Gayman, Engineering Manager) or request from SCAQMD (Facility ID 50299) the current corrective-action plan and Title V monthly wellhead data for the 12 denied wells, including any downwell liquid levels."
+    },
+    {
+      "facility_name": "Mid-Valley Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "San Bernardino County Department of Public Works - Solid Waste Management Division",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2026-01-27",
+      "summary": "County bid for Unit 4 Phase 2 Composite Liner Construction at Mid-Valley (released ~12/9/2025, questions due 1/20/2026, bids due ~1/27/2026). Contractor Sukut lists the job with about 61,000 LF of leachate collection and recovery piping plus LFG piping. Award and construction status not verified. LCRS sump/pump scope unknown.",
+      "source_url": "https://projects.constructconnect.com/details/7347642-unit-4-phase-2-composite-liner-construction-project-at-the-mid-valley-landfill&find_loc=california-92377",
+      "source_date": "2026-01-20",
+      "evidence_grade": "B",
+      "facts": "DOCUMENTED SIGNAL (aggregator listings seen only as search excerpts; constructconnect.com and sukut.com could not be opened from this session): County of San Bernardino solicited the Unit 4 Phase 2 Composite Liner Construction Project at Mid-Valley with a mandatory pre-bid/job walk; question deadline 1/20/2026; bid due dates of 1/27/2026 and 1/29/2026 appear in two listings. Sukut project page (https://www.sukut.com/cpt-environmental/mid-valley-sanitary-landfill-unit-4-phase-2-composite-liner/) describes ~2 million sq ft subgrade preparation, >61,000 LF leachate collection and recovery piping and LFG piping. Unit 4 Phase 1 liner (Sukut) was about $27.7M.",
+      "inferences": "INFERENCE: The Sukut listing suggests Sukut won Phase 2 (award not confirmed; AWARDED - CONSTRUCTION NOT VERIFIED). A new lined phase normally ties into an LCRS sump that is pumped, but whether Phase 2 includes a new sump, riser or pump is UNKNOWN. If the bid is awarded, pump specification may already be fixed in the bid documents.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request the Unit 4 Phase 2 bid plans/specs and award record from SBC Public Works (Solid Waste) to see if an LCRS sump pump or level control is specified and who supplies it."
+    },
+    {
+      "facility_name": "Mid-Valley Sanitary Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "San Bernardino County Department of Public Works - Solid Waste Management Division",
+      "signal_type": "Capital project",
+      "event_date": "2025-12-16",
+      "summary": "Open-market solicitation PWG126-SOLID-6143, 'Landfill Gas Flare Station at the Mid Valley Landfill' (issued 10/28/2025, due 12/16/2025): new LFG flare station with two Perennial Energy low-NOx enclosed ground flares and LFG blowers. Listed as 'Award in Process'. No liquids scope seen.",
+      "source_url": "https://www.highergov.com/sl/contract-opportunity/ca-landfill-gas-flare-station-at-the-mid-va-58962105/",
+      "source_date": "2025-10-28",
+      "evidence_grade": "B",
+      "facts": "DOCUMENTED SIGNAL (aggregator, seen as search excerpt only; highergov.com not reachable from this session): SBC Public Works Solid Waste solicitation PWG126-SOLID-6143 issued 10/28/2025, due 12/16/2025, new flare station with two enclosed ground flares and blowers; later listing status 'Award in Process' after 12/16/2025 bid opening. Award not confirmed.",
+      "inferences": "INFERENCE: Flare stations usually include a condensate knockout, which may need drainage or pumping, but no condensate scope is documented. Relationship to pumping is weak. COMPLETION STATUS NOT VERIFIED.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Check the SBC ePro record for PWG126-SOLID-6143 award and whether the flare station scope includes a condensate knockout or sump pump."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21 audit. (1) Elevated temperature vs liquid loading: the EPA letter shows elevated temperatures (most denied wells averaged 123-133F) but no liquid data. The pump/leachate wording is item 4 of EPA's generic corrective-action list, not a finding at this site. So this is not treated as liquid loading, and Tier 2 was rejected for Tier 3. (2) No dual-phase or existing pump claimed. (3) Regulatory condition without an established equipment opportunity: yes, so Evidence 2 and Timing 2 rather than 3. (4) Pre-construction projects checked: Unit 4 Phase 2 liner (bid Jan 2026) and flare station (bid Dec 2025). Both are likely awarded, so the spec window may be closed. Their status is marked not verified, and both stay grade B because the sources could not be opened. (5) Consultant role: Tetra Tech is limited to the HOV submittal. SCS Engineers' older O&M contract is undated trade press and not asserted as current. (6) Letter inconsistencies noted: well IDs MW03021/MW3017 in the request list vs MVV03021/MVV3017D in the table, and a stray 'HC-13' reference (template carry-over). The table IDs were used. Facility ID 50299 is taken from the letter heading and is likely SCAQMD's ID, so it was not used as epa_facility_id. (7) Feed claim 'says temps above 131F warrant ongoing review' confirmed. The feed inference that 'sites holding HOVs above 145F may face state conflict' is not applicable: Mid-Valley's approved HOVs are exactly 145F, and only 2 wells have them. (8) No contacts rows, since this is Tier 3. Named people are listed in facts only. LORENTZ TECHNICAL FIT NOT YET ESTABLISHED. Hosts blocked this run: highergov.com, sukut.com, constructconnect.com, main.sbcounty.gov.",
+  "checked_date": "2026-12-02"
+}

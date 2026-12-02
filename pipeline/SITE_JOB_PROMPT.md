@@ -43,3 +43,12 @@ Then reply with one line: site_id, disposition, and the strongest signal.
 Both feed files were built mostly from search-result excerpts, because www.epa.gov, ww2.arb.ca.gov and
 ceqanet.lci.ca.gov were blocked at the time. Those hosts are now allowed. Before you rely on a feed finding
 for your site, open the source document; if you can't, keep that finding at evidence_grade B and say so.
+
+## Fetching documents (added after batch 1)
+- If WebFetch fails on a host, try `curl -sL --max-time 60 -o <scratch>/<name>.pdf "<url>"` via Bash (it goes through the
+  session proxy), then read the PDF/HTML from that file. Save downloads ONLY under
+  /tmp/claude-0/-home-user/187ccb43-e29e-58d2-9c0f-12d61a912d9a/scratchpad/dl/<site_id>/, never inside the repo.
+  To extract PDF text: `pdftotext` if installed, otherwise `python3 -I -c` with pypdf if available, otherwise the Read tool.
+- Allowed primary hosts now include www.epa.gov, ww2.arb.ca.gov, ceqanet.lci.ca.gov, files.ceqanet.lci.ca.gov,
+  www.baaqmd.gov, (www.)waterboards.ca.gov, ocagendaext.oc.gov, media.rivcocob.org, main.sbcounty.gov.
+- List every host that refused you in `limitations` (or in blocked_reason if it stopped the job).
