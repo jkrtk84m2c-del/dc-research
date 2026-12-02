@@ -1,0 +1,48 @@
+{
+  "site_id": "2093",
+  "swis": "30-AB-0035",
+  "facility_name": "Olinda Alpha Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "OC Waste & Recycling (OCWR), County of Orange",
+  "owner": "County of Orange",
+  "public_private": "Public",
+  "disposition": "SCREENED - NO CURRENT PRIORITY SIGNAL",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 0, "commercial_timing": 0, "technical_relevance": 0},
+  "strongest_signal": "No current gas-system, leachate or closure construction procurement found. The Final Closure and Post-Closure Maintenance Plan (FCPCMP), approved 7/7/2026 (NOD posted 7/8/2026, Addendum No. 10 to Final EIR 588), confirms waste disposal ends at the permitted closure date of 12/31/2036. Final closure construction (cover, regrading, drainage) starts only after a ~5-year settlement period, about 2042. The GCCS and leachate management continue in post-closure. The closure-era window is roughly 10-15 years out, so there is no current buying event.",
+  "watch_trigger": "Any OC Board of Supervisors item or OCWR solicitation naming Olinda Alpha for LFG wellfield/header, condensate, leachate (LCRS) or closure design work. Watch the new countywide A-E Task Order contracts for Landfill Services (expected Dec 2026) and Olinda task orders under them; any SCAQMD notice or EPA HOV request for Olinda; any change that moves cessation of disposal earlier than 12/31/2036 (OCWR plans to shift tonnage to Prima Deshecha and Bowerman).",
+  "review_date": "2027-12-01",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Olinda Alpha / 30-AB-0035", "result": "useful"},
+    {"query": "WebFetch/curl ceqanet.lci.ca.gov/2004011055/17 (closure plan NOD) + Addendum No. 10 PDF on files.ceqanet.lci.ca.gov", "result": "useful"},
+    {"query": "Olinda Alpha Landfill gas collection leachate contract Board of Supervisors 2026", "result": "nothing"},
+    {"query": "site:ocagendaext.oc.gov Olinda Alpha landfill gas", "result": "nothing"},
+    {"query": "\"North Region\" landfill gas services contract OC Waste Recycling Olinda Tetra Tech BAS", "result": "nothing"},
+    {"query": "Olinda Alpha landfill gas collection system wells SCAQMD Rule 1150.1 condensate leachate", "result": "nothing"},
+    {"query": "Olinda Alpha landfill closure 2036 final cover gas extraction wells project OC Waste Recycling 2026", "result": "useful"},
+    {"query": "Olinda Alpha landfill SCAQMD notice of violation OR \"higher operating value\" OR temperature 2025 2026", "result": "nothing"},
+    {"query": "WebFetch oclandfills.com Olinda 2026 fact sheet; WebFetch wastedive.com Olinda wind-down article", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://ceqanet.lci.ca.gov/2004011055/17", "title": "NOD - Addendum No. 10 to Final EIR 588 (RELOOC), Olinda Alpha Landfill Final Closure and Post-Closure Maintenance Plan", "date": "2026-07-08"},
+    {"url": "https://files.ceqanet.lci.ca.gov/53028-17/attachment/6G96AzhR53WCCvjZIpfjL82STA0T3d3oMpAtOOB0jH2T6-Z6IavofMwuX1NZ6Ww-WgL4_5xWLQqSkdGn0", "title": "NOD filing / Addendum No. 10 to Final EIR 588 - Olinda Alpha FCPCMP (prepared by OCWR CEQA & Habitat Section)", "date": "2026-07-07"},
+    {"url": "https://ocagendaext.oc.gov/ExtDocViewer/79eee141-3e4b-433c-b7f3-e8ed51813dc3", "title": "OC BOS staff report: Amendments to A-E Task Order Contracts for Landfill Services (countywide)", "date": "2026-05-19"},
+    {"url": "https://ocagendaext.oc.gov/ExtDocViewer/d44c9d39-6a4c-45e2-ba57-afb9e60b8da3", "title": "OC BOS staff report: Task Order Contracts for Landfill Construction Support Services (countywide)", "date": "2026-04-28"},
+    {"url": "https://ocagendaext.oc.gov/ExtDocViewer/a41810cf-5072-4d75-be76-37d977e19ce3", "title": "Contract MA-299-26010283 Tetra Tech BAS - Task Order Contract for Landfill Construction Support (Attachment A)", "date": "2026-04-28"},
+    {"url": "https://ocagendaext.oc.gov/ExtDocViewer/017f7c83-529a-4753-8069-81d763327806", "title": "OC BOS staff report: South Region Groundwater and Liquid Conveyance Systems Maintenance (Civil Environmental Survey Group) - South Region only", "date": "2026-05-05"},
+    {"url": "https://ocagendaext.oc.gov/ExtDocViewer/98dfb476-eb43-4248-8baf-e55862457505", "title": "OC BOS staff report: Amend Contract for Landfill Regulatory Support Services (Geosyntec) - Prima WDR scope", "date": "2026-06-23"}
+  ],
+  "signals": [],
+  "contacts": [],
+  "audit": "Process A s.21 audit. (1) The feed called the 7/8/2026 closure-plan NOD a possible near-term specification window. I opened the source. Addendum 10 says disposal stops at the permitted closure date of 12/31/2036, and final closure construction begins only after a ~5-year settlement period (~2042). That is an approved plan, not a funded or designed project, so the closure-era GCCS/leachate work is not a current opportunity; I did not tier it. (2) The 'closure cover drives GCCS reconfiguration' idea is an inference. Addendum 10 lists cover, regrading, drainage and revegetation as closure construction, plus continued gas collection and leachate management. It names no GCCS expansion or pump scope. (3) The OC Board items found (A-E Landfill Services amendments 5/19/2026; Construction Support task orders 4/28/2026) are countywide on-call vehicles that list Olinda among sites. They are not evidence of an Olinda gas or leachate project. The groundwater/liquid conveyance O&M contract (5/5/2026) is South Region only. (4) The aggregator 'A-E QVL due 6/16/2026' in the feed matches the countywide Landfill Services re-procurement (new contracts expected Dec 2026). It is not Olinda-specific. (5) The site has an operating GCCS (feeding a large LFG-to-energy plant) and leachate management, so liquid-handling equipment exists. But no source documents liquid loading, pump problems or a replacement project, and I did not infer one. (6) The EPA R9 HOV/CARB feed found nothing for Olinda; my SCAQMD search found nothing either. The SCAQMD 2026 odor NOVs found are for Frank R. Bowerman, not Olinda. Result: SCREENED - NO CURRENT PRIORITY SIGNAL, with a watch trigger.",
+  "limitations": [
+    "Hosts refused (ENOTFOUND, not in session allowlist): oclandfills.com (Olinda 2026 fact sheet and technical documents page holding the FCPCMP itself), www.wastedive.com (article on OCWR winding down Olinda).",
+    "FCPCMP body (closure cost estimate, GCCS/LCRS post-closure line items) not read; only Addendum 10 and NOD. The cost estimate could show planned GCCS or leachate replacements.",
+    "No direct SCAQMD permit (Facility ID) or Title V record for Olinda reviewed; SCAQMD FIND/permit search was not attempted within budget.",
+    "OC agenda portal search relies on web-search indexing; Olinda-specific minor task orders under on-call contracts are not visible to the Board and would not appear.",
+    "OCWR plans to shift more tonnage to Prima Deshecha and Bowerman (search snippet only, Waste Dive; unverified). This could change Olinda's fill rate but not the permitted closure date."
+  ],
+  "checked_date": "2026-12-02"
+}
