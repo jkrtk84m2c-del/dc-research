@@ -1,0 +1,632 @@
+{
+  "feed": "Municipal bid sites, board agendas and CEQA notices (California public landfill owners + 25-site CEQA sweep)",
+  "checked_date": "2026-12-02",
+  "searches": [
+    {
+      "query": "Riverside County DWR Lamb Canyon landfill gas collection system bid 2025",
+      "result": "Found NOE 26-04 on-call GCS (Badlands+Lamb Canyon), Starbridge RFP 7/17/2026, Phase 4 GCS completion 3/2025, flare burner 5/2025"
+    },
+    {
+      "query": "Badlands Landfill board agenda gas expansion contract 2026",
+      "result": "NOE 26-04, NOE 26-03, SCH 2026041282; no board award found"
+    },
+    {
+      "query": "OC Waste & Recycling Olinda Alpha LFG contract 2025 2026",
+      "result": "No OCWR contract found; irrelevant results"
+    },
+    {
+      "query": "Prima Deshecha Zone 4 gas header Tetra Tech BAS",
+      "result": "Draft GDP Amendment 5 (Oct 2025); no header doc"
+    },
+    {
+      "query": "WebFetch ceqanet.lci.ca.gov/2026070481, /2025061126; starbridge.ai buyer page",
+      "result": "BLOCKED - hosts not in session network allowlist (ENOTFOUND)"
+    },
+    {
+      "query": "Lamb Canyon Landfill Phase 3 Expansion CEQA",
+      "result": "NOP SCH 2025061126; footprint 144.6 to 502.2 ac"
+    },
+    {
+      "query": "Prima Deshecha gas header design contract OC board",
+      "result": "8/11/2026 Amendment 2 MA-299-25010215 Tetra Tech BAS NTE $650,168; Sukut Zone 4 Phase A liner $88.2M"
+    },
+    {
+      "query": "Olinda Alpha bid OCWR 2026 leachate gas",
+      "result": "Closure plan addendum 2026; A-E QVL due 6/16/2026; no leachate/gas bid"
+    },
+    {
+      "query": "LACSD Puente Hills LFG contract 2025 2026",
+      "result": "Only 2024 air compressor award (pneumatic well pumps); no 2025-26 contract"
+    },
+    {
+      "query": "Scholl Canyon 2026 Glendale gas collection biogas",
+      "result": "Glendale RFP 26-18 LFG O&M (Feb 2026); biogas project status unclear"
+    },
+    {
+      "query": "Lopez Canyon LA Sanitation gas contract 2025 2026",
+      "result": "Nothing found"
+    },
+    {
+      "query": "Miramar Landfill LFG contract 2025 2026",
+      "result": "FY27 CIP L17000 $89.9M; 9/2025 LFG-to-MCAS study CEQA; no bid"
+    },
+    {
+      "query": "Yolo County Central Landfill 2026 board gas wellfield module",
+      "result": "WMU 7J liner award to RJ Gordon (Apr 2026); Yolo RNG/Redtail agreement 5/26/2026; WSP amendment"
+    },
+    {
+      "query": "Bena landfill Kern gas collection bid 2025 2026",
+      "result": "Flare procurement (due 2/17/2026), Module 4 trenching bid (5/11/2026), Waga RNG"
+    },
+    {
+      "query": "Fink Road Stanislaus board 2025 2026 cell gas",
+      "result": "Undated news on GCCS expansion (SCS) and Cell 7; 2024 pond NOV"
+    },
+    {
+      "query": "Mid-Valley landfill SB County contract 2025 2026 gas",
+      "result": "EPA R9 letter 7/7/2026; flare station listing undated"
+    },
+    {
+      "query": "Lopez Canyon 2025 2026 bid/contract/CEQA",
+      "result": "Nothing site-specific; found OCWR South Region LFG NOE 8/2025, Sunshine tonnage NOE"
+    },
+    {
+      "query": "ceqanet 2025 2026 Altamont/Vasco Road/Newby Island/Kirby Canyon",
+      "result": "No notices for those four sites"
+    },
+    {
+      "query": "ceqanet Simi Valley/Lancaster/Sycamore/Otay",
+      "result": "Simi SWFP mod 2026; Otay RFI NOE 10/2025; Sycamore SWFP NOD 11/2025; Lancaster tonnage NOE 3/2025"
+    },
+    {
+      "query": "ceqanet Hay Road/Cold Canyon/Redwood/West Contra Costa",
+      "result": "Only 2020-21 Hay Road expansion notices; none for others in window"
+    },
+    {
+      "query": "ceqanet 2026 Sunshine/Puente Hills/Scholl/Miramar NOE",
+      "result": "Scholl rate ordinance, PH MRF polishing system; nothing for Miramar"
+    },
+    {
+      "query": "Sunshine Canyon Flare Capacity Expansion Project ceqanet",
+      "result": "Final SEIR certified 2/25/2026; combustion limit 16,100 to 33,334 scfm"
+    },
+    {
+      "query": "Badlands expansion EIR 2026 ceqanet 2026041282",
+      "result": "No 2026 Badlands EIR; 2026041282 is imported MSW notice"
+    },
+    {
+      "query": "Olinda Alpha closure plan addendum July 2026 NOD",
+      "result": "NOD 7/8/2026 Addendum 10 to EIR 588"
+    },
+    {
+      "query": "Prima Zone 4 gas header MA-299-25010215",
+      "result": "No additional results"
+    }
+  ],
+  "findings": [
+    {
+      "site_name": "Badlands Landfill; Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2026-06-15",
+      "project": "NOE 26-04: On-Call Gas Collection Systems Construction Project (Badlands + Lamb Canyon)",
+      "stage": "PROCUREMENT",
+      "finding": "CEQA Notice of Exemption (posted 7/14/2026 per CEQAnet snippet; NOE dated 6/15/2026) for approving contract documents for an on-call contract for GCS construction enhancements at Badlands and Lamb Canyon: new and replacement gas collection wells, gas collection piping, gas condensate drain piping. Aggregator lists a matching RFP 'On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon Landfills' dated 7/17/2026, closing 8/6/2026. Award not found; as of 2026-12-02 award/board approval NOT VERIFIED. Direct GCCS + condensate drain signal; prior on-call holder was Tetra Tech BAS (2021 contract).",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2026070481",
+      "source_date": "2026-06-15",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Badlands Landfill; Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2026-07-17",
+      "project": "RFP: On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon Landfills",
+      "stage": "PROCUREMENT",
+      "finding": "Aggregator (Starbridge) listing in search results: RFP dated 7/17/2026, closing 8/6/2026. Page itself could not be fetched (host blocked); details from search snippet only. Award status unknown.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://starbridge.ai/buyer/riverside-county-waste-resources-management-district",
+      "source_date": "2026-07-17",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2025-03-18",
+      "project": "Lamb Canyon Landfill GCS Expansion Phase 4 (Tetra Tech BAS on-call GCS contract)",
+      "stage": "COMPLETED",
+      "finding": "Board of Supervisors item (3/2025) accepted Lamb Canyon GCS Expansion Phase 4 as complete; contract with Tetra Tech BAS (3-yr GCS components contract awarded April 2021 for Badlands, Corona, Lamb Canyon, Mecca II) had ~$933,851.64 remaining. Shows recurring GCS expansion phases at Lamb Canyon.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://media.rivcocob.org/proceeds/2025/p2025_03_18_files/15.02001.pdf",
+      "source_date": "2025-03-18",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2025-05",
+      "project": "Lamb Canyon gas flare burner head replacement",
+      "stage": "STATUS UNKNOWN",
+      "finding": "May 2025 board item sought approval to replace burner head on the Lamb Canyon flare after it showed significant wear in March 2025. Exact item URL among May 2025 rivcocob results (05-06 or 05-20); search summary did not map which. Completion not verified.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://media.rivcocob.org/proceeds/2025/p2025_05_20_files/15.01001.pdf",
+      "source_date": "2025-05",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2025-06",
+      "project": "Lamb Canyon Landfill Phase 3 Expansion Project EIR (SCH 2025061126)",
+      "stage": "PLANNING",
+      "finding": "NOP of Draft EIR by RCDWR: increase permitted disturbance area by 180.5 ac (703.4 to 883.9 ac) and disposal footprint from 144.6 to 502.2 ac; also operating-hour changes. Implies future new cells/liner/LCRS and GCCS. Draft EIR/certification not found.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2025061126",
+      "source_date": "2025-06",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2025-06",
+      "project": "Lamb Canyon Phase 3 Expansion - future cells/LCRS/GCCS",
+      "stage": "PLANNING",
+      "finding": "Footprint expansion of this scale would require new lined cells with leachate collection and GCCS extension in future phases; no design/bid yet seen.",
+      "classification": "INFERENCE",
+      "source_url": "https://ceqanet.lci.ca.gov/2025061126",
+      "source_date": "2025-06",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Badlands Landfill; Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2026-04-28",
+      "project": "NOE 26-03: On-call Site Improvements at Riverside County Landfills",
+      "stage": "PROCUREMENT",
+      "finding": "NOE for on-call contract for maintenance and drainage site improvements and two earthwork projects at Badlands and Lamb Canyon. Not gas/leachate specific.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2026050460",
+      "source_date": "2026-04-28",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Badlands Landfill; Lamb Canyon Landfill",
+      "owner": "Riverside County Department of Waste Resources",
+      "date": "2026",
+      "project": "SCH 2026041282 - CEQA notice re imported MSW to Badlands/Lamb Canyon",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Snippet: imported MSW to be delivered to Badlands or Lamb Canyon, both with sufficient capacity. Contact Katherine Veliz, RCDWR. Not a pumping signal per se; increased tonnage could accelerate cell build-out (INFERENCE).",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://ceqanet.lci.ca.gov/2026041282",
+      "source_date": "2026",
+      "evidence_grade": "A",
+      "people": [
+        {
+          "name": "Katherine Veliz",
+          "organization": "Riverside County Department of Waste Resources",
+          "title": "CEQA notice contact (title not seen)",
+          "email": "",
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "site_name": "Prima Deshecha Landfill",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2026-08-11",
+      "project": "Prima Zone 4 Gas Header Design - Amendment 2 to contract MA-299-25010215 with Tetra Tech BAS, Inc.",
+      "stage": "DESIGN",
+      "finding": "OC Board of Supervisors agenda item 8/11/2026: Amendment Two adds ~$202,884 (staff report) / $202,887 (agenda summary) for revised cumulative NTE $650,168, term to 3/7/2028. Scope: conceptualize plans for Zone 4 Phases A-I and refine design and bid documents for Zone 4 Phase A. A separate solicitation covers design, permitting and construction of a new LFG collection and control system header in Prima Zone 4 Phase A. Board vote outcome not verified. Strong upcoming GCCS header/condensate opportunity (Phase A bid documents being refined).",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae",
+      "source_date": "2026-08-11",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Prima Deshecha Landfill",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2026",
+      "project": "Zone 4 Phase A mass excavation and liner construction (Sukut Construction)",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "Same OC agenda search result references Zone 4 Phase A mass excavation and liner construction contract to Sukut Construction, LLC ($88,206,536; 750-day term). New cell with liner/LCRS. Award date and construction start not confirmed in snippet.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae",
+      "source_date": "2026",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Prima Deshecha Landfill (+ closed Del Obispo, San Joaquin, Forster, Lane Road, Coyote Canyon)",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2025-08-26",
+      "project": "Approve Contract for Landfill Gas Services for South Region Landfills (OCWR Log #733) - Tetra Tech BAS renewal",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "CEQA NOE posted 8/26/2025: renewal/approval of contract with Tetra Tech BAS for LFG services at Prima Deshecha and five closed South Region sites. O&M-type incumbent; relevant for dewatering/condensate service context.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2025081158",
+      "source_date": "2025-08-26",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Prima Deshecha Landfill",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2025-10",
+      "project": "Prima Deshecha GDP Amendment No. 5 (draft, Tetra Tech) - Zone 4 landfilling phasing",
+      "stage": "PLANNING",
+      "finding": "Draft Amendment 5 to 2001 GDP (Oct 2025) prepared by Tetra Tech for OCWR covers Zone 4 landfilling and phasing. Gas header not mentioned in excerpt.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://oclandfills.com/sites/ocwr/files/2026-01/App%20F_DRAFT%20Amend%205%20to%20the%202001%20GDP.pdf",
+      "source_date": "2025-10",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Olinda Alpha Landfill",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2026-07-08",
+      "project": "Olinda Alpha Final Closure and Post-Closure Maintenance Plan - Addendum No. 10 to Final EIR 588 (NOD, SCH 2004011055)",
+      "stage": "PLANNING",
+      "finding": "NOD posted 7/8/2026. FCPCMP provides for final closure, engineered cover system, long-term maintenance of stormwater and landfill gas systems. Permitted closure 2036. Closure cover typically drives GCCS reconfiguration/expansion (INFERENCE for timing).",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2004011055/17",
+      "source_date": "2026-07-08",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Olinda Alpha Landfill (North Region)",
+      "owner": "OC Waste & Recycling (County of Orange)",
+      "date": "2026-05",
+      "project": "Qualified Vendor List for A-E Task Order Contracts for Landfill Services",
+      "stage": "PROCUREMENT",
+      "finding": "Aggregator listing: A-E task order QVL for landfill services, due 6/16/2026. Agency attribution to OCWR from search context; not confirmed on official portal.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.governmentcontracts.us/government-contracts/opportunity-details/40905666979015728.htm?catID=Y",
+      "source_date": "2026-05",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Puente Hills Landfill (closed)",
+      "owner": "Sanitation Districts of Los Angeles County",
+      "date": "2024-01",
+      "project": "Air compressor for Puente Hills gas collection system pneumatic liquid pumps",
+      "stage": "COMPLETED",
+      "finding": "LACSD board report on bids/award for an air compressor at PHLF; states site GCCS uses pneumatic pumps to clear liquids. Confirms operating liquid-removal pumping in gas wells. Pre-2025; delivery assumed but not verified.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://lacsd.org/home/showpublisheddocument/11896/638400442433330000",
+      "source_date": "2024-01",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Puente Hills Landfill",
+      "owner": "Sanitation Districts of Los Angeles County",
+      "date": "2026-09",
+      "project": "Purchase and Installation of Organic Waste Polishing System at Puente Hills MRF (CEQA NOE)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Categorical exemption for MRF equipment; not a landfill liquids signal. Recorded for completeness.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2026090682",
+      "source_date": "2026-09",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Scholl Canyon Landfill",
+      "owner": "City of Glendale (owner) / LACSD (operator)",
+      "date": "2026-02-04",
+      "project": "City of Glendale RFP 26-18: Operations, Maintenance and Monitoring Services for the Landfill Methane Gas Collection System",
+      "stage": "PROCUREMENT",
+      "finding": "Aggregator listing: RFP posted 2/4/2026, responses due 2/23/2026. Award not found. Award to be verified via Glendale council agendas.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.highergov.com/sl/contract-opportunity/az-rfp-26-18-operations-maintenace-and-mon-61730898/",
+      "source_date": "2026-02-04",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Scholl Canyon Landfill",
+      "owner": "City of Glendale (Glendale Water & Power)",
+      "date": "2023-08-29",
+      "project": "Biogas Renewable Generation Project (~11 MW net, Jenbacher engines)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Final EIR certified 11/30/2021; SCAQMD NOD 8/29/2023. A plant database lists it as under construction (undated). Engine plant would produce condensate at gas conditioning. Construction status NOT VERIFIED.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://www.glendaleca.gov/government/departments/glendale-water-and-power/projects/biogas-timeline",
+      "source_date": "",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Scholl Canyon Landfill",
+      "owner": "Sanitation Districts of Los Angeles County",
+      "date": "2026-05-28",
+      "project": "Scholl Canyon Landfill Rate Ordinance (CEQA statutory exemption)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Rate ordinance effective 7/1/2026; not a project signal.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2026051147",
+      "source_date": "2026-05-28",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "West Miramar (Miramar Landfill)",
+      "owner": "City of San Diego Environmental Services Department",
+      "date": "2026-08",
+      "project": "Miramar Landfill Facility Improvements CIP (L17000) - FY2027 adopted budget",
+      "stage": "PLANNING",
+      "finding": "FY27 adopted budget lists CIP L17000 Miramar Landfill Facility Improvements, total ~$89,855,400; snippet doesn't say whether it includes gas/leachate work.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://www.sandiego.gov/sites/default/files/2026-08/fy27ab_v3esd.pdf",
+      "source_date": "2026-08",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "West Miramar (Miramar Landfill)",
+      "owner": "City of San Diego Environmental Services Department",
+      "date": "2025-09-25",
+      "project": "Study of Miramar landfill gas use to support MCAS Miramar (CEQA determination)",
+      "stage": "PLANNING",
+      "finding": "City CEQA determination dated 9/25/2025 for a study of LFG use to support Marine Corps Air Station Miramar; study, not a contract. Exact URL among sandiego.gov results not mapped; not recorded.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "",
+      "source_date": "2025-09-25",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "West Miramar (Miramar Landfill)",
+      "owner": "City of San Diego Environmental Services Department",
+      "date": "2019-01-01",
+      "project": "City-operated LFG system (SCS Engineers interim O&M)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "City assumed LFG collection system 1/1/2019; SCS Engineers contracted for interim O&M and gas supply (2020 amendment $4.5M). Historical context for incumbent.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://www.sandiego.gov/sites/default/files/48_fully_executed_first_amendment_and_resolution_sc_engineers.pdf",
+      "source_date": "",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Yolo County Central Landfill",
+      "owner": "Yolo County (Dept. of Community Services, Division of Integrated Waste Management)",
+      "date": "2026-04",
+      "project": "Waste Management Unit 7J base liner system construction - RJ Gordon Construction",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "Board adopted plans/specs for WMU 7J base liner Jan 2026; awarded construction to RJ Gordon Construction, Inc. April 2026. New module with LCRS. Construction start not verified (likely 2026 dry season - INFERENCE).",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://public.destinyhosted.com/yolocdocs/2026/BOS/20260428_3931/16114_04-14-26_Minutes.pdf",
+      "source_date": "2026-04-14",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Yolo County Central Landfill",
+      "owner": "Yolo County (Dept. of Community Services, Division of Integrated Waste Management)",
+      "date": "2026-05-26",
+      "project": "Landfill gas to RNG project - agreement with Yolo RNG LLC / Redtail Renewables; EIR Addendum #3",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "BOS 5/26/2026 authorized agreement with Yolo RNG LLC (Redtail) replacing aging gas-to-electricity system with RNG facility and adopted EIR Addendum #3 for expanded biogas uses; trade press 7/2026 says executed. RNG plant = condensate generation; developer-side procurement.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://public.destinyhosted.com/yolocdocs/2026/BOS/20260526_3997/16639_REDTAIL_Power_Point_Presentation_for_BOS_%285-26-26%29.pdf",
+      "source_date": "2026-05-26",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Yolo County Central Landfill",
+      "owner": "Yolo County (Dept. of Community Services, Division of Integrated Waste Management)",
+      "date": "2026-02-10",
+      "project": "WSP (formerly Golder) Design & CQA agreement No. 20-304 - second amendment",
+      "stage": "DESIGN",
+      "finding": "BOS approved second amendment extending term/modifying rates for design and CQA services at YCCL. Also Feb 2026 agenda included Geologic and SLR agreements (scope not seen).",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://public.destinyhosted.com/yolocdocs/2026/BOS/20260303_3927/16084_02-10-26_Minutes.pdf",
+      "source_date": "2026-02-10",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Bakersfield Metropolitan (Bena) Landfill",
+      "owner": "Kern County Public Works",
+      "date": "2026-02-17",
+      "project": "Ultra-low emissions enclosed ground flare - engineering, fabrication, delivery to Bena",
+      "stage": "PROCUREMENT",
+      "finding": "Aggregator: bids due 2/17/2026, listing closed; installation excluded. Award not found.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://samsearch.co/gov-explore/sled/flare-for-landfill/209073",
+      "source_date": "2026-02",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Bakersfield Metropolitan (Bena) Landfill",
+      "owner": "Kern County Public Works",
+      "date": "2026-05-11",
+      "project": "Trenching services in Module 4, Phase 2, Lift 6 at Bena",
+      "stage": "PROCUREMENT",
+      "finding": "Aggregator: bids due 5/11/2026, est. $165,200, closed. Likely horizontal LFG collector trenching (INFERENCE - not confirmed).",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://samsearch.co/gov-explore/sled/trenching-services-in-module-4-of-phase-2-lift-6-at-the-bena-sanitary-landfill/26022",
+      "source_date": "2026-05",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Bakersfield Metropolitan (Bena) Landfill",
+      "owner": "Kern County Public Works",
+      "date": "",
+      "project": "Waga Energy WAGABOX RNG unit at Bena (build-own-operate)",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "Kern selected Waga Energy via competitive RFP to upgrade Bena LFG to RNG; reported operational target 2027. Date of selection not shown in snippet. Condensate/RNG signal.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.wastetodaymagazine.com/news/waga-energy-to-upgrade-landfill-gas-to-rng-at-bena-landfill-in-california",
+      "source_date": "",
+      "evidence_grade": "C",
+      "people": []
+    },
+    {
+      "site_name": "Fink Road Landfill",
+      "owner": "Stanislaus County Dept. of Environmental Resources",
+      "date": "",
+      "project": "Fink Road GCCS expansion (SCS Engineers design) and Cell 7 / vertical infill plans",
+      "stage": "STATUS UNKNOWN",
+      "finding": "News: Board set to vote on GCCS expansion designed by SCS Engineers; separate article: intake doubled after waste-to-energy closure, Cell 7 planned north of former WTE site, then infill/vertical expansion. Article dates not shown; no 2025-2026 agenda item confirmed.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.westsideconnect.com/news/government/stanislaus-county-plans-expansion-to-keep-fink-road-landfill-compliant/",
+      "source_date": "",
+      "evidence_grade": "C",
+      "people": []
+    },
+    {
+      "site_name": "Fink Road Landfill",
+      "owner": "Stanislaus County Dept. of Environmental Resources",
+      "date": "2024-08-13",
+      "project": "Water Board NOV - pond exceeded maximum fill line (leachate/surface pond)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "BOS 8/13/2024 item re Fink Road operations and RWQCB NOV issued 4/22/2024 after a pond exceeded max fill line by >=1 ft. Liquid-management capacity signal (pond type not confirmed in snippet).",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://stancounty.com/bos/agenda/2024/20240813/B06.pdf",
+      "source_date": "2024-08-13",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Mid-Valley Landfill",
+      "owner": "San Bernardino County Dept. of Public Works - Solid Waste Management Division",
+      "date": "2026-07-07",
+      "project": "US EPA Region 9 letter re Mid-Valley Landfill air compliance (addressed to county SWMD and Tetra Tech)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "EPA letter dated 7/7/2026; only opening seen - content re GCCS/HOV/wellhead issues unknown. Not a bid but a possible regulatory driver.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf",
+      "source_date": "2026-07-07",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Mid-Valley Landfill",
+      "owner": "San Bernardino County Dept. of Public Works - Solid Waste Management Division",
+      "date": "",
+      "project": "Landfill Gas Flare Station at the Mid Valley Landfill (solicitation)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Aggregator listing; no date or award details in snippet.",
+      "classification": "DOCUMENTED SIGNAL",
+      "source_url": "https://www.highergov.com/sl/contract-opportunity/ca-landfill-gas-flare-station-at-the-mid-va-58962105/",
+      "source_date": "",
+      "evidence_grade": "B",
+      "people": []
+    },
+    {
+      "site_name": "Mid-Valley Landfill",
+      "owner": "San Bernardino County Dept. of Public Works - Solid Waste Management Division",
+      "date": "",
+      "project": "SCS Engineers $14.8M LFG O&M/monitoring contract (Colton, Mid-Valley, Milliken)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Trade press; date not established (likely pre-2025). Incumbent context.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://www.wastedive.com/news/scs-engineers-awarded-148m-landfill-contract-in-san-bernardino-county-ca/163866/",
+      "source_date": "",
+      "evidence_grade": "C",
+      "people": []
+    },
+    {
+      "site_name": "Sunshine Canyon Landfill",
+      "owner": "Republic Services (private); lead agency SCAQMD",
+      "date": "2026-02-25",
+      "project": "Sunshine Canyon Landfill Flare Capacity Expansion Project (SCH 1992041053) - Final SEIR",
+      "stage": "AWARDED — CONSTRUCTION NOT VERIFIED",
+      "finding": "Draft SEIR late 2025; Final SEIR certified 2/25/2026 per SCAQMD page; NOD raises site-wide LFG combustion limit 16,100 to 33,334 scfm. Indicates major gas-handling expansion (and likely collection/condensate additions - INFERENCE). Stage = CEQA approved; construction not verified.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/1992041053/9",
+      "source_date": "2026-02-25",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Sunshine Canyon Landfill",
+      "owner": "Republic Services / LA County & City",
+      "date": "2025-07",
+      "project": "Extension for Temporary Increase in Disposal Tonnage Limits (post-Jan 2025 fires)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Emergency CEQA exemption; tonnage only.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2025070355",
+      "source_date": "2025-07",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Simi Valley Landfill & Recycling Center",
+      "owner": "Waste Management (private)",
+      "date": "2026-02",
+      "project": "SWFP Modification (SCH 2026021049)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Removes 8,000 tpd sub-limit on MSW/recyclables; no change to max daily/weekly tonnage. Not a pumping signal.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2026021049",
+      "source_date": "2026-02",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Otay Landfill",
+      "owner": "Republic Services (private)",
+      "date": "2025-10-20",
+      "project": "Report of Facility Information Amendment (NOE)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "NOE posted 10/20/2025 amending RFI; content not seen.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2025100849",
+      "source_date": "2025-10-20",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Sycamore Landfill",
+      "owner": "Republic Services (private)",
+      "date": "2025-11-25",
+      "project": "Revised SWFP concurrence (NOD)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "NOD posted 11/25/2025; permit application 3/26/2025 per San Diego LEA pending permits page. Content not seen.",
+      "classification": "VERIFIED CURRENT FACT",
+      "source_url": "https://www.sandiego.gov/lea/programs/permitinspections/pendingpermits",
+      "source_date": "2025",
+      "evidence_grade": "A",
+      "people": []
+    },
+    {
+      "site_name": "Lancaster Landfill",
+      "owner": "Waste Management (private); LA County action",
+      "date": "2025-03-03",
+      "project": "Temporary Waiver of Wasteshed Restriction and Increase in Disposal Tonnage Limits (NOE)",
+      "stage": "STATUS UNKNOWN",
+      "finding": "Authorized Lancaster daily limit 3,000 to 7,000 tpd temporarily (post-fire). Tonnage only.",
+      "classification": "VERIFIED HISTORICAL FACT",
+      "source_url": "https://ceqanet.lci.ca.gov/2025030027",
+      "source_date": "2025-03-03",
+      "evidence_grade": "A",
+      "people": []
+    }
+  ],
+  "limitations": [
+    "WebFetch to ceqanet.lci.ca.gov and starbridge.ai failed (host not in session network allowlist); all CEQAnet, agenda and aggregator details come from search-result snippets/summaries, not full documents. Full NOE/agenda text, contacts and exact dates should be verified directly.",
+    "No contact names/emails/phones were obtained except Katherine Veliz (RCDWR CEQA contact) because notice pages could not be opened.",
+    "Where a search returned several documents from one agenda portal (rivcocob May 2025; ocagendaext Aug 2026; sandiego.gov), the mapping of fact to specific PDF URL could not be confirmed; URLs recorded are ones seen in results but may be a sibling document of the same meeting.",
+    "Board vote outcomes not verified for: OC 8/11/2026 Prima Zone 4 header amendment; Riverside NOE 26-04 on-call GCS award; Glendale RFP 26-18 award; Kern flare and trenching awards.",
+    "No findings for Lopez Canyon (LASAN), Altamont, Vasco Road, Newby Island, Kirby Canyon, Redwood (Marin), Cold Canyon, West Contra Costa, Recology Hay Road (2025-26) - absence in search is not proof of absence; direct portal checks (LA City Clerk council files, LASAN bids, CEQAnet by SCH) not performed.",
+    "Official bid portals (Riverside PlanetBids/RivCo purchasing, OC CAPS/BidSync, LACSD bids, Kern bid page, SB County ePro, San Diego PlanetBids) were not browsed directly; aggregator listings (Starbridge, samsearch, HigherGov, governmentcontracts.us) used as grade B.",
+    "Several news items (Fink Road, Waga/Bena, SCS SB County) lack dates in snippets; treated as status unknown."
+  ]
+}
