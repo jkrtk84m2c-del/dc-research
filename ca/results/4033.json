@@ -1,0 +1,150 @@
+{
+  "site_id": "4033",
+  "swis": "57-AA-0001",
+  "facility_name": "Yolo County Central Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Yolo County Department of Community Services, Division of Integrated Waste Management",
+  "owner": "County of Yolo",
+  "public_private": "Public",
+  "disposition": "TIER 2",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 3,
+    "commercial_timing": 3,
+    "technical_relevance": 2
+  },
+  "strongest_signal": "LFG-to-RNG project (Yolo RNG LLC / Redtail Renewables): EIR Addendum #3 (adopted by BOS 5/26/2026, read on CEQAnet) includes upgrades to the LFG collection system plus condensate and leachate collection piping; 20-year agreement effective 7/1/2026, completion reportedly summer 2028. Wellfield/condensate pump scope not stated. Supported by the WMU 7J new-module liner award to RJ Gordon (4/2026, minutes not opened, grade B) and WDR R5-2025-0036 (4 leachate pump stations; planned perimeter leachate trunk line and sumps).",
+  "watch_trigger": "Redtail/County design or bid for the LFG collection system upgrade (new wells, header, condensate knockouts/sumps); WMU 7J construction start and sump/pump submittals; Water Board written acceptance under WDR Finding 73; County CIP or bid for the new perimeter leachate trunk line; any YSAQMD/EPA R9 record of liquid-filled wells or HOVs.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {
+      "query": "Yolo County Central Landfill leachate recirculation bioreactor gas wells liquid 2025 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Yolo County Board of Supervisors 2026 Central Landfill leachate OR gas collection OR wellfield agreement",
+      "result": "useful"
+    },
+    {
+      "query": "\"Yolo County Central Landfill\" \"7J\" liner RJ Gordon OR leachate bid 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Yolo-Solano AQMD Yolo County Central Landfill Title V permit gas collection wells 2025 2026 higher operating value OR liquid",
+      "result": "nothing"
+    },
+    {
+      "query": "Yolo County Central Landfill gas collection system operations maintenance contract SCS OR LoCI wellhead 2025 2026",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH public.destinyhosted.com BOS minutes 4/14/2026 and Redtail BOS presentation 5/26/2026 (WebFetch DNS fail; curl proxy 403)",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH https://www.yolocounty.gov/Home/Components/News/News/14252/5136",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH projects.constructconnect.com WMU 7J base liner listing",
+      "result": "blocked"
+    },
+    {
+      "query": "FETCH ceqanet.lci.ca.gov/2020080465/9, /10 and Addendum #3 attachment (via curl)",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH waterboards.ca.gov WDR R5-2025-0036 (via curl)",
+      "result": "useful"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/yolo/r5-2025-0036_wdrs.pdf",
+      "title": "Central Valley Water Board WDR Order R5-2025-0036, Yolo County Central Landfill (LCRS, leachate pump stations, WMU 7 modules, GCCS, bioreactor pilot status)",
+      "date": "2025-06-20"
+    },
+    {
+      "url": "https://ceqanet.lci.ca.gov/2020080465/10/Attachment/ek6I2I",
+      "title": "Addendum #3 to the Certified EIR, YCCL Permit Revisions Project (RCH Group) - LFG/biogas to RNG with Redtail Renewables",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://ceqanet.lci.ca.gov/2020080465/9",
+      "title": "CEQAnet NOD - Addendum #3 adopted by Yolo County BOS 5/26/2026",
+      "date": "2026-05-28"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Yolo County Central Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Yolo County Department of Community Services, Division of Integrated Waste Management",
+      "signal_type": "Capital project",
+      "event_date": "2026-05-26",
+      "summary": "LFG-to-RNG project with Yolo RNG LLC (Redtail Renewables): EIR Addendum #3 (Feb 2026, adopted by BOS 5/26/2026, NOD posted 5/28/2026) describes upgrades to the LFG collection system, a new RNG plant with dew-point moisture removal, and condensate and leachate collection piping, with removed moisture returned to the existing leachate system. Wellfield and condensate scope not detailed; completion reportedly targeted for summer 2028.",
+      "source_url": "https://ceqanet.lci.ca.gov/2020080465/10/Attachment/ek6I2I",
+      "source_date": "2026-02",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (Addendum #3 to 2021 YCCL Permit Revisions EIR, SCH 2020080465, read in full text): Redtail Renewables was chosen through a County RFP to design, permit, build, finance, own and operate an LFG/biogas beneficial-use facility; the Modified Project 'consists of upgrades to the LFG collection system, construction of a new RNG processing facility, retrofit and relocation of existing on-site engines' and waste-heat recovery; supporting systems include 'condensate and leachate collection piping' and an oil/water separator; 'All moisture removed during processing ... would be returned to the existing leachate management system'; a catalytic O2 reactor may be added 'based on post-upgrade wellfield gas quality'. CEQAnet NOD (posted 5/28/2026, https://ceqanet.lci.ca.gov/2020080465/9): BOS adopted Addendum #3 on 5/26/2026. Per County news release and Waste360 (search excerpts only; yolocounty.gov and destinyhosted.com unreachable): 20-year agreement effective 7/1/2026, executed July 2026, facility expected complete summer 2028.",
+      "inferences": "INFERENCE: The 'LFG collection system upgrades' are still in design (Redtail-side), so wellfield and condensate equipment (condensate sumps/knockouts and pumps, possibly well dewatering) may be specified in 2027. Whether the County or Redtail procures and owns the wellfield work, and whether any pumps are in scope, is UNKNOWN. A new RNG plant produces condensate, but condensate existence is not proof of a pumping requirement. The 2028 completion date is a plan, not a verified schedule.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Ask Yolo County Integrated Waste Management (CEQA contact Stephanie Cormier, Chief Assistant Director) for the Yolo RNG LLC agreement exhibits and the scope and schedule of the 'LFG collection system upgrades', and who (County, Redtail, or SCS as GCCS O&M contractor) will design and procure wellfield and condensate equipment."
+    },
+    {
+      "facility_name": "Yolo County Central Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Yolo County Department of Community Services, Division of Integrated Waste Management",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2026-04-14",
+      "summary": "WMU 7J base liner construction awarded to RJ Gordon Construction (BOS, April 2026; plans/specs adopted Jan 2026). New Class III composite-lined module with LCRS; the 2025 WDR says future WMU leachate drains by gravity to perimeter sumps for pumping to surface impoundments. Construction start and sump/pump scope not verified.",
+      "source_url": "https://public.destinyhosted.com/yolocdocs/2026/BOS/20260428_3931/16114_04-14-26_Minutes.pdf",
+      "source_date": "2026-04-14",
+      "evidence_grade": "B",
+      "facts": "DOCUMENTED SIGNAL (statewide feed, from BOS minutes 4/14/2026; minutes NOT opened in this job because public.destinyhosted.com was unreachable, so held at grade B): Board awarded WMU 7J base liner construction to RJ Gordon Construction, Inc. A ConstructConnect listing (search excerpt) shows a March-May 2026 bid window with earthwork, geomembrane, GCL and HDPE piping scope. VERIFIED CURRENT FACT (WDR R5-2025-0036, adopted 6/20/2025, read): WMU 7 modules 7I-7P (176.8 acres) are planned; for future WMUs 6E, 6G, 7I and 7H the County proposes gravity LCRS draining to trunk lines and 'sumps located at the perimeter of the WMUs for pumping to either WMU G or WMU H'; Finding 73 prohibits construction of WMUs 7I-7P until the County demonstrates, to the Water Board's written satisfaction, alternative management for the land application areas those modules overlap.",
+      "inferences": "INFERENCE: 7J likely includes or ties into a perimeter leachate sump/riser needing a pump, but the bid documents were not read and pump supply may be excluded or County-furnished. Since the contract is already awarded, the liner specification is probably fixed; the remaining opening is the sump pump/controls if not yet selected. Whether the Water Board's Finding 73 condition has been satisfied, and whether construction has started, is NOT VERIFIED.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request the WMU 7J bid documents and specifications (BOS 7/22/2025 item 15790, adopted plans Jan 2026) and check whether the LCRS sump pump, level controls and riser are in RJ Gordon's scope or County-furnished; confirm the construction schedule with the County's design/CQA engineer (WSP, Agreement 20-304)."
+    },
+    {
+      "facility_name": "Yolo County Central Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Yolo County Department of Community Services, Division of Integrated Waste Management",
+      "signal_type": "Permit action",
+      "event_date": "2025-06-20",
+      "summary": "Central Valley Water Board WDR R5-2025-0036 (adopted 6/20/2025) documents four leachate pump stations (LPS1-LPS4) with flow meters and pump adjustments, a WMU 1-4 LCRS that is inundated by groundwater in winter, return of leachate and LFG condensate to lined cells, and a planned new perimeter leachate collection trunk line and sumps for WMUs 6A-6C and future modules.",
+      "source_url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/yolo/r5-2025-0036_wdrs.pdf",
+      "source_date": "2025-06-20",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (WDR R5-2025-0036, read): the County uses four leachate pump stations 'equipped with flow meters and pump adjustments'; WMUs 1-4 LCRS trenches 'become inundated with groundwater' in winter (volume reduced since final closure); the County 'anticipates constructing new gravity trunk lines' from WMUs 6A-6C to a sump at the northern and/or southern boundary of WMU 6 tying into 'a planned new perimeter leachate collection trunk line' that would serve future modules; leachate and LFG condensate go to Class II impoundments WMU G/H or are returned to composite-lined cells. GCCS (per 4/8/2022 GCCS Design Plan): 167 gas wells (157 active), about 90 abandoned, with the County intending to keep installing wells in all existing and future WMUs. The former bioreactor pilot cell is complete and its leachate-recirculation and liquid-injection equipment has been removed.",
+      "inferences": "INFERENCE: The planned perimeter trunk line and new sumps are a future leachate-pumping need, but no design, budget or schedule was found (planning stage). The existing pump stations show an established pumped-leachate operation, but no source shows a current pump problem or replacement. No current evidence was found of liquid-loaded gas wells, despite the site's bioreactor history.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request the latest semiannual/annual monitoring report under MRP R5-2025-0036 (GeoTracker L10001819539) for LCRS flow and annual LCRS test results and any sump/pump issues, and ask the County whether the new perimeter leachate trunk line and sumps are in the 5-year CIP."
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Stephanie Cormier",
+      "organization": "County of Yolo (Department of Community Services)",
+      "org_type": "Municipality",
+      "title": "Chief Assistant Director",
+      "functional_role": "Regional approver",
+      "email": "stephanie.cormier@yolocounty.gov",
+      "email_status": "Unverified",
+      "phone": "(530) 666-8041",
+      "phone_status": "Unverified",
+      "facility_name": "Yolo County Central Landfill",
+      "state": "CA",
+      "source_url": "https://ceqanet.lci.ca.gov/2020080465/9",
+      "notes": "Named as lead-agency contact on the CEQA NOD (posted 5/28/2026) and the Addendum #3 filing for the RNG project. Relationship: CURRENT CONFIRMED as CEQA contact; her role in GCCS/leachate procurement is UNKNOWN. Ask: who manages the RNG wellfield upgrade scope and the WMU 7J/leachate trunk-line projects day to day."
+    }
+  ],
+  "audit": "Section 21 audit: (1) Bioreactor history was NOT treated as a liquid signal: the 2025 WDR says the pilot bioreactor cell is complete and its recirculation/liquid-injection equipment removed, and no current record of liquid in gas wells was found. (2) Condensate from the RNG plant was not treated as a pumping requirement; the Addendum mentions only condensate and leachate collection piping, so technical relevance is held at 2. (3) The RNG project is funded through a private developer agreement, but the 2028 completion is a plan, and who procures the wellfield work is unknown; it was not presented as an open bid. (4) WMU 7J: awarded, construction NOT VERIFIED, and WDR Finding 73 prohibits 7I-7P construction pending Water Board written acceptance, so start may be delayed; the minutes could not be opened, so the row is grade B; the liner spec is probably fixed, so this is a monitor item, not a spec window. (5) Existing leachate pump stations are historical/current facts but not a problem or a replacement; the planned perimeter trunk line has no design or schedule (planning). (6) Considered Tier 1 (E3/T3 numerically) but kept TIER 2 because no source states pumping scope in any current project. (7) No consultant role expanded: SCS (2022 GCCS O&M agreement, search excerpt) and WSP (design/CQA amendment, feed) are noted only in next actions. (8) No LORENTZ fit claimed. Limitations: public.destinyhosted.com (BOS packets, minutes, 7J bid docs, Redtail presentation), www.yolocounty.gov and projects.constructconnect.com were unreachable (WebFetch DNS failure; curl proxy 403); no YSAQMD permit records were found by search.",
+  "limitations": "Hosts refused: public.destinyhosted.com, www.yolocounty.gov, projects.constructconnect.com (WebFetch ENOTFOUND; curl CONNECT 403). Not searched separately: EPA R9 HOV (statewide feed found none for this site).",
+  "checked_date": "2026-12-02"
+}
