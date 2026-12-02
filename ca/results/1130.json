@@ -1,0 +1,85 @@
+{
+ "site_id": "1130",
+ "swis": "19-AA-0820",
+ "facility_name": "Lopez Canyon Landfill",
+ "state": "CA",
+ "epa_facility_id": "",
+ "operator": "City of Los Angeles, LA Sanitation & Environment (LASAN), Department of Public Works",
+ "owner": "City of Los Angeles (per LARWQCB Order R4-2016-0139)",
+ "public_private": "Public",
+ "disposition": "SCREENED - NO CURRENT PRIORITY SIGNAL",
+ "eligibility_note": "ELIGIBLE (closed site, active systems documented). [VERIFIED HISTORICAL FACT, LARWQCB Order R4-2016-0139, adopted 2016-04-14] The site took Class III MSW from 1975 to 1996, and final closure was completed in February 2011. Post-closure maintenance continues. The GCCS has vertical and horizontal wells, laterals, headers and a 7-flare station. The flares run only when the on-site LFG power plant is down. Disposal Area C has a liner and an LCRS, and leachate is monitored at LCLC-C and LCLC-AB (LCLC-AB is often dry). Leachate and gas condensate go to the sanitary sewer or are hauled off site. The order requires ongoing maintenance of the LCRS and LFG systems, so capital work (well replacement, condensate or LCRS pump replacement) remains possible. Current status in 2026 was not verified.",
+ "blocked_reason": "",
+ "scores": {
+  "evidence_strength": 0,
+  "commercial_timing": 0,
+  "technical_relevance": 0
+ },
+ "strongest_signal": "No current signal. As of the 2016 WDR, the closed site has an active GCCS with condensate (sewered or hauled), a lined Area C with LCRS, and an LFG-to-energy plant (MM Lopez Energy/Fortistar, upgraded 2016, reported 20-year LADWP contract). No 2025-26 bid, council or Board of Public Works item, SCAQMD action, EPA HOV request or new Water Board order was found.",
+ "watch_trigger": "A LASAN or Board of Public Works item, or a bid, for Lopez Canyon LFG wellfield, header, condensate or LCRS work; a new or revised LARWQCB WDR or a closed-landfill general order enrollment; an SCAQMD permit change or NOV for the flare station or the MM Lopez Energy plant; an EPA R9 HOV request; or the end, conversion or RNG repurposing of the LFG energy plant.",
+ "review_date": "2027-04-05",
+ "searches": [
+  {
+   "query": "Statewide feeds ca/feeds/*.json for Lopez Canyon / 19-AA-0820",
+   "result": "nothing"
+  },
+  {
+   "query": "Lopez Canyon Landfill gas collection system leachate post-closure LA Sanitation",
+   "result": "useful"
+  },
+  {
+   "query": "Lopez Canyon landfill WDR order LARWQCB post-closure",
+   "result": "useful"
+  },
+  {
+   "query": "FETCH LARWQCB Order R4-2016-0139 WDR package (curl, waterboards.ca.gov)",
+   "result": "useful"
+  },
+  {
+   "query": "\"Lopez Canyon\" landfill gas 2025 OR 2026 Board of Public Works OR council file contract flare OR gas collection OR RNG",
+   "result": "nothing"
+  },
+  {
+   "query": "Lopez Canyon landfill SCAQMD permit flare OR Rule 1150.1 OR higher operating value OR notice of violation",
+   "result": "nothing"
+  },
+  {
+   "query": "LA Sanitation closed landfills Lopez Canyon LFG O&M contract RFP 2024-2026",
+   "result": "nothing"
+  },
+  {
+   "query": "FETCH sanitation.lacity.gov closed landfills page (WebFetch DNS not resolved)",
+   "result": "blocked"
+  },
+  {
+   "query": "FETCH cityclerk.lacity.org CF 25-1467 CAO report (curl returned no file; relevance to Lopez Canyon unconfirmed)",
+   "result": "blocked"
+  },
+  {
+   "query": "\"Lopez Canyon\" landfill cityclerk / Board of Public Works LFG or leachate or post-closure 2025 2026",
+   "result": "nothing"
+  },
+  {
+   "query": "Lopez Canyon landfill gas power plant status OR decommission OR replacement OR flare",
+   "result": "useful"
+  }
+ ],
+ "documents_read": [
+  {
+   "url": "https://www.waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/5636_R4-2016-0139_WDR_PKG.pdf",
+   "title": "LARWQCB Revised WDRs, Lopez Canyon Landfill, Order No. R4-2016-0139 (CI-5636, File 69-068), transmittal to City of LA DPW",
+   "date": "2016-04-19"
+  }
+ ],
+ "signals": [],
+ "contacts": [],
+ "audit": "Process A s.21 audit. (1) Eligibility is based on the 2016 WDR, which is historical. I did not assume the GCCS, condensate or LCRS configuration is unchanged in 2026; the eligibility note is labeled historical. (2) I treated the existence of condensate and the LCRS as infrastructure, not as a pumping requirement or a buying event. No liquid-loading, pump-failure or pump-replacement evidence was found. (3) I did not treat the 2016 Fortistar plant upgrade as a current opportunity: it is completed and was the power plant, not wellfield work. The 20-year LADWP contract comes from trade press, grade C. (4) No HOV or temperature evidence was found (consistent with the EPA R9 feed), and none was inferred. (5) No signal row was created, because nothing current is documented. A watch trigger is recorded instead. No LORENTZ technical fit is claimed. No contacts were added. Khalil Gharios (City of LA DPW) appears as the 2016 WDR addressee only.",
+ "limitations": [
+  "Refused hosts: sanitation.lacity.gov (WebFetch DNS not resolved). cityclerk.lacity.org (curl returned no file for CF 25-1467; that file's relevance to Lopez Canyon is unknown).",
+  "The LA City Clerk council file system, the Board of Public Works agendas and LASAN/RAMP bid portals were not browsed directly. Absence in web search is not proof of absence.",
+  "The SCAQMD facility permit and the Rule 1150.1 records for Lopez Canyon (FIND/F&E) were not reached, so current flare and wellfield permit actions are unverified.",
+  "No LARWQCB order newer than R4-2016-0139 was found. GeoTracker (Global ID L10001048735) semiannual monitoring reports were not read. They could show current leachate volumes and LCRS pump status.",
+  "Current status of the MM Lopez Energy plant comes only from a gridinfo listing (date unknown) and 2016 trade press."
+ ],
+ "checked_date": "2026-12-02"
+}
