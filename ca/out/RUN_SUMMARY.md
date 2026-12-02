@@ -6,7 +6,8 @@ Updated the same day after re-checking 5 sites against primary sources.*
 ## Result
 - **Coverage: 25 / 25 sites done, 0 failed, 0 blocked** (computed by `pipeline/merge_export.py`; see `coverage_report.md`).
 - **Tiers:** 2 Tier 1 · 5 Tier 2 · 14 Tier 3 · 4 no current signal.
-- **Import files:** `signals.csv` (48 rows) and `contacts.csv` (34 rows, all research-found and Unverified). 0 rows fail the CRM v1.2 checks.
+- **Import files:** `signals.csv` (41 rows) and `contacts.csv` (34 rows, all research-found and Unverified). 0 rows fail the CRM v1.2 checks.
+- **Excluded as too old: 7 signals** (event already passed, no follow-on opportunity): Bena trenching bid and flare purchase, Scholl Canyon biogas plant, Puente Hills 2019 on-call contract, Mid-Valley flare station bid, Kirby Canyon 2025 leachate-pump trip, Fink Road 2025 GCCS expansion. Listed with reasons in `coverage_report.md`; every past-dated row's keep/exclude decision is in `config/event_date_review_ca.csv`. No site lost all its signals, so no tier changed.
 - **Stage 0 (whole state):** 542 sites → 280 excluded, 121 eligible, 141 closed needing the gas-system check.
 
 ## Re-checks after opening blocked sources (v1 copies in `ca/results/history/`)
@@ -27,7 +28,7 @@ Updated the same day after re-checking 5 sites against primary sources.*
 | Sunshine Canyon (Republic, **customer**) | 1 | Order-driven dewatering program; 25 Lorentz pumps on order; >300 pumps needed | Ask GM Michael Stewart how the Lorentz pumps perform against the order metrics and whether more are planned; check the CRM first |
 | Prima Deshecha (OCWR) | 1 | Header contract awarded/at award with condensate scope; construction not started | Confirm the 12/1 vote; ask OCWR PM Richard Trujillo / Tetra Tech BAS who furnishes condensate pumps and when submittals are due |
 | Newby Island (Republic) | 2 | Permit requires pumps in gas wells; automation order | Ask the Water Board for the latest leachate report; ask the site how in-well pumps are specified |
-| Kirby Canyon (WM) | 2 | Operator report: 3 watered-in wells; leachate pump trips | Ask how watered-in wells are handled; Jan–Jun 2026 semi-annual report |
+| Kirby Canyon (WM) | 2 | Operator report: 3 watered-in wells (one still open Jan 2026) | Ask how watered-in wells are handled; Jan–Jun 2026 semi-annual report |
 | Otay (Republic, **customer**) | 2 | 102 dual-purpose wells recover ~90% of leachate | Account expansion: ask the GM how liquid is lifted from the 102 wells and what is Lorentz today |
 | West Contra Costa (Republic, closed) | 2 | Inundated gas wells, leachate mounding (2022 order) | Request the 2022–23 corrective work plan and implementation report |
 | Yolo Central (Yolo Co.) | 2 | RNG project includes gas-system upgrades and condensate/leachate piping | Ask who procures the wellfield work |

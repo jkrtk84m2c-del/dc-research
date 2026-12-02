@@ -52,3 +52,6 @@ for your site, open the source document; if you can't, keep that finding at evid
 - Allowed primary hosts now include www.epa.gov, ww2.arb.ca.gov, ceqanet.lci.ca.gov, files.ceqanet.lci.ca.gov,
   www.baaqmd.gov, (www.)waterboards.ca.gov, ocagendaext.oc.gov, media.rivcocob.org, main.sbcounty.gov.
 - List every host that refused you in `limitations` (or in blocked_reason if it stopped the job).
+
+## Event-date check (added 2026-12-02)
+For every signal, say in `inferences` whether the project, bid or event has already passed and, if so, what follow-on opportunity remains (next phase, re-bid, standing order, installed pump fleet). If none remains, still record it, but say "PASSED - NO FOLLOW-ON" so the merge-time review can exclude it as too old.

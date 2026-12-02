@@ -15,43 +15,57 @@
 
 Tier 1+2+3 + no-signal = 25 (eligible screened); + excluded/blocked/pending = 25
 
-- signals.csv rows: 48 · contacts.csv rows: 34 · rows rejected by validation: 0
+- signals.csv rows: 41 · excluded as too old: 7 · contacts.csv rows: 34 · rows rejected by validation: 0
+
+## Excluded as too old (7 signals)
+
+Event already passed (bid closed or awarded, construction finished) with no follow-on opportunity. Not in signals.csv; decisions in `config/event_date_review_ca.csv`.
+
+| Site ID | Facility | Signal type | Event date | Why excluded | Source |
+|---|---|---|---|---|---|
+| 742 | Bakersfield Metropolitan (Bena) Sanitary Landfill | Bid / RFP (incl. municipal) | 2026-05-11 | Bid #26022 closed 5/11/2026; trench-only scope, no wells, condensate or pump work; next-lift bid is an undocumented inference. Site keeps its 2027 RNG signal | https://samsearch.co/gov-explore/sled/trenching-services-in-module-4-of-phase-2-lift-6-at-the-bena-sanitary-landfill/26022 |
+| 742 | Bakersfield Metropolitan (Bena) Sanitary Landfill | Bid / RFP (incl. municipal) | 2026-02-17 | Flare procurement closed 2/17/2026; equipment-only, installation excluded, no liquids scope; condensate knockout not documented. Site keeps its 2027 RNG signal | https://samsearch.co/gov-explore/sled/flare-for-landfill/209073 |
+| 1000 | Scholl Canyon Landfill | Capital project | 2023-08-29 | Biogas engine plant: substantial completion June 2026 per city timeline; research says main equipment window has likely passed; no liquids scope documented | https://www.glendaleca.gov/government/departments/glendale-water-and-power/projects/biogas-timeline |
+| 1038 | Puente Hills Landfill | Bid / RFP (incl. municipal) | 2019 | 2019 on-call contract cycle is over; no pump scope; re-check found no 2024-26 cycle, so a follow-on is undocumented | https://projects.constructconnect.com/details/4602732-landfill-gas-wells-and-header-line-repair-at-various-district-landfills-2019&find_loc=california-90601 |
+| 2662 | Mid-Valley Sanitary Landfill | Capital project | 2025-12-16 | Flare station bid closed 12/16/2025 ('Award in Process'); flares/blowers only, no liquids scope documented | https://www.highergov.com/sl/contract-opportunity/ca-landfill-gas-flare-station-at-the-mid-va-58962105/ |
+| 3393 | Kirby Canyon Recycling & Disposal Facility | Operational failure | 2025-08-06 | Leachate pump trip/troubleshooting Jul-Aug 2025; no repair or replacement project documented. Pump questions are covered by the site's open watered-in-wells signal | https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en |
+| 3733 | Fink Road Landfill | Capital project | 2025-07-01 | Contract awarded 7/2025 (18 wells, <$1M); research rates it likely built; next GCCS phase not documented. Site keeps its Cell 7 signal | https://www.stancounty.com/bos/minutes/2025/min07-01-25.pdf |
 
 Whole ledger: 542 Site IDs → {'EXCLUDED': 280, 'UNRESOLVED': 141, 'ELIGIBLE': 121}
 
 ## Per-site results
 
-| Site ID | Site | Group | Disposition | Scores E/T/R | Signals | Grades | Contacts | Review date |
-|---|---|---|---|---|---|---|---|---|
-| 2085 | Prima Deshecha Landfill | lead | TIER 1 | 3/4/3 | 3 | A:3 | 12 | 2026-12-16 |
-| 4702 | Sunshine Canyon Landfill | private · customer | TIER 1 | 4/3/4 | 3 | A:3 | 6 | 2027-01-15 |
-| 216 | West Contra Costa Landfill | closed | TIER 2 | 3/2/4 | 2 | A:2 | 4 | 2027-02-15 |
-| 2863 | Otay Landfill | private · customer | TIER 2 | 3/2/3 | 2 | A:2 | 2 | 2027-03-01 |
-| 3388 | Newby Island Sanitary Landfill | private | TIER 2 | 3/2/3 | 3 | A:3 | 5 | 2027-02-15 |
-| 3393 | Kirby Canyon Recycling & Disposal Facility | private | TIER 2 | 3/2/3 | 3 | A:3 | 4 | 2027-02-15 |
-| 4033 | Yolo County Central Landfill | municipal | TIER 2 | 3/3/2 | 3 | A:2 B:1 | 1 | 2027-03-01 |
-| 1000 | Scholl Canyon Landfill | municipal | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-03-01 |
-| 1035 | Lancaster Landfill and Recycling Center | private | TIER 3 | 2/2/2 | 1 | A:1 | 0 | 2027-04-05 |
-| 1038 | Puente Hills Landfill | closed | TIER 3 | 2/2/2 | 4 | A:1 B:3 | 0 | 2027-03-01 |
-| 1727 | Redwood Landfill | private | TIER 3 | 2/1/3 | 2 | A:2 | 0 | 2027-06-01 |
-| 2367 | Badlands Landfill | municipal | TIER 3 | 3/3/2 | 2 | B:2 | 0 | 2027-01-11 |
-| 2368 | Lamb Canyon Landfill | municipal | TIER 3 | 3/2/2 | 2 | A:2 | 0 | 2027-01-11 |
-| 2662 | Mid-Valley Sanitary Landfill | lead | TIER 3 | 2/2/2 | 3 | A:1 B:2 | 0 | 2027-02-01 |
-| 2868 | Miramar Landfill | municipal | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-03-01 |
-| 2871 | Sycamore Landfill | private · customer | TIER 3 | 2/2/2 | 2 | A:1 B:1 | 0 | 2027-04-01 |
-| 3171 | Cold Canyon Landfill | private · customer | TIER 3 | 2/2/2 | 1 | A:1 | 0 | 2027-04-05 |
-| 3582 | Recology Hay Road Landfill | private | TIER 3 | 2/2/3 | 1 | A:1 | 0 | 2027-04-05 |
-| 3733 | Fink Road Landfill | municipal | TIER 3 | 2/2/2 | 3 | A:1 B:2 | 0 | 2027-03-01 |
-| 742 | Bakersfield Metropolitan (Bena) Sanitary Landfill | municipal | TIER 3 | 2/2/2 | 3 | B:2 C:1 | 0 | 2027-03-01 |
-| 8 | Vasco Road Landfill | private | TIER 3 | 2/1/3 | 1 | A:1 | 0 | 2027-03-01 |
-| 1130 | Lopez Canyon Landfill | closed | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
-| 2093 | Olinda Alpha Landfill | municipal | No signal | 0/0/0 | 0 |  | 0 | 2027-12-01 |
-| 3954 | Simi Valley Landfill & Recycling Center | private · customer | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
-| 7 | Altamont Landfill | private · customer | No signal | 0/0/0 | 0 |  | 0 | 2027-04-05 |
+| Site ID | Site | Group | Disposition | Scores E/T/R | Signals exported | Too old | Grades (exported) | Contacts | Review date |
+|---|---|---|---|---|---|---|---|---|---|
+| 2085 | Prima Deshecha Landfill | lead | TIER 1 | 3/4/3 | 3 |  | A:3 | 12 | 2026-12-16 |
+| 4702 | Sunshine Canyon Landfill | private · customer | TIER 1 | 4/3/4 | 3 |  | A:3 | 6 | 2027-01-15 |
+| 216 | West Contra Costa Landfill | closed | TIER 2 | 3/2/4 | 2 |  | A:2 | 4 | 2027-02-15 |
+| 2863 | Otay Landfill | private · customer | TIER 2 | 3/2/3 | 2 |  | A:2 | 2 | 2027-03-01 |
+| 3388 | Newby Island Sanitary Landfill | private | TIER 2 | 3/2/3 | 3 |  | A:3 | 5 | 2027-02-15 |
+| 3393 | Kirby Canyon Recycling & Disposal Facility | private | TIER 2 | 3/2/3 | 2 | 1 | A:2 | 4 | 2027-02-15 |
+| 4033 | Yolo County Central Landfill | municipal | TIER 2 | 3/3/2 | 3 |  | A:2 B:1 | 1 | 2027-03-01 |
+| 1000 | Scholl Canyon Landfill | municipal | TIER 3 | 2/2/2 | 1 | 1 | A:1 | 0 | 2027-03-01 |
+| 1035 | Lancaster Landfill and Recycling Center | private | TIER 3 | 2/2/2 | 1 |  | A:1 | 0 | 2027-04-05 |
+| 1038 | Puente Hills Landfill | closed | TIER 3 | 2/2/2 | 3 | 1 | A:1 B:2 | 0 | 2027-03-01 |
+| 1727 | Redwood Landfill | private | TIER 3 | 2/1/3 | 2 |  | A:2 | 0 | 2027-06-01 |
+| 2367 | Badlands Landfill | municipal | TIER 3 | 3/3/2 | 2 |  | B:2 | 0 | 2027-01-11 |
+| 2368 | Lamb Canyon Landfill | municipal | TIER 3 | 3/2/2 | 2 |  | A:2 | 0 | 2027-01-11 |
+| 2662 | Mid-Valley Sanitary Landfill | lead | TIER 3 | 2/2/2 | 2 | 1 | A:1 B:1 | 0 | 2027-02-01 |
+| 2868 | Miramar Landfill | municipal | TIER 3 | 2/2/2 | 2 |  | A:1 B:1 | 0 | 2027-03-01 |
+| 2871 | Sycamore Landfill | private · customer | TIER 3 | 2/2/2 | 2 |  | A:1 B:1 | 0 | 2027-04-01 |
+| 3171 | Cold Canyon Landfill | private · customer | TIER 3 | 2/2/2 | 1 |  | A:1 | 0 | 2027-04-05 |
+| 3582 | Recology Hay Road Landfill | private | TIER 3 | 2/2/3 | 1 |  | A:1 | 0 | 2027-04-05 |
+| 3733 | Fink Road Landfill | municipal | TIER 3 | 2/2/2 | 2 | 1 | A:1 B:1 | 0 | 2027-03-01 |
+| 742 | Bakersfield Metropolitan (Bena) Sanitary Landfill | municipal | TIER 3 | 2/2/2 | 1 | 2 | C:1 | 0 | 2027-03-01 |
+| 8 | Vasco Road Landfill | private | TIER 3 | 2/1/3 | 1 |  | A:1 | 0 | 2027-03-01 |
+| 1130 | Lopez Canyon Landfill | closed | No signal | 0/0/0 | 0 |  |  | 0 | 2027-04-05 |
+| 2093 | Olinda Alpha Landfill | municipal | No signal | 0/0/0 | 0 |  |  | 0 | 2027-12-01 |
+| 3954 | Simi Valley Landfill & Recycling Center | private · customer | No signal | 0/0/0 | 0 |  |  | 0 | 2027-04-05 |
+| 7 | Altamont Landfill | private · customer | No signal | 0/0/0 | 0 |  |  | 0 | 2027-04-05 |
 
 ## Data notes
 
-- 7 of 48 signal rows have a partial or blank `event_date` (e.g. '2026-02', '2019', or no date in the source). Dates are kept as the source gives them rather than invented.
+- 6 of 41 signal rows have a partial or blank `event_date` (e.g. '2026-02', '2019', or no date in the source). Dates are kept as the source gives them rather than invented.
 - Grade B rows: the document was identified but could not be opened (blocked host or aggregator listing).
 
 ## Hosts that refused the site jobs (limits what could be verified)

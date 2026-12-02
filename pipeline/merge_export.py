@@ -1,5 +1,9 @@
 """Stage 3: merge ca/results/*.json -> signals.csv, contacts.csv, updated ledger, coverage report.
 Validates every row against the CRM spec; invalid rows go to rejects.csv, never silently fixed.
+Event-date check: every signal whose event_date is blank or before the run date must have a decision in
+config/event_date_review_<state>.csv (keep / exclude, with a reason). "exclude" = the project, bid or event
+has passed and there is no follow-on opportunity; those rows leave signals.csv and are listed in the coverage
+report under "Excluded as too old". A past-dated row with no decision is rejected, not exported.
 Usage: python pipeline/merge_export.py [--scope scale_test|all] [--out ca/out]
 """
 import csv, json, pathlib, collections, argparse, datetime
@@ -9,7 +13,16 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = {"TIER 1", "TIER 2", "TIER 3", "SCREENED - NO CURRENT PRIORITY SIGNAL", "EXCLUDED"}
 
 
+def load_review(path):
+    if not path.exists(): return {}
+    return {(r["site_id"], r["signal_type"], r["event_date"], r["source_url"]): r
+            for r in csv.DictReader(open(path, newline="", encoding="utf-8"))}
+
+
 def main(scope, outdir):
+    today = datetime.date.today().isoformat()
+    review = load_review(ROOT / "config/event_date_review_ca.csv")
+    too_old = []
     ledger_path = ROOT / "ca/ledger.csv"
     ledger = list(csv.DictReader(open(ledger_path, newline="", encoding="utf-8")))
     in_scope = [s for s in ledger if scope == "all" or s["in_scale_test"]]
@@ -35,6 +48,12 @@ def main(scope, outdir):
             row["facility_name"] = row["facility_name"] or res.get("facility_name", s["site_name"])
             row["state"] = row["state"] or "CA"
             errs = validate_signal(row)
+            if not errs and (not row["event_date"] or row["event_date"] < today):
+                rv = review.get((s["site_id"], row["signal_type"], row["event_date"], row["source_url"]))
+                if rv is None or rv["decision"] not in ("keep", "exclude"):
+                    errs = ["event date is past or blank and has no keep/exclude decision in config/event_date_review_ca.csv"]
+                elif rv["decision"] == "exclude":
+                    too_old.append({**row, "site_id": s["site_id"], "reason": rv["reason"]}); continue
             (rejects.append({"file": "signals", "site_id": s["site_id"], "errors": "; ".join(errs), **row})
              if errs else signals.append(row))
     fac = {(r["facility_name"], r["state"]) for r in signals}
@@ -68,11 +87,20 @@ def main(scope, outdir):
              f"- Failed — BLOCKED: **{c['BLOCKED']}** · not run — PENDING: **{c['PENDING']}**", ""]
     lines += ["| Disposition | Sites |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(c.items())]
     lines += ["", f"Tier 1+2+3 + no-signal = {screened} (eligible screened); + excluded/blocked/pending = {len(in_scope)}",
-              "", f"- signals.csv rows: {len(signals)} · contacts.csv rows: {len(contacts)} · rows rejected by validation: {len(rejects)}"]
+              "", f"- signals.csv rows: {len(signals)} · excluded as too old: {len(too_old)} · contacts.csv rows: {len(contacts)} · rows rejected by validation: {len(rejects)}"]
     if problems:
         lines += ["", "## Sites not done, and why", "", "| Site ID | Site | Status | Reason |", "|---|---|---|---|"]
         lines += [f"| {s['site_id']} | {s['site_name']} | {s['disposition']} | {problems[s['site_id']]} |"
                   for s in in_scope if s["site_id"] in problems]
+    lines += ["", f"## Excluded as too old ({len(too_old)} signals)", "",
+              "Event already passed (bid closed or awarded, construction finished) with no follow-on opportunity. "
+              "Not in signals.csv; decisions in `config/event_date_review_ca.csv`.", ""]
+    if too_old:
+        lines += ["| Site ID | Facility | Signal type | Event date | Why excluded | Source |", "|---|---|---|---|---|---|"]
+        lines += [f"| {r['site_id']} | {r['facility_name']} | {r['signal_type']} | {r['event_date'] or '(blank)'} | "
+                  f"{r['reason']} | {r['source_url']} |" for r in too_old]
+    else:
+        lines += ["None."]
     full = collections.Counter(s["status"] for s in ledger)
     lines += ["", f"Whole ledger: {len(ledger)} Site IDs → {dict(full)}"]
     (out / "coverage_report.md").write_text("\n".join(lines) + "\n")
