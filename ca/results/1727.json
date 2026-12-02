@@ -1,0 +1,79 @@
+{
+  "site_id": "1727",
+  "swis": "21-AA-0001",
+  "facility_name": "Redwood Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Redwood Landfill, Inc. (Waste Management subsidiary; WM link not opened, see limitations)",
+  "owner": "Redwood Landfill, Inc.",
+  "public_private": "Private",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 1, "technical_relevance": 3},
+  "strongest_signal": "SF Bay Water Board WDR Order R2-2009-0053 (still listed as Redwood's governing WDR in Order R2-2024-0002, Feb 2024) requires a leachate extraction program from landfill gas wells 'where sufficient liquid is present' (Provision B.28); the program began Nov 2006 with leachate pumped from selected LFG wells. Current operation and pump inventory not verified; no buying event found.",
+  "watch_trigger": "Any new Redwood WDR update/tentative order, Long-Term Flood Protection Plan update (5-year cycle; first due 2024-11-30, next ~2029) proposing leachate/groundwater-rise controls, BAAQMD Title V renewal or permit application for GCCS/wellfield changes, or CARB LMR-driven well work.",
+  "review_date": "2027-06-01",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Redwood / 21-AA-0001", "result": "nothing"},
+    {"query": "Redwood Landfill Novato waste discharge requirements San Francisco Bay Regional Water Board order leachate", "result": "useful"},
+    {"query": "Redwood Landfill Novato gas wells liquid levels dewatering BAAQMD", "result": "nothing"},
+    {"query": "\"Redwood Landfill\" 2025 OR 2026 Title V permit renewal BAAQMD A1179 gas collection", "result": "nothing"},
+    {"query": "\"Redwood Landfill\" Novato 2026 leachate OR gas collection OR expansion OR violation OR RNG", "result": "nothing"},
+    {"query": "curl EPA R9 release 'two northern California landfills' (2026-04-28) to check if Redwood involved", "result": "nothing"},
+    {"query": "Redwood Landfill Waste Management Marin wetlands leachate pond groundwater extraction monitoring report GeoTracker", "result": "nothing"},
+    {"query": "\"Redwood Landfill\" Waste Management Marin County solid waste facility permit revision OR LEA inspection 2024 2025", "result": "nothing"},
+    {"query": "\"Redwood Landfill\" Novato \"Waste Management\" leachate extraction gas wells annual leachate management report", "result": "nothing"},
+    {"query": "curl www.wm.com Redwood site-and-history page (operator check)", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2009/august/Redwood_TO.pdf", "title": "Tentative Order - Updated WDRs and rescission of Order 95-110, Redwood Landfill, Inc. (adopted as R2-2009-0053 per R2-2024-0002)", "date": "2009-08"},
+    {"url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2024/R2-2024-0002.pdf", "title": "Order R2-2024-0002 - Long-term flood protection requirements at oceanfront and bayfront landfills (amends Redwood WDR R2-2009-0053, Provision C.14)", "date": "2024-02-14"},
+    {"url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations", "title": "EPA R9 release - Altamont and Kiefer settlements (Redwood not involved)", "date": "2026-04-28"},
+    {"url": "https://ceqanet.lci.ca.gov/1991033042/18", "title": "NOD - Redwood Landfill revised SWFP (compost, 2,310 TPD)", "date": "2008-12-17"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Redwood Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Redwood Landfill, Inc. (Waste Management)",
+      "signal_type": "Permit action",
+      "event_date": "2009-08",
+      "summary": "Water Board WDRs require pumping leachate out of landfill gas wells where liquid is present (program started Nov 2006), plus perimeter LCRS trench sumps, Area G LCRS and underdrain sump pumps on float controls. Order still in force as of Feb 2024; current pumping status unknown.",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2009/august/Redwood_TO.pdf",
+      "source_date": "2009-08",
+      "evidence_grade": "A",
+      "facts": "VERIFIED HISTORICAL FACT (2009 tentative WDR, Finding 51): a supplemental leachate extraction program, implemented Nov 2006, extracts leachate from selected landfill gas wells; leachate is pumped to a gas condensate line or an LCRS sump, then to the leachate impoundment; rates/volumes reported annually. Provision B.28: Discharger shall undertake leachate extraction from LFG wells where sufficient liquid is present and pumping is beneficial, until base-of-landfill leachate head <= 1 ft msl, extracted leachate indistinguishable from groundwater, or an inward gradient is achieved. Findings 44-50: Area G LCRS has north and south sumps with pumps; Area G underdrain has two sumps draining to subdrain pumps; perimeter LCRS trench sumps pumped, controlled by level float switches. Prohibition A.14: leachate mounding prohibited and must be prevented by a leachate extraction system. Provision 5: annual Leachate Management and Monitoring report required. VERIFIED CURRENT FACT: Order R2-2024-0002 (adopted 2024-02-14) lists R2-2009-0053 as Redwood's WDR, i.e., the 2009 order was adopted and was in force in Feb 2024.",
+      "inferences": "INFERENCE: some gas-well leachate pumps (or a successor program) may still operate, which would mean a replacement/retrofit market for gas-well dewatering pumps. Counterpoint: Finding 18 says an inward gradient already existed by 2006-2009, which is one of the end criteria, so the gas-well program may have been scaled back or ended. Pump make, count and age unknown. Not proof of a current problem or buying event.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from the SF Bay Regional Water Board (Land Disposal program, Redwood file / GeoTracker) the latest Annual Leachate Management and Monitoring Report under Order R2-2009-0053 to see whether gas-well leachate extraction is still running, how many wells are pumped, and with what pumps."
+    },
+    {
+      "facility_name": "Redwood Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Redwood Landfill, Inc. (Waste Management)",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2024-02-14",
+      "summary": "Water Board Order R2-2024-0002 amends Redwood's WDR (Provision C.14) to require a Long-Term Flood Protection Plan covering sea-level and groundwater rise, including effects on leachate amounts and LFG migration; plan due 2024-11-30, updated every 5 years.",
+      "source_url": "https://www.waterboards.ca.gov/sanfranciscobay/board_decisions/adopted_orders/2024/R2-2024-0002.pdf",
+      "source_date": "2024-02-14",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT: Order R2-2024-0002 adopted 2024-02-14 applies to Redwood Landfill (Table 1, WDR R2-2009-0053 Provision C.14; prior flood reports 2008, 2013, 2019). It requires adaptive-management plans that consider how rising shallow groundwater may increase leachate amounts and leachate/LFG migration; plan due 2024-11-30 and every 5 years after. The order notes tidal influence can already make groundwater and leachate levels fluctuate through the waste mass at bayfront sites (general finding, not Redwood-specific).",
+      "inferences": "HYPOTHESIS: the 2024 plan may propose added leachate/groundwater extraction or pumping capacity at Redwood. Whether it was submitted, and what it contains, is UNKNOWN. A regulatory planning requirement, not an equipment project.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request Redwood's Long-Term Flood Protection Plan (due 2024-11-30) from the SF Bay Regional Water Board and check it for planned leachate or groundwater extraction/pumping upgrades."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21: (1) No direct current evidence of flooded wells or liquid loading at Redwood was found; the gas-well leachate extraction is documented only in the 2009 WDR (historical), so not treated as current. (2) Did not assume pumps are still installed; Finding 18 (inward gradient achieved) suggests the program may have ended - noted. (3) The 2024 flood-protection requirement is regulatory, not an equipment opportunity; kept as Monitor. (4) No project, bid, CEQA notice or EPA/BAAQMD action found for 2024-2026; feeds also found none. (5) Discarded a search-summary claim that Republic Services operates Redwood (unsupported; WDR names Redwood Landfill, Inc.; WM's site page exists at wm.com). (6) Discarded the 2020 Water Board 5B tentative order (Clover Flat Landfill, not Redwood) and the EPA April 2026 release (Altamont/Kiefer, not Redwood). Result: Tier 3 rather than Tier 2 because current liquid-management activity and any buying event are unverified; scores 2/1/3.",
+  "limitations": [
+    "www.wm.com refused by proxy (HTTP 403); Waste Management ownership is taken from the wm.com facility URL in search results and the task brief, not from an opened page.",
+    "WebFetch could not resolve www.epa.gov; the EPA release was read via curl instead.",
+    "No BAAQMD Title V permit/statement of basis newer than 2008 (web archive) was found; current GCCS well counts, wellhead liquid-level data and any BAAQMD NOVs not checked in BAAQMD's permit portal.",
+    "GeoTracker/CIWQS annual leachate and flood-protection reports for Redwood were not located by search; absence in search is not absence of records.",
+    "Adopted text of R2-2009-0053 not read; the August 2009 tentative order was read and its adoption confirmed via R2-2024-0002."
+  ],
+  "checked_date": "2026-12-02"
+}

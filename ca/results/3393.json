@@ -1,0 +1,182 @@
+{
+  "site_id": "3393",
+  "swis": "43-AN-0008",
+  "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Waste Management of California, Inc. (d/b/a Kirby Canyon Recycling & Disposal Facility)",
+  "owner": "Waste Management (per operator filings; land ownership not verified)",
+  "public_private": "private",
+  "disposition": "TIER 2",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {
+    "evidence_strength": 3,
+    "commercial_timing": 2,
+    "technical_relevance": 3
+  },
+  "strongest_signal": "Operator's BAAQMD/EPA Title V semi-annual report (Jul-Dec 2025, submitted 1/28/2026) logs three gas wells as 'Watered In' (KCLC0147, KCLC0160 Jun-Sep 2025, both decommissioned 9/29/2025; KCLC0145 Nov-Dec 2025, still open as of 1/31/2026), plus ~631,000 gal/yr of LFG condensate injected at the flare, leachate-pump trips/vendor troubleshooting tied to flare outages (Jul-Aug 2025), 23 wells on temperature HOVs, and a Sep-Dec 2025 well-drilling program (up to 10 new wells).",
+  "watch_trigger": "Upgrade toward Tier 1 if the Jan-Jun 2026 or Jul-Dec 2026 semi-annual report shows more watered-in wells, a dewatering/pump program, new leachate cleanout risers (permit allows up to 15) or a new well-drilling/Cell 6 construction package; also on any SF Bay RWQCB WDR update for Cell 6 or leachate treatment.",
+  "review_date": "2027-02-15",
+  "searches": [
+    {
+      "query": "(feed) ca/feeds/epa_r9_hov_and_carb.json and municipal_bids_agendas_ceqa.json - Kirby Canyon listed only as no-findings",
+      "result": "nothing"
+    },
+    {
+      "query": "Kirby Canyon landfill BAAQMD permit violation landfill gas 2025 2026",
+      "result": "nothing"
+    },
+    {
+      "query": "Kirby Canyon Recycling and Disposal Facility expansion new cell leachate",
+      "result": "useful"
+    },
+    {
+      "query": "\"Kirby Canyon\" landfill Cell 6 / gas collection / leachate 2024-2026 Waste Management San Jose",
+      "result": "nothing"
+    },
+    {
+      "query": "Kirby Canyon landfill EPA higher operating value temperature wellhead / SWFP revision 43-AN-0008",
+      "result": "nothing"
+    },
+    {
+      "query": "epa.gov/baaqmd.gov Kirby Canyon HOV landfill response 2026",
+      "result": "useful"
+    },
+    {
+      "query": "curl BAAQMD A1812 Jul-Dec 2025 semi-annual report, BAAQMD A1812 5/29/2024 final permit, RWQCB 2018 Kirby tentative order",
+      "result": "useful"
+    }
+  ],
+  "documents_read": [
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "title": "Combined Title V Semi-Annual and Partial 8-34 Annual Report, Jul 1-Dec 31 2025 (Facility A1812), incl. Appendix J correspondence, Appendix K wellfield deviation log, 8-34-118 construction plan",
+      "date": "2026-01-28"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_5_29_2024_aa_final_permit_705316_signed-pdf.pdf?rev=12ee897dbdf74283be4888c3f9e98f93&sc_lang=en",
+      "title": "BAAQMD Major Facility Review (Title V) Permit A1812, revision 5/29/2024",
+      "date": "2024-05-29"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2018/March/KirbyCanyon/2018_Kirby_TO.pdf",
+      "title": "SF Bay RWQCB Tentative Order R2-2018-00XX, WDR update for Kirby Canyon",
+      "date": "2018-03"
+    }
+  ],
+  "signals": [
+    {
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Waste Management of California, Inc. (d/b/a Kirby Canyon Recycling & Disposal Facility)",
+      "signal_type": "Operational failure",
+      "event_date": "2025-12-03",
+      "summary": "Title V semi-annual report (Jul-Dec 2025) wellfield deviation log flags three gas wells 'Watered In' with high-oxygen exceedances: KCLC0147 and KCLC0160 (Jun-Sep 2025, both decommissioned 9/29/2025) and KCLC0145 (11/11-12/3/2025, exceedance still open as of 1/31/2026). Site also injects ~631,000 gal/yr of LFG condensate at the A-12 flare.",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "source_date": "2026-01-28",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (operator report to BAAQMD and EPA R9, submitted 1/28/2026): Appendix K wellfield deviation log comments 'Watered In' for KCLC0147 (6/17, 6/24, 7/2, 9/2/2025), KCLC0160 (7/2, 7/14, 8/1, 9/2/2025) and KCLC0145 (11/11, 11/19, 12/3/2025); KCLC0147 and KCLC0160 decommissioned 9/29/2025; KCLC0145 duration '<120 as of 1.31.2026'. GCCS at 12/31/2025: 92 vertical wells, 0 horizontals, 4 leachate collection risers. Condensate injection at A-12 flare: 12-month total 630,957 gal (Dec 2025), avg 1.8-2.7 gpm (permit limit 2.0 million gal/yr, 5 gpm). 23 wells operate under approved temperature HOVs (18 at 145F, 5 at 156F).",
+      "inferences": "Watered-in wells are a direct liquid-loading indicator, but the operator's documented response so far was decommissioning (and drilling replacements), not dewatering - pump demand is UNKNOWN. Condensate of ~630k gal/yr must be collected and moved to the flare, implying condensate sumps/pumps, but the equipment type is not documented. HOV (temperature) wells are NOT evidence of liquid loading.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Call the KCRDF environmental/technical staff (Rajan Phadnis or Rebecca Azevedo) to ask how watered-in wells such as KCLC0145 are handled (pump-out, redrill or decommission) and what condensate/leachate pumps are in service."
+    },
+    {
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Waste Management of California, Inc. (d/b/a Kirby Canyon Recycling & Disposal Facility)",
+      "signal_type": "Operational failure",
+      "event_date": "2025-08-06",
+      "summary": "GCCS/flare outages in Jul-Aug 2025 tied to the site leachate pump: flare did not restart after a 7/14/2025 PG&E outage 'due to leachate pump trip and interference', and on 8/6/2025 the flare was shut down repeatedly during vendor troubleshooting of the leachate pump, electrical panel and generator connection. Site LCRS includes leachate extraction wells with submersible pumps (2018 WDR).",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "source_date": "2026-01-28",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (SSM logs, Jul-Dec 2025 report): 7/14/2025 flare shutdown, ATS online but generator did not restart due to leachate pump trip and interference (RCA 201786); 8/6/2025 three flare shutdowns during vendor troubleshooting on leachate pump, electrical panel and generator connection. VERIFIED HISTORICAL FACT (RWQCB 2018 tentative WDR): Cell 1 LCRS has two ~60 ft leachate extraction wells (RE-01, RE-02) with submersible pumps discharging automatically; Cell 7 leachate is pumped to the transmission line; WDR prohibits leachate depth >12 in above liner; leachate stored in LSI-2 (1.1 MG) and LSI-3 (6 MG). Title V permit allows up to 15 new leachate cleanout risers.",
+      "inferences": "Recurring leachate-pump electrical issues suggest a possible pump/controls replacement or power-integration need, but no replacement project is documented; which pump (RE-01/02, Cell 7 lift, or other) is UNKNOWN; 2018 pump configuration may have changed.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask KCRDF which leachate pump tripped in Jul-Aug 2025, whether it was repaired or replaced, and what pumps serve RE-01/RE-02 and the Cell 7 lift."
+    },
+    {
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Waste Management of California, Inc. (d/b/a Kirby Canyon Recycling & Disposal Facility)",
+      "signal_type": "Capital project",
+      "event_date": "2025-09-23",
+      "summary": "BAAQMD 8-34-118 construction plan: install up to 10 new LFG extraction wells plus piping/laterals, Sep 23-Dec 31, 2025; report states 3 new vertical wells were started in the period. Title V permit (rev. 5/29/2024) authorizes up to 50 new and 103 replacement vertical wells and 15 new leachate cleanout risers.",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "source_date": "2026-01-28",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT: KCRDF letter to BAAQMD (R. Phadnis) and attached work plan for well drilling/piping 9/23-12/31/2025 'to maintain compliance with Regulation 8, Rule 34'; Section 2.13 reports 2 wells decommissioned and 3 new vertical wells started Jul-Dec 2025. VERIFIED HISTORICAL FACT (permit A1812 rev. 5/29/2024, Cond. 1437 Part 6b): alteration envelope of 0-50 new vertical wells, 0-103 replacements, 0-2 horizontal collectors, 0-15 new leachate cleanout risers (App. #27673). 2018 WDR: future fill is Cell 6 (Fill Area 2), 10-15 yrs airspace.",
+      "inferences": "2025 program COMPLETION STATUS NOT VERIFIED (only 3 of up to 10 wells reported started by 12/31/2025); it is likely past the specification stage. The large permit envelope and Cell 6 plan point to recurring wellfield/LCRS construction, but no current design, bid or Cell 6 construction date was found. Whether new wells are dual-phase or pumped is UNKNOWN.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from BAAQMD the Jan-Jun 2026 A1812 semi-annual report and any 2026 8-34-118 construction plans to see whether the drilling continued and whether any wells are designed for dewatering."
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Rajan Phadnis",
+      "organization": "Waste Management - Kirby Canyon Recycling & Disposal Facility",
+      "org_type": "Waste operator",
+      "title": "EP Specialist (prepared wellfield deviation report)",
+      "functional_role": "Other",
+      "email": "rphadnis@wm.com",
+      "email_status": "Unverified",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "notes": "Named in Jul 2025 RCA email and 2025 8-34-118 letter; environmental/compliance role, likely knows well liquid issues."
+    },
+    {
+      "name": "Rebecca Azevedo",
+      "organization": "Waste Management - Kirby Canyon Recycling & Disposal Facility",
+      "org_type": "Waste operator",
+      "title": "Technical Manager (facility contact on Title V permit)",
+      "functional_role": "Project engineer",
+      "email": "Razevedo@wm.com",
+      "email_status": "Unverified",
+      "phone": "(408) 960-0769",
+      "phone_status": "Unverified",
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_5_29_2024_aa_final_permit_705316_signed-pdf.pdf?rev=12ee897dbdf74283be4888c3f9e98f93&sc_lang=en",
+      "notes": "Phone and title from 5/29/2024 permit; email from cc line in Jul 2025 RCA email (Jul-Dec 2025 report). Role mapping to Project engineer is an inference."
+    },
+    {
+      "name": "John Doyle",
+      "organization": "Waste Management - Kirby Canyon Recycling & Disposal Facility",
+      "org_type": "Waste operator",
+      "title": "District Manager",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "notes": "Signed 1/14/2026 report cover letter. 2024 permit listed Michael Tejero as District Manager - Doyle appears to be the current one. Site main line on letterhead 408.779.2206."
+    },
+    {
+      "name": "Scott Tignac",
+      "organization": "Waste Management",
+      "org_type": "Waste operator",
+      "title": "Area Director, Disposal Operations",
+      "functional_role": "Regional approver",
+      "email": "stignac@wm.com",
+      "email_status": "Unverified",
+      "phone": "(805) 732-0613",
+      "phone_status": "Unverified",
+      "facility_name": "Kirby Canyon Recycling & Disposal Facility",
+      "state": "CA",
+      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en",
+      "notes": "Signed 7/18/2025 10/30-day Title V report letter (Appendix J). Also cc'd: Christian Colline (CColline@wm.com, role unknown); Ben Tarver (KCRDF, role unknown)."
+    }
+  ],
+  "audit": "Process A s.21 audit: (1) The 23 temperature-HOV wells were NOT treated as liquid loading; Tier 2 rests on the separate 'Watered In' log entries. (2) Watered-in wells were challenged: only 3 of ~92 wells, and the operator's response to two was decommissioning, not dewatering - so evidence strength is 3 not 4 and no pump demand is claimed. (3) Condensate injection volume was not treated as a confirmed pump requirement; equipment unknown. (4) The 2018 WDR pump description is historical; current leachate-pump configuration not assumed. (5) The Sep-Dec 2025 drilling project is past its scheduled end; completion not verified and it is not presented as an open specification opportunity, so timing = 2 and Tier 1 was rejected. (6) Cell 6 is a 2018 plan with no current construction evidence found. (7) No EPA HOV letter, BAAQMD NOV or CEQA notice was found for Kirby Canyon in 2025-26 (absence in search, not proof). Contact roles are from 2024-2026 operator/permit documents; all Unverified. Hosts: baaqmd.gov and waterboards.ca.gov downloads worked via curl; none refused.",
+  "checked_date": "2026-12-02"
+}
