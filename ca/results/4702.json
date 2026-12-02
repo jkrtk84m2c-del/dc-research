@@ -7,17 +7,17 @@
   "operator": "Browning-Ferris Industries of California, Inc. (Republic Services)",
   "owner": "Browning-Ferris Industries of California, Inc. (Republic Services); site spans City of Los Angeles and unincorporated LA County",
   "public_private": "Private",
-  "disposition": "TIER 2",
+  "disposition": "TIER 1",
   "eligibility_note": "Active landfill (closure est. 2037-2038). Absorbed SWIS records 19-AA-0853 (site 1156) and 19-AR-0002 (site 1491) covered here. EXISTING LORENTZ CUSTOMER - findings framed as account expansion.",
   "blocked_reason": "",
   "scores": {
-    "evidence_strength": 3,
-    "commercial_timing": 2,
+    "evidence_strength": 4,
+    "commercial_timing": 3,
     "technical_relevance": 4
   },
-  "strongest_signal": "Ongoing gas-well dewatering pump program: City TAC report (July 2025, grade B excerpt) lists 204 dewatering pumps installed in new and existing vertical wells in ~H1 2025; Draft SEIR (Sept 2025, grade A) documents 253 well pumps installed for liquids by 2017, wet-condition odor problems, and gas generation rising to 2038 (flare capacity doubled to 33,334 scfm, NOD 2/25/2026).",
-  "watch_trigger": "Opened 2025-2026 TAC report or independent-monitor report confirming 2026 well/pump installs; SCAQMD permits to construct for Flares 12/13 or a Flare 13 application; any wellfield/header/condensate expansion plan or GCCS plan amendment (CalRecycle RFI/JTD amendment); OA 3448-18 status/modification; CARB LMR wellhead monitoring effective 1/1/2027; any EPA R9 HOV request.",
-  "review_date": "2027-03-01",
+  "strongest_signal": "SCAQMD Hearing Board record (Case 3448-18, April 30, 2026): SCL-LEA/SCAQMD slides state 286 pneumatic pumps dewatering LFG wells plus '25 new pumps on order (electrical high-capacity Lorentz pumps)' (311 pumps by May 2026), with >300 pumps of need cited for the Legacy Damage area; the proposed order modification requires at least 25 pumps 'as effective as or better than Lorentz brand pumps', effectiveness metrics, 25 replacement wells and six-month well-integrity reports.",
+  "watch_trigger": "Signed April 2026 modification / June and Sept 16, 2026 status-hearing outcomes; Well Integrity Program status report (due 7/31/2026) and six-month supplemental reports (pump count, locations, metrics, need for more wells); a 2026 BFI TAC report (none posted on planning.lacity.gov as of 12/2/2026; Jan 12, 2027 TAC meeting); Flare 12/13 permits to construct or start of construction; terminal-basin low-point leachate collection system completion; CARB LMR wellhead monitoring 1/1/2027.",
+  "review_date": "2027-01-15",
   "searches": [
     {
       "query": "FETCH https://ceqanet.lci.ca.gov/1992041053/9 (NOD, Final SEIR certified 2/25/2026) via curl",
@@ -54,6 +54,62 @@
     {
       "query": "\"Sunshine Canyon\" 2026 independent monitor report gas collection dewatering OR new wells OR leachate quarter",
       "result": "nothing"
+    },
+    {
+      "query": "FETCH planning.lacity.gov July 2025 TAC report via curl (now reachable)",
+      "result": "useful"
+    },
+    {
+      "query": "planning.lacity.gov Sunshine Canyon Landfill TAC report 2026",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH planning.lacity.gov/resources/sunshine-canyon-landfill + Jan/Aug 2026 and Jan 2027 TAC agendas + independent monitor reports 2025 Q4, 2026 Q1, 2026 Q2",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH planning.lacounty.gov TAC page (curl failed, host not in allowed list)",
+      "result": "blocked"
+    },
+    {
+      "query": "WebFetch pw.lacounty.gov Task Force minutes 2026-01 (DNS refused); dpw.lacounty.gov curl 403",
+      "result": "blocked"
+    },
+    {
+      "query": "aqmd.gov Sunshine Canyon Landfill hearing board 3448-18 2026",
+      "result": "useful"
+    },
+    {
+      "query": "aqmd.gov Sunshine Canyon Landfill Flare Capacity Expansion Final Subsequent EIR",
+      "result": "useful"
+    },
+    {
+      "query": "aqmd.gov hearing-board case-documents 3448-18 Sunshine Canyon status report modification 2026",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH aqmd.gov 3448-18 hearing notice, petitioner exhibits 6-10 (scanned; read as images)",
+      "result": "useful"
+    },
+    {
+      "query": "aqmd.gov sunshine-canyon-3448-17 status matrix OR status report 2026 leachate pumps wells",
+      "result": "nothing"
+    },
+    {
+      "query": "Sunshine Canyon Landfill Well Integrity Program status report 2026 AQMD hearing board",
+      "result": "nothing"
+    },
+    {
+      "query": "3448-18 Sunshine Canyon minute order OR modification granted 2026 hearing board September",
+      "result": "nothing"
+    },
+    {
+      "query": "FETCH aqmd.gov Final SEIR (Feb 2026), lead-agency page, SCL compliance + OA pages, Hearing Board monthly calendar",
+      "result": "useful"
+    },
+    {
+      "query": "FETCH waterboards.ca.gov LA Region July 2026 EO report (Sunshine inspection 5/27/2026, no detail)",
+      "result": "nothing"
     }
   ],
   "documents_read": [
@@ -71,6 +127,56 @@
       "url": "https://ceqanet.lci.ca.gov/1992041053/8",
       "title": "CalRecycle comment letter on the Draft SEIR (attachment on CEQAnet doc 8)",
       "date": "2025-11-07"
+    },
+    {
+      "url": "https://planning.lacity.gov/odocument/5d453d5a-0ba0-4355-8612-70ccff32470c/SCL_TAC_Report_July_2025.pdf",
+      "title": "Report to the Joint SCL Technical Advisory Committee, July 2025 (BFI, M. Stewart) - full text read",
+      "date": "2025-07-18"
+    },
+    {
+      "url": "https://planning.lacity.gov/resources/sunshine-canyon-landfill",
+      "title": "LA City Planning - Sunshine Canyon Landfill resources page (document list; no 2026 BFI TAC report posted)",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://planning.lacity.gov/odocument/67e7d9e7-a177-49e1-92a8-0e66f22adc60/SCL_CityCounty_TAC_Agenda_August_2026.pdf",
+      "title": "Joint City/County SCL TAC agendas Jan 14 2026, Aug 6 2026, Jan 12 2027",
+      "date": "2026-08-06"
+    },
+    {
+      "url": "https://planning.lacity.gov/odocument/4f934495-94a4-4c3d-aa47-237178e374fe/Mitigation_Monitoring_Report-2025-Q4.pdf",
+      "title": "Independent Monitor (UltraSystems) Quarterly Report, Q4 2025",
+      "date": "2026"
+    },
+    {
+      "url": "https://planning.lacity.gov/odocument/5d96f348-b226-4bd6-bd48-e481f6bb7d2f/Mitigation_Monitoring_Report_2026_2nd_Quarter.pdf",
+      "title": "Independent Monitor (UltraSystems) Quarterly Report, Q2 2026 (Apr-Jun 2026)",
+      "date": "2026-07-24"
+    },
+    {
+      "url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/hearing-board-public-notices/3448-18---sunshine-canyon---notice.pdf?sfvrsn=5360687e_2",
+      "title": "SCAQMD Hearing Board notice, Case 3448-18 status/modification hearing 4/30/2026",
+      "date": "2026-04-14"
+    },
+    {
+      "url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-6.pdf",
+      "title": "Petitioner's Exhibit 6 - [Proposed] Modification to Stipulated Order for Abatement, Case 3448-18 (scanned, read as images)",
+      "date": "2026-04-30"
+    },
+    {
+      "url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-9.pdf?sfvrsn=d790677e_2",
+      "title": "Petitioner's Exhibit 9 - Declaration of Laurance Israel (SCAQMD)",
+      "date": "2026-04-29"
+    },
+    {
+      "url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-10.pdf",
+      "title": "Petitioner's Exhibit 10 - SCL-LEA/SCAQMD presentation, Proposed Modification to Stipulated Abatement Order (68 pp, scanned, read as images)",
+      "date": "2026-04-29"
+    },
+    {
+      "url": "https://www.aqmd.gov/docs/default-source/ceqa/documents/permit-projects/2026/final-seir-for-scl-flare-capacity-expansion-project.pdf?sfvrsn=996e697e_3",
+      "title": "Final SEIR, SCL Flare Capacity Expansion Project (South Coast AQMD)",
+      "date": "2026-02"
     }
   ],
   "signals": [
@@ -80,15 +186,31 @@
       "epa_facility_id": "",
       "operator": "Browning-Ferris Industries of California, Inc. (Republic Services)",
       "signal_type": "Capital project",
-      "event_date": "2025-06",
-      "summary": "City of LA Technical Advisory Committee report (July 2025) lists installation of 204 dewatering pumps in new and existing vertical gas extraction wells during roughly Jan-Jun 2025 - an ongoing, large well-dewatering pump program at an existing Lorentz customer. Report seen only as a search excerpt (host blocked).",
-      "source_url": "https://planning.lacity.gov/odocument/5d453d5a-0ba0-4355-8612-70ccff32470c/SCL_TAC_Report_July_2025.pdf",
-      "source_date": "2025-07",
-      "evidence_grade": "B",
-      "facts": "[DOCUMENTED SIGNAL, grade B - official City of LA TAC report, but seen only as a search-result excerpt; planning.lacity.gov refused by the session proxy (403), so not opened] SCL TAC Report July 2025 lists 'installation of 204 dewatering pumps in new and existing vertical gas extraction wells' (period ~Jan-Jun 2025). Earlier TAC reports (excerpts): 40 dewatering pumps (Jan 2022 report), 22 (Jan 2023 report). [VERIFIED HISTORICAL FACT, grade A, read] Draft SEIR (Sept 2025, p.2-19): by end of 2017 BFIC installed 150 new LFG wells and 253 pumps in LFG wells 'to remove liquids in the wells and the landfill', and placed eight rock-filled gabions in new cells 'to prevent the future build up of liquids'.",
-      "inferences": "[INFERENCE] Pump installations at this rate (hundreds per program) mean continuing purchases of well-dewatering pumps and replacements as new wells are added toward peak gas generation in 2038. [UNKNOWN] Which pump make/model was installed in 2025 (Lorentz vs competitor), who buys them (site vs Republic corporate vs GCCS contractor), and whether the program continued in 2026. Not verified whether these are the same pumps already supplied by Lorentz.",
+      "event_date": "2026-04-30",
+      "summary": "Existing-customer expansion: SCL-LEA/SCAQMD presentation to the Hearing Board (Case 3448-18, 4/30/2026) states 286 pneumatic pumps are dewatering LFG wells and '25 new pumps on order (electrical high-capacity Lorentz pumps)', for a total of 311 pumps by May 2026; 25 LFG wells to be replaced and additional wells in 2026 'depending upon dewatering progress'. The summary slide frames the long-term Legacy Damage area as needing '>300 pumps'.",
+      "source_url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-10.pdf",
+      "source_date": "2026-04-29",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED CURRENT FACT, grade A, opened] SCAQMD Hearing Board Case 3448-18, Petitioner's Exhibit 10 (SCL-LEA/SCAQMD slide deck 'Proposed Modification to Stipulated Abatement Order', 4/30/2026 hearing, pages dated 4/29/2026). Slide 25 'LFG Well Status (April 2026)': 119/130 new wells installed and connected to the header; 88/119 operating at equilibrium; '90% of LFG wells not operating at full effectiveness (Legacy Damage area)'; '25 LFG wells to be replaced'; 'Dewatering Activities: 286 pneumatic pumps dewatering; 25 new pumps on order (electrical high-capacity Lorentz pumps); Additional LFG wells in 2026 depending upon dewatering progress'; automated wellhead controllers (APIS) being installed. Slide 35: '2017: 53 Pneumatic Pumps'; '2023-2026: 286 Pneumatic Pumps'; '2026: Modified Abatement Order - 25 Lorentz Electrical Pumps with 20X Capacity Throughput (Total 311 Pumps by May 2026)'. Slide 45 'Automated Landfill Gas Well Dewatering' shows a LORENTZ gas-well dewatering assembly (HRE pump end, ECDRIVE HRE, liquid level/pressure sensors; 'up to 26 gallons/minute', automated pump controller, real-time data). Slide 28 lists 'LFG flooding (dewatering pumps needed)'. Slide 64 summary: 'Address the Underestimated Long-Term Legacy Damage, e.g., (>300 Pumps)'; 'Installing High-Capacity Liquid Pumps'; 'Automated ... Liquids Pumping Monitoring'. [VERIFIED HISTORICAL FACT, grade A, opened] City of LA TAC Report, July 18, 2025 (covers ~Jan-Jun 2025; signed Michael Stewart, GM) lists 'Installation of 204 dewatering pumps in new and existing vertical gas extraction wells', 52 new/replacement vertical collection points, and 'Gauges installed on wells with pumps' to monitor force-main back pressure; planned H2 2025 work included 'Liquids management designed for new wells, as needed' and 'Quarterly liquid level data reviewed'. NOTE: the TAC list heading reads '2024 year-to-date' in a report covering Jan-Jun 2025 (apparent typo).",
+      "inferences": "[INFERENCE] The 25 Lorentz pumps were 'on order' in April 2026, so that purchase is most likely already placed and is probably part of the existing Lorentz account - not a new open specification. The expansion opportunity is (a) more Lorentz pumps if the 25-pump metrics succeed (the LEA slide cites >300 pumps of need in the Legacy Damage area), (b) gradual replacement of part of the 286-pump pneumatic fleet with electric high-capacity units, and (c) pumps for the 25 replacement wells and any additional 2026-27 wells. None of (a)-(c) is a documented purchase. [UNKNOWN] Pneumatic pump brand; who buys (site vs Republic corporate vs contractor); whether the 25 Lorentz pumps were delivered/installed and how they performed. [DISCREPANCY] Slide 35 says 53 pneumatic pumps in 2017; the Final SEIR (Feb 2026, p.2-ish) says 253 pumps installed in LFG wells by end of 2017 - not reconciled.",
       "suggested_disposition": "Promote",
-      "suggested_next_action": "Ask the Sunshine Canyon environmental/GCCS team (start with Kate Downey, Environmental Project Manager) how many of the 2025 dewatering pumps were Lorentz, what the 2026-2027 well-drilling and pump-install plan is, and who specifies and buys them; separately request the 2025-2026 TAC reports from LA City Planning."
+      "suggested_next_action": "Account expansion: ask Michael Stewart (GM) or the site GCCS lead how the 25 Lorentz high-capacity pumps are performing against the order's effectiveness metrics, and whether results support more Lorentz units for the Legacy Damage area (LEA cites >300 pumps), the 25 replacement wells and any 2026-27 wells; check the CRM first for the existing order and contacts."
+    },
+    {
+      "facility_name": "Sunshine Canyon Landfill",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Browning-Ferris Industries of California, Inc. (Republic Services)",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2026-04-30",
+      "summary": "Proposed Modification to the Stipulated Order for Abatement (Case 3448-18, hearing 4/30/2026) Condition 21 requires an 'aggressive dewatering plan' for the Legacy Damage area using at least 25 pumps 'rated to be as effective as or better than Lorentz brand pumps', deployed within 90 days, with effectiveness metrics tracked; Condition 20 sets a Well Integrity Program (finish 130 wells, inspect all wells for flooded/pinched/silted wells, repair/replace, more wells as needed, 20,000-21,000 cfm LFG by Dec 2026, status report by 7/31/2026 then every six months).",
+      "source_url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-6.pdf",
+      "source_date": "2026-04-30",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED FACT, grade A, opened - PROPOSED text] Petitioner's Exhibit 6, '[Proposed] Modification to Stipulated Order for Abatement; Findings and Decision of the Hearing Board', Case 3448-18, hearing 4/30/2026 (unsigned signature block in the exhibit). Condition 21 'Dewatering Legacy Damage Area': 'Respondent shall implement an aggressive dewatering plan specifically focused on the Legacy Damage area to increase the LFG collection efficiency of the existing LFG wells impacted by rainwater ... obtain for simultaneous use a minimum of 25 pumps (rated to be as effective as or better than Lorentz brand pumps) and shall track metrics'; deploy within 90 days; document number, location and use of pumps. Condition 20: complete the 'previously planned 130 wells'; inspect all existing wells for 'pinched, silted-in, flooded, or otherwise damaged' wells and repair/replace underperforming ones; evaluate more wells; target 20,000-21,000 CFM collected by December 2026; Well Integrity Program status report due 7/31/2026 and Supplemental reports every six months (number of new wells, wells inspected, remedial actions, need for more wells). Condition 15: larger-diameter well casings where feasible. Hearing notice (4/14/2026) confirms the 4/30/2026 hearing. Declaration of SCAQMD Supervising Inspector L. Israel (4/29/2026): 89 NOVs in 2025, ~44 NOVs and ~1,920 odor complaints in 2026 to date; SCL found in compliance with the existing order on 3/12/2026.",
+      "inferences": "[ADOPTION NOT VERIFIED FROM PRIMARY SOURCE] The exhibit is the proposed stipulated text; no signed order, minute order or later status report was found on aqmd.gov. Search excerpts of LA County Task Force minutes (host blocked) indicate a June 3, 2026 status hearing and a granted stipulated modification with a next hearing on 9/16/2026 - grade C, not opened. [INFERENCE] A Hearing Board order that names Lorentz as the performance benchmark makes Lorentz the reference product for the regulator-tracked dewatering program, and six-month supplemental reports create recurring review points where more pumps could be added. The 'as effective as or better than' wording also lets competitors qualify.",
+      "suggested_disposition": "Promote",
+      "suggested_next_action": "Request from the SCAQMD Clerk of the Board (Case 3448-18) the signed April 2026 modification, the 7/31/2026 Well Integrity Program status report and later supplemental reports/status matrix - they should list pumps deployed, locations and effectiveness metrics."
     },
     {
       "facility_name": "Sunshine Canyon Landfill",
@@ -97,33 +219,32 @@
       "operator": "Browning-Ferris Industries of California, Inc. (Republic Services)",
       "signal_type": "Permit action",
       "event_date": "2026-02-25",
-      "summary": "SCAQMD certified the Final SEIR and filed an NOD (2/25/2026) for the Flare Capacity Expansion Project: two new 5,000-scfm enclosed flares (12 and 13) plus two 300-hp blowers, and site-wide LFG combustion limit raised from 16,100 to 33,334 scfm because gas generation is forecast to rise to 32,392 scfm by 2038. Project scope is flares/blowers only - no wells, headers, condensate or leachate equipment described.",
-      "source_url": "https://ceqanet.lci.ca.gov/1992041053/9",
-      "source_date": "2026-02-25",
+      "summary": "SCAQMD certified the Final SEIR (Feb 2026) and filed an NOD (2/25/2026) for the Flare Capacity Expansion Project: Flares 12 and 13 (5,000 scfm each), two 300-hp blowers, site-wide combustion limit 16,100 -> 33,334 scfm as generation rises to 2038. Scope is flares/blowers only; construction was expected to start ~July 2026 pending permits to construct. Independent monitor saw a new 24-inch gas header being built and new blower motors staged on the flare pad (Apr-Jun 2026).",
+      "source_url": "https://www.aqmd.gov/docs/default-source/ceqa/documents/permit-projects/2026/final-seir-for-scl-flare-capacity-expansion-project.pdf?sfvrsn=996e697e_3",
+      "source_date": "2026-02",
       "evidence_grade": "A",
-      "facts": "[VERIFIED CURRENT FACT, grade A, read] NOD (CEQAnet SCH 1992041053 doc 9, approved 2/25/2026, lead agency South Coast AQMD): install and operate two additional LFG flares and two additional 300-hp electric blowers; raise site-wide LFG combustion limit 16,100 -> 33,334 scfm (50% CH4, 24-h avg). [VERIFIED HISTORICAL FACT, grade A, Draft SEIR Sept 2025, read] GCCS has >1,000 horizontal and vertical wells and 12 blowers; collected LFG averaged 12,500-17,800 scfm (Sept 2017-Nov 2023); BFIC forecasts generation rising until at least 2038 (peak 32,392 scfm); construction ~4 months, 'expected to begin by roughly July 2026' pending permits to construct; Flare 13 application not yet filed (as of Sept 2025). Earlier SCAQMD applications include AN 600144 (1/16/2018) 'to install additional condensate/leachate storage tanks' and AN 599901 (1/5/2018) for higher temperature/oxygen operating values for certain wells. CalRecycle comment (11/7/2025) describes the project aims as including increasing 'the capacity of the GCCS' and notes the gas monitoring/control plan and JTD may need amendment.",
-      "inferences": "[INFERENCE] Doubling combustion capacity to match rising generation implies continued wellfield and header expansion (and more condensate) over 2026-2038, but the SEIR itself does not include new wells, headers, condensate or leachate equipment. [COMPLETION STATUS NOT VERIFIED] Construction was expected to start ~July 2026; no evidence found that it started or finished. The 2018 higher-temperature request is NOT evidence of liquid loading.",
+      "facts": "[VERIFIED FACT, grade A, opened] Final SEIR (South Coast AQMD, Feb 2026): construction ~4 months 'expected to begin by roughly July 2026, pending approval of this SEIR and issuance of the necessary permits to construct'; Flare 12 application filed 10/5/2017; 'BFIC has not yet submitted a permit application for proposed Flare 13'; by end of 2017 BFIC installed 150 new LFG wells and '253 pumps in LFG wells to remove liquids'. NOD on CEQAnet (2/25/2026) unchanged from v1. [VERIFIED FACT, grade A, opened] Independent Monitor (UltraSystems) Q2 2026 report (7/24/2026; site visits 4/9, 5/21, 6/11/2026): 'Workers are installing a 24-inch gas collection header pipe above the westside drainage channel'; 'A new large diameter gas collection header pipe is being constructed'; 'New blower motors are staged on the flare pad'; a drilling rig constructing a new gas collection well near Cell CC-2B; a 'new low-point leachate collection system' under construction at the terminal basin 'with two large diameter vertical pipes installed for pumping leachate to tank farm'; leachate seeping from Cell CC-5A east slopes, 'pumped out as required'.",
+      "inferences": "[COMPLETION STATUS NOT VERIFIED] No evidence found that Flare 12/13 construction started or finished; the staged blower motors may be replacements for existing blowers, not the new project. [INFERENCE] New header and the new low-point leachate collection system (vertical pipes for pumping leachate) are liquid-handling work that may need pumps; pump type/vendor for the leachate sump is not stated.",
       "suggested_disposition": "Monitor",
-      "suggested_next_action": "Ask the site team whether flare/blower construction has started and whether a companion wellfield/header/condensate expansion (new wells, condensate sumps, knockouts) is planned to deliver the extra gas, and who is designing it."
-    },
-    {
-      "facility_name": "Sunshine Canyon Landfill",
-      "state": "CA",
-      "epa_facility_id": "",
-      "operator": "Browning-Ferris Industries of California, Inc. (Republic Services)",
-      "signal_type": "Other regulatory / compliance",
-      "event_date": "2025-03-19",
-      "summary": "SCAQMD Hearing Board Order for Abatement (March 2025, Case 3448-18) after >4,000 odor complaints and >150 NOVs since Jan 2023; SEIR links the odor surges to record rainfall and 'ongoing impacts of wet conditions and erosion'. Order requires twice-daily patrols for odor sources and leachate seeps and measures to improve gas movement around wells (gravel/crushed rock).",
-      "source_url": "https://ceqanet.lci.ca.gov/1992041053/8",
-      "source_date": "2025-09-29",
-      "evidence_grade": "A",
-      "facts": "[VERIFIED HISTORICAL FACT, grade A, Draft SEIR Sept 2025 pp.2-19 to 2-20, read] Jan 2023 record rainfall and Aug 2023 Tropical Storm Hilary drove odor-complaint surges; 'a more comprehensive odor mitigation plan is necessary to address the ongoing impacts of wet conditions and erosion at the site'; since Jan 2023 SCAQMD received >4,000 complaints and issued >150 NOVs; March 2025 OA requires (among others) 'Gas Movement Optimization' (larger granular material around LFG wells) and twice-daily patrols to identify odor sources and leachate seeps; status hearing was scheduled for Sept 2025. Statewide feed (SCAQMD newsletter, grade A in feed; aqmd.gov refused by proxy so not re-opened) also records monthly 2026 complaint/NOV summaries.",
-      "inferences": "[INFERENCE] Wet waste, leachate seeps and gas-movement problems are consistent with liquid accumulation in wells, but no source read here states that specific wells are watered-in. Current status of the OA (still in force, modified or closed) is UNKNOWN. A regulatory odor order is not itself an equipment opportunity.",
-      "suggested_disposition": "Monitor",
-      "suggested_next_action": "Request from SCAQMD (Hearing Board Case 3448-18) the 2025-2026 OA status reports, which should list wellfield and liquids work done for compliance."
+      "suggested_next_action": "Ask the site team whether the new terminal-basin low-point leachate collection system and the flare/blower expansion include pumps or level controls still to be specified, and who is designing them."
     }
   ],
   "contacts": [
+    {
+      "name": "Michael Stewart",
+      "organization": "Browning-Ferris Industries of California, Inc. (Republic Services) - Sunshine Canyon Landfill",
+      "org_type": "Waste operator",
+      "title": "General Manager",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "",
+      "email_status": "",
+      "phone": "816-521-3112",
+      "phone_status": "Unverified",
+      "facility_name": "Sunshine Canyon Landfill",
+      "state": "CA",
+      "source_url": "https://planning.lacity.gov/odocument/5d453d5a-0ba0-4355-8612-70ccff32470c/SCL_TAC_Report_July_2025.pdf",
+      "notes": "RECENT - continuing role unconfirmed. Signed the July 2025 TAC report and is listed for 'Browning-Ferris Industries Updates' on the Jan 2026, Aug 2026 and Jan 2027 TAC agendas (planning.lacity.gov). Phone is from the report sign-off (816 area code). Existing Lorentz customer site - check CRM first."
+    },
     {
       "name": "Kate Downey",
       "organization": "Browning-Ferris Industries of California, Inc. (Republic Services) - Sunshine Canyon Landfill",
@@ -138,6 +259,36 @@
       "state": "CA",
       "source_url": "https://ceqanet.lci.ca.gov/1992041053/8",
       "notes": "RECENT - continuing role unconfirmed. Named project-applicant contact on the Draft SEIR notice (CEQAnet, 9/29/2025). Environmental/permitting role; ask her to route to the GCCS/wellfield manager who buys dewatering pumps. Existing Lorentz customer site - check CRM for existing contacts first."
+    },
+    {
+      "name": "David Thompson",
+      "organization": "Sunshine Canyon Landfill Local Enforcement Agency (SCL-LEA)",
+      "org_type": "Regulator",
+      "title": "SCL-LEA (title not stated)",
+      "functional_role": "Regulator",
+      "email": "David.Thompson@lacity.org",
+      "email_status": "Unverified",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Sunshine Canyon Landfill",
+      "state": "CA",
+      "source_url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-6.pdf",
+      "notes": "RECENT - continuing role unconfirmed. Named recipient for the Well Integrity Program and Pin Well reports in the proposed April 2026 OA modification; listed on the LEA presentation's closing slide. Use only for public records on the dewatering program; not a buyer."
+    },
+    {
+      "name": "Laurance (Larry) Israel",
+      "organization": "South Coast AQMD",
+      "org_type": "Regulator",
+      "title": "Supervising Air Quality Inspector, Toxics and Waste Management Group",
+      "functional_role": "Regulator",
+      "email": "lisrael@aqmd.gov",
+      "email_status": "Unverified",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Sunshine Canyon Landfill",
+      "state": "CA",
+      "source_url": "https://www.aqmd.gov/docs/default-source/agendas/hearing-board/case-documents/sunshine-canyon-3448-17/3448-18---petitioner-exhibit-9.pdf?sfvrsn=d790677e_2",
+      "notes": "RECENT - continuing role unconfirmed. Declarant (4/29/2026) and named SCAQMD recipient of Well Integrity Program status reports in the proposed modification. Use only for public records."
     },
     {
       "name": "Sina Taghvaee",
@@ -170,7 +321,29 @@
       "notes": "RECENT - continuing role unconfirmed. Listed as consulting-firm contact on the Draft SEIR notice (9/29/2025); role appears to be CEQA/air permitting only - not shown to design the GCCS. Do not overstate."
     }
   ],
-  "audit": "Section 21 audit: (1) Flare SEIR - checked the actual project description: flares + blowers + combustion limit only; NO new wells, headers, condensate or leachate equipment in scope. Kept as a Permit action/Monitor row; wellfield expansion is labeled INFERENCE. Construction 'expected to begin by roughly July 2026' - completion not verified; not treated as an open specification. (2) Pumps - the 253 well pumps (2017) are documented (grade A) but historical; the 204 dewatering pumps in 2025 come only from a search excerpt of the official TAC report (planning.lacity.gov blocked), so that row is grade B. Did not assume those pumps are or are not Lorentz. (3) Search summaries attributed 'flooded/washed-out wells', an elevated-temperature event and out-of-state leachate shipping to 2026 LA County Task Force minutes - the excerpts name CCL (Chiquita Canyon, excluded/other channel manager), so they appear to concern Chiquita, not Sunshine; minutes could not be opened, so nothing was attributed to Sunshine. (4) 2018 application for higher temperature/oxygen operating values (AN 599901) is NOT liquid loading - not scored. No EPA HOV letter found (statewide feed also found none). (5) Odor OA and wet-condition statements are regulatory/condition signals, not an equipment purchase. (6) Considered Tier 1 (large ongoing pump program at a customer) but downgraded to Tier 2: no defined 2026-2027 buying event verified, the key 2025 pump figure is grade B, and timing is inferred. Commercial timing scored 2. No LORENTZ technical fit declared beyond the documented use of dewatering pumps in vertical gas wells.",
-  "limitations": "Hosts that refused: www.aqmd.gov (curl proxy 403; SCAQMD lead-agency page, Final SEIR, Hearing Board case documents not opened); planning.lacity.gov (curl 403; TAC reports and independent monitor reports not opened); pw.lacounty.gov and dpw.lacounty.gov (403 / DNS refused; LA County Task Force minutes and NOV summaries not opened). Final SEIR responses to comments not read (only Draft SEIR and NOD). EPA HOV check relies on statewide feed (none found). Absence in search is not proof of absence.",
-  "checked_date": "2026-12-02"
+  "audit": "Section 21 audit (re-check): (1) Pump counts and brand come from an official Hearing Board exhibit (SCL-LEA/SCAQMD presentation) and the July 2025 TAC report, both opened - grade A. Lorentz named by the regulator/LEA, not inferred. (2) Did not treat the 25 Lorentz pumps as an open opportunity: they were 'on order' in April 2026, likely already supplied under the existing account. Tier 1 rests on an active, regulator-tracked dewatering program with documented further need (>300 pumps cited, 25 replacement wells, additional 2026 wells contingent on dewatering, six-month reports), i.e. 'active dewatering project' and 'pump replacement' criteria - but no specific new purchase is documented, so commercial timing is 3, not 4. (3) Proposed vs adopted: Exhibit 6 is the proposed stipulated text; adoption is supported only by grade C search excerpts of blocked County minutes; the presentation's pump facts do not depend on adoption. (4) Did not assume old pumps remain installed: the 286 pneumatic pumps are stated as current (April 2026); 2017 counts conflict (53 vs 253) and are historical only. (5) Flare project: scope is flares/blowers; start and completion NOT verified; staged blower motors not attributed to it. (6) Pneumatic pump brand, buyer and Lorentz pump performance unknown; technical fit beyond the regulator's own Lorentz reference not declared. (7) Chiquita Canyon content excluded: no County Task Force material was opened (hosts blocked) and nothing about CCL was attributed here. (8) Elevated temperature not used as a liquids signal.",
+  "limitations": "Still refused: pw.lacounty.gov (WebFetch DNS refused) and dpw.lacounty.gov (curl 403) - LA County Task Force minutes/attachments (incl. 12/09/2025 SOFA, monthly NOV summaries) not opened; planning.lacounty.gov (connection failed; not in config/source_hosts.csv) - County TAC page not checked. Independent Monitor Q1 2026 PDF on planning.lacity.gov is truncated on the server (88.6 MB, no PDF trailer) and could not be read. No 2026 BFI TAC report is posted on planning.lacity.gov (only Jan/Aug 2026 and Jan 2027 agendas). SCAQMD case-document listing no longer shows Case 3448-18 files; the signed April 2026 order, June/Sept 2026 minute orders, the 7/31/2026 Well Integrity report and the Aug 29, 2026 status matrix were not found. Exhibits 6-10 are scanned images, read visually (no OCR). Final SEIR responses to comments not read in full. Absence in search is not proof of absence.",
+  "checked_date": "2026-12-02",
+  "recheck": {
+    "date": "2026-12-02",
+    "previous_disposition": "TIER 2",
+    "changes": [
+      "Confirmed (B -> A): July 2025 TAC report opened; 204 dewatering pumps in new/existing vertical gas wells (~Jan-Jun 2025) confirmed; pump type/brand not stated there.",
+      "New grade A: SCAQMD Hearing Board Case 3448-18 exhibit (4/30/2026) - 286 pneumatic pumps dewatering; 25 electrical high-capacity Lorentz pumps on order (311 total by May 2026); >300 pumps of Legacy Damage need; 25 wells to be replaced; more wells in 2026 depending on dewatering.",
+      "New grade A (proposed text): OA modification Condition 21 requires at least 25 pumps 'as effective as or better than Lorentz brand pumps' with metrics; Condition 20 Well Integrity Program with 7/31/2026 and six-month status reports.",
+      "Corrected: OA 3448-18 status - status hearing held 9/3/2025 (in compliance); modification heard 4/30/2026; SCAQMD found SCL in compliance 3/12/2026; 89 NOVs in 2025 and ~44 NOVs / ~1,920 complaints in 2026 through April.",
+      "Final SEIR (Feb 2026) opened on aqmd.gov: matches the Draft - flares/blowers only, construction expected ~July 2026, Flare 13 application not filed; start still unverified.",
+      "New: Q2 2026 independent monitor report - new 24-inch gas header, new gas well drilling, and a new low-point leachate collection system with vertical pipes for pumping leachate.",
+      "Contacts added: Michael Stewart (GM, Site decision-maker), David Thompson (SCL-LEA), Larry Israel (SCAQMD).",
+      "Re-tiered TIER 2 -> TIER 1; scores evidence 3->4, timing 2->3, relevance 4; review date moved to 2027-01-15."
+    ],
+    "still_unverified": [
+      "Whether the April 2026 OA modification was signed as proposed (only grade C excerpts of blocked LA County minutes say a modification was granted, with a 9/16/2026 hearing).",
+      "Delivery, installation and performance of the 25 Lorentz pumps, and any follow-on order.",
+      "Brand of the 286 pneumatic pumps and who specifies and buys pumps (site, Republic corporate or contractor).",
+      "Any 2026 BFI TAC report (none posted); Independent Monitor Q1 2026 report (file truncated on the server).",
+      "Flare 12/13 construction start/completion.",
+      "LA County Task Force Sunshine items (hosts blocked)."
+    ]
+  }
 }

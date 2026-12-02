@@ -113,7 +113,7 @@
       "state": "CA",
       "epa_facility_id": "",
       "operator": "County Sanitation Districts of Los Angeles County (LACSD)",
-      "signal_type": "Other operating condition",
+      "signal_type": "Capital project",
       "event_date": "2024-01",
       "summary": "LACSD bought and installed an air compressor at Puente Hills Landfill (solicitation bids due 2023-11-13; award to Vicon Enterprise Inc., $175,000, per LACSD RFP listing excerpt; board report Jan 2024). Per the statewide feed, the report says the gas collection system uses pneumatic pumps to clear liquids. Re-check: the report still could not be opened, and the feed does not say the liquids are in gas wells, so recurring gas-well dewatering is NOT confirmed. Kept at grade B.",
       "source_url": "https://lacsd.org/home/showpublisheddocument/11896/638400442433330000",
@@ -187,7 +187,8 @@
       "Added a historical corroboration excerpt: QED case study (1999 Canyon 9 pilot of 6 pneumatic pumps, later 30 Iron Horse pumps), location unspecified.",
       "New grade B signal: the Puente Hills Regional Park build includes LFG collection system relocation and protection (2025-27); liquid scope unknown.",
       "No 2025-26 Puente Hills gas-well, pump, header or leachate item and no new on-call wells/header contract cycle found. The current LACSD gas-collection bid found is for Calabasas, not Puente Hills.",
-      "No SCAQMD record for Puente Hills found."
+      "No SCAQMD record for Puente Hills found.",
+      "2026-12-02 merge QA: signal_type 'Other operating condition' (not a CRM value) corrected to 'Capital project', matching v1."
     ],
     "still_unverified": [
       "Jan 2024 LACSD board report (showpublisheddocument/11896): pump count, type, and whether the pumps remove gas-well liquid. Blocked by lacsd.org (Akamai 403).",

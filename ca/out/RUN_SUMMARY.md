@@ -1,34 +1,42 @@
 # California 25-site scale test: summary
 
-*2026-12-02 · Method: `CLAUDE.md` procedure — Stage 0 in code, statewide feeds first, one job per site, merge and coverage in code.*
+*2026-12-02 · Method: `CLAUDE.md` procedure — Stage 0 in code, statewide feeds first, one job per site, merge and coverage in code.
+Updated the same day after re-checking 5 sites against primary sources.*
 
 ## Result
 - **Coverage: 25 / 25 sites done, 0 failed, 0 blocked** (computed by `pipeline/merge_export.py`; see `coverage_report.md`).
-- **Tiers:** 1 Tier 1 · 7 Tier 2 · 13 Tier 3 · 4 no current signal. The 3 closed sites all passed the gas/leachate-system eligibility check.
-- **Import files:** `signals.csv` (46 rows: 7 suggested Promote, 39 Monitor) and `contacts.csv` (18 rows, all research-found and Unverified). 0 rows failed the CRM v1.2 checks.
-- **Stage 0 (whole state):** 542 sites → 280 excluded, 121 eligible, 141 closed needing the gas-system check (pilot had 292 / 125 / 125; the pilot's code wasn't saved, so the difference is reported rather than forced).
+- **Tiers:** 2 Tier 1 · 5 Tier 2 · 14 Tier 3 · 4 no current signal.
+- **Import files:** `signals.csv` (48 rows) and `contacts.csv` (34 rows, all research-found and Unverified). 0 rows fail the CRM v1.2 checks.
+- **Stage 0 (whole state):** 542 sites → 280 excluded, 121 eligible, 141 closed needing the gas-system check.
+
+## Re-checks after opening blocked sources (v1 copies in `ca/results/history/`)
+| Site | Before → after | Grades | What changed |
+|---|---|---|---|
+| Sunshine Canyon (customer) | Tier 2 → **Tier 1** | → all A | SCAQMD Hearing Board record (Apr 2026): 286 pneumatic pumps dewatering gas wells, 25 Lorentz electric pumps on order, >300 pumps needed for the "Legacy Damage" area; proposed order condition benchmarks pumps against Lorentz |
+| Prima Deshecha | Tier 1 → **Tier 1** | B → all A | Zone 4 Phase A gas header award to Sukut ($6.79M) on the 12/1/2026 Board agenda; scope includes condensate sumps, condensate and compressed-air piping; OCWR project manager identified |
+| Newby Island | Tier 3 → **Tier 2** | → all A | Water Board permit requires leachate pumps in gas wells (more each year until leachate drops); BAAQMD order requires full gas-system automation |
+| Lamb Canyon | Tier 2 → **Tier 3** | B → A | Gas-well contract specs contain no pumps or sumps; only bid rejected 10/6/2026, re-bid 11/3/2026 |
+| Puente Hills | Tier 2 → **Tier 3** | still B | LACSD's website blocks automated access, so the 2024 pump report couldn't be read; gas-well dewatering is unconfirmed |
 
 ## Pursue / investigate
 | Site | Tier | Why | Suggested next action |
 |---|---|---|---|
-| Prima Deshecha (OCWR) | 1 | Zone 4 Phase A gas header in design/bid (bids due 10/12/2026); Tetra Tech BAS design contract amended 8/11/2026; leachate collection in Zone 4 | Confirm award; ask OCWR / Tetra Tech BAS whether the header package includes condensate sumps/pumps |
-| Sunshine Canyon (Republic, **customer**) | 2 | 204 dewatering pumps installed in gas wells in H1 2025 (City TAC report, grade B); flare capacity doubled 2/2026 | Account expansion: 2026–27 pump plan, share that is Lorentz, who specifies |
-| Kirby Canyon (WM) | 2 | Operator's own 2025 report: 3 wells "watered in"; leachate pump trips shut down the flare | Ask how watered-in wells are handled; get the Jan–Jun 2026 semi-annual report |
-| Otay (Republic) | 2 | Water Board: 102 dual-purpose wells recover ~90% of leachate | Ask GM how liquid is lifted from the wells (pump type, count, service) |
-| West Contra Costa (Republic, closed) | 2 | Water Board 2022: inundated gas wells, leachate mounding, clogged extraction wells | Request the 2022–23 corrective work plan and implementation report |
-| Puente Hills (LACSD, closed) | 2 | Pneumatic pump fleet in gas wells (2024 compressor purchase, grade B) | Ask LACSD for pump count, type and replacement timing |
-| Lamb Canyon (+ Badlands) (Riverside Co.) | 2 / 3 | On-call contract for new/replacement gas wells and condensate piping; RFP closed 8/6/2026, award not found | Request bid results and specs (any well pumps or sumps?) |
-| Yolo Central (Yolo Co.) | 2 | RNG project includes gas-system upgrades and condensate/leachate piping (target 2028); 4 leachate pump stations | Ask who procures the wellfield work (County, Redtail or SCS) |
+| Sunshine Canyon (Republic, **customer**) | 1 | Order-driven dewatering program; 25 Lorentz pumps on order; >300 pumps needed | Ask GM Michael Stewart how the Lorentz pumps perform against the order metrics and whether more are planned; check the CRM first |
+| Prima Deshecha (OCWR) | 1 | Header contract awarded/at award with condensate scope; construction not started | Confirm the 12/1 vote; ask OCWR PM Richard Trujillo / Tetra Tech BAS who furnishes condensate pumps and when submittals are due |
+| Newby Island (Republic) | 2 | Permit requires pumps in gas wells; automation order | Ask the Water Board for the latest leachate report; ask the site how in-well pumps are specified |
+| Kirby Canyon (WM) | 2 | Operator report: 3 watered-in wells; leachate pump trips | Ask how watered-in wells are handled; Jan–Jun 2026 semi-annual report |
+| Otay (Republic) | 2 | 102 dual-purpose wells recover ~90% of leachate | Ask the GM how liquid is lifted from the wells |
+| West Contra Costa (Republic, closed) | 2 | Inundated gas wells, leachate mounding (2022 order) | Request the 2022–23 corrective work plan and implementation report |
+| Yolo Central (Yolo Co.) | 2 | RNG project includes gas-system upgrades and condensate/leachate piping | Ask who procures the wellfield work |
 
 ## What the test taught us (for the statewide run)
-1. **Source access is the main limit.** 21 of 46 signal rows are grade B because the job could not open the primary document (county agendas, bid portals, air-district files). I added 17 hosts during the run; the remaining refused hosts are listed in `coverage_report.md`. Decide before the statewide run: pre-approve a list of agency hosts, or allow wider network access.
-2. **Air-district semi-annual gas-system reports are the best operating-problem source** (Kirby Canyon's watered-in wells). Add them to the statewide feeds where districts publish them (BAAQMD Title V files did; SCAQMD/SDAPCD/VCAPCD were blocked here).
-3. **Site jobs catch feed errors.** The "Glendale RFP 26-18" in the municipal feed was Glendale, **Arizona** — removed from CA and logged in `leads/out_of_state_leads.md`.
-4. **The web-fetch tool fails on some allowed hosts; `curl` works.** The job instructions now say so.
-5. **Per-site jobs held their stop rules** (4 clean no-signal results), but several used 7–8 searches when hosts failed.
-6. **Contacts are thin for municipal sites.** Most named people come from CEQA notices (planners, not engineers).
+1. **Source access was the main limit, and is now largely fixed.** 49 agency, aggregator and operator hosts are pre-approved (`config/source_hosts.csv`). After re-checking, 4 of 5 sites moved to all-grade-A evidence and 3 changed tier.
+2. **Some sites block automated access themselves** (LACSD, GeoTracker via Cloudflare, rcwaste.org). These need a manual records request; the pipeline reports them rather than working around them.
+3. **Hearing Board and air-district case records are the richest source** (Sunshine Canyon, Newby Island, Kirby Canyon). Add them to the statewide feeds.
+4. **Site jobs catch feed errors** (the Glendale, Arizona RFP) and merge QA catches bad values (one invalid signal_type, fixed).
+5. **Usage limits:** the re-checks hit the plan's 5-hour limit once and resumed without losing work. A statewide run of about 260 sites will need several sessions or the API option in the design doc.
 
-## Recommended before the full California run
-- Re-check Prima Deshecha, Sunshine Canyon, Puente Hills, Lamb Canyon and Newby Island now that their hosts are open (grade B → A, or tier change).
-- Complete `config/customers.txt` (the pilot counted 9 customers; only 2 are listed).
-- Confirm whether partial dates ("2026-02", "2019") import cleanly into the CRM's `event_date`.
+## Still open
+- Badlands: the shared contract row is out of date (bid rejected and re-bid), and its air permit shows leachate and condensate tanks. Worth a re-check.
+- Customer list: please return `templates/LORENTZ_Customer_Sites_Template.xlsx`.
+- Partial `event_date` values (e.g. "2026-02"): confirm the CRM accepts them.
