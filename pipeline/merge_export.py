@@ -1,0 +1,84 @@
+"""Stage 3: merge ca/results/*.json -> signals.csv, contacts.csv, updated ledger, coverage report.
+Validates every row against the CRM spec; invalid rows go to rejects.csv, never silently fixed.
+Usage: python pipeline/merge_export.py [--scope scale_test|all] [--out ca/out]
+"""
+import csv, json, pathlib, collections, argparse, datetime
+from crm_spec import SIGNAL_COLUMNS, CONTACT_COLUMNS, validate_signal, validate_contact
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DONE = {"TIER 1", "TIER 2", "TIER 3", "SCREENED - NO CURRENT PRIORITY SIGNAL", "EXCLUDED"}
+
+
+def main(scope, outdir):
+    ledger_path = ROOT / "ca/ledger.csv"
+    ledger = list(csv.DictReader(open(ledger_path, newline="", encoding="utf-8")))
+    in_scope = [s for s in ledger if scope == "all" or s["in_scale_test"]]
+    out = ROOT / outdir; out.mkdir(parents=True, exist_ok=True)
+    signals, contacts, rejects, problems = [], [], [], {}
+    for s in in_scope:
+        f = ROOT / "ca/results" / f"{s['site_id']}.json"
+        if not f.exists():
+            s["disposition"] = s["disposition"] or "PENDING"; problems[s["site_id"]] = "no result file"; continue
+        try:
+            res = json.loads(f.read_text())
+        except Exception as e:
+            s["disposition"] = "BLOCKED"; problems[s["site_id"]] = f"unreadable result file: {e}"; continue
+        disp = res.get("disposition", "").replace("—", "-").strip()
+        s["disposition"] = disp if disp in DONE | {"BLOCKED"} else "BLOCKED"
+        if s["disposition"] == "BLOCKED":
+            problems[s["site_id"]] = res.get("blocked_reason") or f"invalid disposition {disp!r}"
+        s["tier"] = disp.replace("TIER ", "") if disp.startswith("TIER") else ""
+        s["result_file"] = str(f.relative_to(ROOT)); s["checked_date"] = res.get("checked_date", "")
+        for r in res.get("signals", []):
+            row = {c: str(r.get(c, "") or "") for c in SIGNAL_COLUMNS}
+            row["state_facility_id"] = row["state_facility_id"] or s["swis"]
+            row["facility_name"] = row["facility_name"] or res.get("facility_name", s["site_name"])
+            row["state"] = row["state"] or "CA"
+            errs = validate_signal(row)
+            (rejects.append({"file": "signals", "site_id": s["site_id"], "errors": "; ".join(errs), **row})
+             if errs else signals.append(row))
+    fac = {(r["facility_name"], r["state"]) for r in signals}
+    for s in in_scope:
+        f = ROOT / "ca/results" / f"{s['site_id']}.json"
+        if not f.exists() or s["site_id"] in problems and s["disposition"] == "BLOCKED": continue
+        for r in json.loads(f.read_text()).get("contacts", []):
+            row = {c: str(r.get(c, "") or "") for c in CONTACT_COLUMNS}
+            errs = validate_contact(row, fac)
+            (rejects.append({"file": "contacts", "site_id": s["site_id"], "errors": "; ".join(errs), **row})
+             if errs else contacts.append(row))
+    seen = set(); contacts = [c for c in contacts if not ((k := (c["name"].lower(), c["email"].lower(),
+                                                               c["facility_name"])) in seen or seen.add(k))]
+    for name, cols, rows in [("signals.csv", SIGNAL_COLUMNS, signals), ("contacts.csv", CONTACT_COLUMNS, contacts)]:
+        with open(out / name, "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, cols); w.writeheader(); w.writerows(rows)
+    if rejects:
+        cols = ["file", "site_id", "errors"] + sorted({k for r in rejects for k in r} - {"file", "site_id", "errors"})
+        with open(out / "rejects.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, cols); w.writeheader(); w.writerows(rejects)
+    with open(ledger_path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, list(ledger[0].keys())); w.writeheader(); w.writerows(ledger)
+
+    c = collections.Counter(s["disposition"] for s in in_scope)
+    screened = sum(c[k] for k in ("TIER 1", "TIER 2", "TIER 3", "SCREENED - NO CURRENT PRIORITY SIGNAL"))
+    assert sum(c.values()) == len(in_scope)
+    lines = [f"# Coverage report — {scope} — {datetime.date.today()}", "",
+             "*Computed by `pipeline/merge_export.py` from the ledger and result files.*", "",
+             f"- Sites in scope: **{len(in_scope)}**",
+             f"- Done (result saved, valid disposition): **{len(in_scope) - c['BLOCKED'] - c['PENDING']}**",
+             f"- Failed — BLOCKED: **{c['BLOCKED']}** · not run — PENDING: **{c['PENDING']}**", ""]
+    lines += ["| Disposition | Sites |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(c.items())]
+    lines += ["", f"Tier 1+2+3 + no-signal = {screened} (eligible screened); + excluded/blocked/pending = {len(in_scope)}",
+              "", f"- signals.csv rows: {len(signals)} · contacts.csv rows: {len(contacts)} · rows rejected by validation: {len(rejects)}"]
+    if problems:
+        lines += ["", "## Sites not done, and why", "", "| Site ID | Site | Status | Reason |", "|---|---|---|---|"]
+        lines += [f"| {s['site_id']} | {s['site_name']} | {s['disposition']} | {problems[s['site_id']]} |"
+                  for s in in_scope if s["site_id"] in problems]
+    full = collections.Counter(s["status"] for s in ledger)
+    lines += ["", f"Whole ledger: {len(ledger)} Site IDs → {dict(full)}"]
+    (out / "coverage_report.md").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--scope", default="scale_test"); ap.add_argument("--out", default="ca/out")
+    a = ap.parse_args(); main(a.scope, a.out)

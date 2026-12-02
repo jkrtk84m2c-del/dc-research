@@ -1,0 +1,2 @@
+# Sites owned by other channel managers: Site ID<TAB>reason
+1037	Chiquita Canyon Sanitary Landfill (19-AA-0052): other channel manager
