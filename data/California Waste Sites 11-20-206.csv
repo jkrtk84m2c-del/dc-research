@@ -1,0 +1,546 @@
+Site ID,SWIS Number,Site Name,Activity,Site Is Archived,Site Operational Status,Site Regulatory Status,Site Type,Latitude,Longitude,Point of Contact,Activity Is Archived,Activity Operational Status,Activity Regulatory Status,Activity Category,Activity Classification
+1,01-AA-0001,Turk Island Landfill,Solid Waste Disposal Site,No,Closed,Surrendered,Disposal Only,37.58538,-122.08529,Michael Clegg,No,Closed,Surrendered,Disposal,Solid Waste Disposal Site
+6,01-AA-0008,Tri Cities Recycling & Disposal Fac,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.49277,-121.99229,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+7,01-AA-0009,Altamont Landfill & Resource Recovery,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.75389,-121.65165,Alexis DeSchryver,No,Active,Permitted,Disposal,Solid Waste Facility
+8,01-AA-0010,Vasco Road Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.75333,-121.72333,Alexis DeSchryver,No,Active,Permitted,Disposal,Solid Waste Facility
+4142,01-CR-0042,Alameda Point OU4A (Former NAS Alameda),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.78639,-122.32861,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4165,01-CR-0045,Shepherd Canyon Park IDS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.8265,-122.201,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4170,01-CR-0046,City of Oakland 2001 IDS  (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.8,-122.26667,Michael Clegg,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4210,01-CR-0047,Dublin/Hacienda Incinerator Ash Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.70792,-121.89137,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+75,03-AA-0001,Amador Co SLF/Buena Vista Class II LF,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.30315,-120.91147,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+4163,03-CR-0026,Levaggi Dump Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.53861,-120.83806,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+108,04-AA-0002,Neal Road Recycling and Waste Facility,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,39.67425,-121.72929,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+153,05-AA-0014,Red Hill Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.07333,-120.49167,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+157,05-AA-0023,Rock Creek Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.03535,-120.8418,Benjamin On,No,Active,Permitted,Disposal,Solid Waste Facility
+4553,05-CR-0034,Mitchell Mill Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,38.37036,-120.45917,Michael Clegg,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+193,06-AA-0001,Evans Road Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.07096,-122.17156,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+194,06-AA-0002,Stonyford Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,39.36037,-122.54461,Benjamin On,No,Active,Permitted,Disposal,Solid Waste Facility
+216,07-AA-0001,West Contra Costa Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.972,-122.37639,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+217,07-AA-0002,Acme Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.02532,-122.0873,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+220,07-AA-0005,US Steel-Posco Industries-Pittsburg DS,Solid Waste Landfill,Yes,Closed,Unpermitted,Disposal Only,38.023,-121.8557,Michael Clegg,Yes,Closed,Unpermitted,Disposal,Solid Waste Facility
+228,07-AA-0032,Keller Canyon Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.99763,-121.93623,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+250,07-AC-0042,USS-Posco Industries Waste Mgmt Unit II,Solid Waste Landfill,No,Active,Exempt,Disposal Only,38.02633,-121.86496,Harprit Mattu,No,Active,Exempt,Disposal,Solid Waste Facility
+4132,07-CR-0042,Naval Fuel Depot Point Molate Site 1,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.9519,-122.41797,Michael Clegg,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4134,07-CR-0043,Point Molate IR Site 3,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.9519,-122.41797,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4208,07-CR-0044,Tidal Area Landfill at NWS Concord,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.05085,-122.03622,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4234,07-CR-0045,Taylor Blvd.Bridge Disposal Site - #30,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.04374,-122.03189,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4793,07-CR-0046,Cowell Ranch/J.Marsh St Hist Park (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.89246,-121.7233,Justin Vlach,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4904,07-CR-0047,Turtle Rock Ranch Dump (2136),Solid Waste Disposal Site,No,Inactive,Unpermitted,Disposal Only,37.86368,-121.9418,Michael Clegg,No,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+298,08-AA-0006,Crescent City Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.79444,-124.23056,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+312,09-AA-0003,Union Mine Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.648,-120.8298,Benjamin On,No,Active,Permitted,Disposal,Solid Waste Facility
+4228,09-CR-0031,Neilsen Road/Ridgeway IDS (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,38.74613,-120.61029,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4742,09-CR-0032,Desperado IDS (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,38.61273,-120.7076,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+347,10-AA-0004,City Of Clovis Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.943,-119.685,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+349,10-AA-0006,Coalinga Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.10972,-120.35918,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+352,10-AA-0009,American Avenue Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.66794,-120.13232,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+355,10-AA-0013,"Orange Avenue Disposal Service, Inc",Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.68694,-119.761,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+4258,10-CR-0075,Archie Crippen Excavation Fac. (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,36.74382,-119.9458,Elora Camacho,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+458,11-AA-0001,Glenn County Landfill ,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.63435,-122.28264,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+4298,11-CR-0014,Sacramento National Wildlife Refuge DS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,39.44748,-122.18144,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+494,12-AA-0005,Cummings Road Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,40.76349,-124.08887,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+544,12-CR-0004,Arcata Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.85639,-124.09333,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+545,12-CR-0005,Benbow Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.0625,-123.80992,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+547,12-CR-0007,Garberville Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.10439,-123.78669,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+548,12-CR-0008,Orick Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.27246,-124.08035,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+557,12-CR-0018,Kneeland Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.75667,-124.02028,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+558,12-CR-0019,Korbel Burn Dump,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,40.86667,-123.95,Angela Gomez,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+565,12-CR-0026,Shelter Cove Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.04369,-124.06492,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+571,12-CR-0032,Devil Creek Burn Dump,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,40.86667,-124.06667,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+577,12-CR-0038,Redwood Stump Disposal,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,41.28333,-124.05,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+578,12-CR-0039,Dinsmore Tee Pee Burn Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,40.47925,-123.57376,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+579,12-CR-0040,Fortuna Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.56774,-124.11289,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+581,12-CR-0042,Eyesee Road Mill Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.30593,-123.54942,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+582,12-CR-0043,Fickle Hill Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.82481,-124.00057,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+583,12-CR-0044,Petrolia Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.30106,-124.24979,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+587,12-CR-0048,Cummings Road Burn Ash Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.76288,-124.09043,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4196,12-CR-0053,Table Bluff Reservation IDS (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,40.68687,-124.2644,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+590,13-AA-0001,Imperial Solid Waste Site,Solid Waste Landfill,No,Closing,Permitted,Disposal Only,32.84552,-115.68112,Rachel Beck,No,Closing,Permitted,Disposal,Solid Waste Facility
+591,13-AA-0004,Calexico Solid Waste Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,32.6764,-115.54565,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+592,13-AA-0005,Ocotillo Solid Waste Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,32.77389,-115.9999,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+593,13-AA-0006,Holtville Solid Waste Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,32.84866,-115.27847,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+594,13-AA-0007,Palo Verde Solid Waste Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.39222,-114.75333,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+595,13-AA-0008,Brawley Solid Waste Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,32.99833,-115.53,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+596,13-AA-0009,Niland Solid Waste Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.27111,-115.49167,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+597,13-AA-0010,Hot Spa Solid Waste Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.41528,-115.67611,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+598,13-AA-0011,Salton City Solid Waste Site,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,33.22944,-115.98611,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+599,13-AA-0012,Picacho Cut And Fill Site,Solid Waste Landfill,No,Closing,Permitted,Disposal Only,32.8131,-114.62013,Gina Weber,No,Closing,Permitted,Disposal,Solid Waste Facility
+603,13-AA-0019,Imperial Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,32.8581,-115.52332,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+604,13-AA-0020,Cruickshank Road - City Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,32.81935,-115.51023,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+606,13-AA-0022,Desert Valley Company Monofill Facility ,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.08472,-115.82444,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+608,13-AA-0025,Newmont Gold Company-Mesquite Mine,Solid Waste Landfill,Yes,Closed,Exempt,Disposal Only,32.98643,-115.41818,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Facility
+609,13-AA-0026,Mesquite Regional Landfill,Solid Waste Landfill,No,Planned,Permitted,Disposal Only,33.05694,-114.99444,Gina Weber,No,Planned,Permitted,Disposal,Solid Waste Facility
+4273,13-CR-0028,"California RW, Inc. Bethencourt IDS 2136",Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,33.22806,-115.5203,Elora Camacho,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+644,14-AA-0001,Brockman Lane Caltrans Borrow Pit,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,37.36667,-118.4,Elora Camacho,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+645,14-AA-0002,Keeler Disposal Site,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,36.4934,-117.88403,Elora Camacho,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+646,14-AA-0003,Lone Pine Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.59421,-118.03495,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+647,14-AA-0004,Independence Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.7884,-118.17586,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+648,14-AA-0005,Bishop Sunland Solid Waste Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.32961,-118.40007,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+649,14-AA-0006,Shoshone Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.9708,-116.24444,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+650,14-AA-0007,Tecopa Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.85071,-116.18246,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+651,14-AA-0009,Union Carbide Corp (Tailings Pond),Solid Waste Disposal Site,No,Closing,Not Currently Regulated,Disposal Only,37.41667,-118.61667,Elora Camacho,No,Closing,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+652,14-AA-0010,Union Carbide Rovana Organic Dump,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.40917,-118.61083,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+653,14-AA-0011,Union Carbide Scheelite Dump,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.36667,-118.4,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+654,14-AA-0012,Cactus Flat Disposal Site,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,35.65,-117.66667,Elora Camacho,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+656,14-AA-0015,China Lake Nwc DS Unnamed Geothrmal Well,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,35.65,-117.66667,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+658,14-AA-0017,Homewood Canyon Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.925,-117.35333,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+659,14-AA-0018,Louisiana Pacific Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.81194,-117.8625,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+660,14-AA-0019,American Borate Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,36.33917,-116.60917,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+661,14-AA-0020,Deep Springs College Disposal Site,Solid Waste Disposal Site,No,Closed,Exempt,Disposal Only,37.36404,-117.98711,Elora Camacho,No,Closed,Exempt,Disposal,Solid Waste Disposal Site
+662,14-AA-0021,Deep Springs College Disposal Site,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,37.20659,-118.0195,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+663,14-AA-0022,Olancha-Cartago Disposal Site,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,36.29056,-117.99278,Elora Camacho,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+664,14-AA-0023,Sage Flat Road Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,36.20833,-118.01111,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+669,14-AA-0028,Big Pine Landfill,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.14556,-118.29194,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+670,14-AA-0029,Darwin Illegal Burn Dump,Solid Waste Disposal Site,No,Clean Closed,Unpermitted,Disposal Only,36.26115,-117.59347,Elora Camacho,No,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+672,14-CR-0001,Caltrans Olancha,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,36.2631,-118.00411,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+675,14-CR-0004,Inyo County Barlow Lane,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.33363,-118.42857,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+676,14-CR-0005,National Park Service-Stovepipe Wells,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,36.3,-116.41667,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+678,14-CR-0007,Inyo County Round Valley,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,37.41667,-118.61667,Elora Camacho,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+679,14-CR-0008,Inyo County Tecopa (Old),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.84652,-116.22487,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+680,14-CR-0009,Brockman Lane Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.39921,-118.4338,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+681,14-CR-0010,Round Valley Dump #1,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.44307,-118.60258,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+682,14-CR-0011,Inyo County Laws Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.40269,-118.33294,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+683,14-CR-0012,Charleston View Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.93679,-115.90687,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+684,14-CR-0015,CGEH-1 China Lake,Solid Waste Disposal Site,Yes,Closed,Not Currently Regulated,Disposal Only,35.65,-117.66667,Elora Camacho,Yes,Closed,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+685,14-CR-0016,Round Valley Dump #2,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.41667,-118.61667,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+687,14-CR-0018,Inyo County Old Shoshone,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.97024,-116.25849,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4135,14-CR-0020,Bartell Road IDS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.15917,-118.25584,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+690,15-AA-0002,"McKittrick, CJ SLF",Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.31727,-119.67821,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+693,15-AA-0044,Bakersfield Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,35.41418,-118.94949,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+694,15-AA-0045,Boron Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.99028,-117.6475,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+695,15-AA-0047,Buttonwillow Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.4121,-119.46678,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+698,15-AA-0050,Arvin Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.19047,-118.90981,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+699,15-AA-0051,Glennville Landfill,Solid Waste Landfill,No,Closed,Surrendered,Disposal Only,35.71993,-118.68282,Anne Charles,No,Closed,Surrendered,Disposal,Solid Waste Facility
+703,15-AA-0055,Kern Valley Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.70974,-118.4089,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+705,15-AA-0057,Shafter-Wasco Recycling & Sanitary LF,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.51042,-119.41085,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+706,15-AA-0058,Mojave-Rosamond Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.99336,-118.13881,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+707,15-AA-0059,Ridgecrest Recycling & Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.60254,-117.73755,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+709,15-AA-0061,Taft Recycling & Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.20377,-119.45314,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+710,15-AA-0062,Tehachapi Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.12362,-118.34031,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+714,15-AA-0067,North Belridge Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.52613,-119.78603,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+717,15-AA-0077,Arco Buena Fe Lease Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.12621,-119.48914,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+717,15-AA-0077,Arco Buena Fe Lease Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.12621,-119.48914,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+718,15-AA-0078,Arco Fairfield Lease Disposal Facility,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.24998,-119.57492,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+721,15-AA-0105,McKittrick Waste Treatment Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.2909,-119.63232,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+723,15-AA-0150,"Main Base Sanitary Landfill, Edwards AFB",Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.95605,-117.95627,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+724,15-AA-0151,Edwards AFB-Rpll/Phillips Lab LF,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.92407,-117.68649,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+726,15-AA-0154,Monolith Portland Cement Co Landfill,Solid Waste Landfill,Yes,Planned,Not Currently Regulated,Disposal Only,35.12525,-118.37637,Isabelle Maalouf,Yes,Planned,Not Currently Regulated,Disposal,Solid Waste Facility
+742,15-AA-0273,Bakersfield Metropolitan (Bena) SLF,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.34467,-118.7595,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+744,15-AA-0278,U.S. Borax Inc-Gangue/Refuse Waste Pile,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.04585,-117.70987,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+754,15-AA-0304,Unified Recycling Company,Solid Waste Disposal Site,No,Inactive,Unpermitted,Disposal Only,35.35514,-119.63567,Angela Gomez,No,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+758,15-AA-0308,Lost Hills Environmental Waste Facility,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.63707,-119.76615,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+775,15-AA-0337,Lokern Farms,Solid Waste Landfill,Yes,Clean Closed,Unpermitted,Disposal Only,35.3981,-119.718,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Facility
+794,15-AA-0364,CCI Wastewater Treatment Plant Landfill,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.11558,-118.5769,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4197,15-AA-0373,"Resource Renewal Technology, Inc.",Solid Waste Disposal Site,No,Inactive,Unpermitted,Disposal Only,35.05861,-119.35587,Angela Gomez,No,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+4272,15-AA-0377,"Los Angeles Waste Industries, Inc.",Solid Waste Disposal Site,Yes,Clean Closed,TBD (Pending Investigation) ,Disposal Only,35.73204,-119.3795,Angela Gomez,Yes,Clean Closed,To Be Determined,Disposal,Solid Waste Disposal Site
+5036,15-AA-0398,"Hondo Chemical, Inc.",Solid Waste Disposal Site,No,Inactive,Unpermitted,Disposal Only,35.35225,-119.23214,Angela Gomez,No,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+827,15-CR-0027,Shafter #1 Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.46983,-119.348,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+830,15-CR-0030,Tehachapi #1 Bd,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.1087,-118.4347,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+834,15-CR-0034,Valley Acres/Dustin Acres Bd,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.21,-119.3945,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+835,15-CR-0035,Wasco Bd,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.5926,-119.38616,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+836,15-CR-0036,Weldon #1 Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.65455,-118.2884,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+837,15-CR-0037,Weldon #2 Bd,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,35.6136,-118.2407,Angela Gomez,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+845,15-CR-0045,Taft City Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.14853,-119.44847,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+891,15-CR-0096,Franklin Field Burn Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.15206,-119.43947,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+892,15-CR-0097,Bitterwater Creek Pumping St.Burn Dump,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.55,-120.08333,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+893,15-CR-0098,CCI Main Landfill,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.11667,-118.566,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+894,15-CR-0099,Tehachapi Women`s Prison Burn Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.09888,-118.56096,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+895,15-CR-0100,Watson - Breckinridge Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.39841,-118.8084,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4268,15-CR-0101,Billy Gladden Trucking Disposal Site,Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,35.4651,-119.268,Angela Gomez,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+4270,15-CR-0102,Schweitzer Construction Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.2736,-119.0638,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4489,15-CR-0103,Red Rock Canyon State Park IDS (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.37428,-117.99051,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4548,15-CR-0104,Stonybrook Illegal Disposal Sites (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.22281,-118.55546,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4576,15-CR-0105,Ma`a putts Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.13316,-118.33667,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+898,16-AA-0004,Avenal Regional Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.01195,-120.11535,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+902,16-AA-0009,Hanford Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.30907,-119.59573,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+906,16-AA-0013,Mustang Hill Landfill,Solid Waste Landfill,Yes,Planned,Surrendered,Disposal Only,35.99482,-119.99583,Harprit Mattu,Yes,Planned,Surrendered,Disposal,Solid Waste Facility
+912,16-AA-0021,"CWMI, KHF (MSW Landfill B-19)",Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.96561,-120.01242,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+4563,16-AA-0027,"Chemical Waste Management, Inc.Unit B-17",Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.95904,-120.01606,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+930,17-AA-0001,Eastlake Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.9531,-122.59969,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+4190,17-CR-0020,City of Clearlake Cleanup Grant (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,38.95,-122.63333,Michael Clegg,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+957,18-AA-0004,Madeline Disposal Facility,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.05011,-120.45461,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+958,18-AA-0005,Ravendale Disposal,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,40.79222,-120.37083,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+959,18-AA-0006,Spaulding Disp Fac Transfer Stn,Solid Waste Disposal Site,No,Active,Notification,Both Disposal and Non-Disposal,40.64333,-120.77333,Kelsey Orr,No,Absorbed,Pre-regulations,Disposal,Solid Waste Disposal Site
+962,18-AA-0009,Bass Hill Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,40.35281,-120.55508,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+963,18-AA-0010,Westwood Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,40.318,-121.02272,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+964,18-AA-0011,Herlong Disposal Facility (Landfill),Solid Waste Landfill,No,Closed,Permitted,Disposal Only,40.13669,-120.17019,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+966,18-AA-0013,Sierra Army Depot,Solid Waste Landfill,No,Active,Permitted,Disposal Only,40.16278,-120.15889,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+997,19-AA-0009,Antelope Valley Public Landfill I,Solid Waste Landfill,Yes,Absorbed,Permitted,Disposal Only,34.57033,-118.15049,Lor Xiong,Yes,Absorbed,Permitted,Disposal,Solid Waste Facility
+998,19-AA-0010,U.S.Steel Corp. Dump,Solid Waste Disposal Site,Yes,Clean Closed,Pre-regulation,Disposal Only,33.84,-118.31722,Angela Gomez,Yes,Clean Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+999,19-AA-0011,Compton Solid Waste Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.8875,-118.25972,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1000,19-AA-0012,Scholl Canyon Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.1575,-118.19556,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1002,19-AA-0014,Vail Street Dump AKA Bethlehem Steel DS,Solid Waste Disposal Site,Yes,Closed,Permitted,Disposal Only,34.02139,-118.12944,Angela Gomez,Yes,Closed,Permitted,Disposal,Solid Waste Disposal Site
+1003,19-AA-0015,Spadra Sanitary Landfill #2,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.04111,-117.82444,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1025,19-AA-0040,Burbank Landfill Site No. 3,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.21018,-118.31192,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1035,19-AA-0050,Lancaster Landfill and Recycling Center,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.7474,-118.1165,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1037,19-AA-0052,Chiquita Canyon Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.4295,-118.64661,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1038,19-AA-0053,Puente Hills Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.02033,-118.00604,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1041,19-AA-0056,Calabasas Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.15125,-118.72005,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1042,19-AA-0057,Pitchess Honor Ranch Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.46142,-118.59011,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1046,19-AA-0061,Pebbly Beach (Avalon) Disposal Site,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,33.333,-118.31,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1047,19-AA-0062,Two Harbors Landfill Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.43654,-118.5058,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1048,19-AA-0063,San Clemente Island Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,32.96474,-118.53652,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1130,19-AA-0820,Lopez Canyon Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.29371,-118.39155,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1156,19-AA-0853,Sunshine Canyon SLF County Extension,Solid Waste Landfill,Yes,Absorbed,Permitted,Disposal Only,34.33,-118.52,Lor Xiong,Yes,Absorbed,Permitted,Disposal,Solid Waste Facility
+4452,19-AA-1071,Aggregate Recycling Sys./La Montana 2136,Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,33.98506,-118.2345,Angela Gomez,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+4702,19-AA-2000,Sunshine Canyon City/County Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.32731,-118.51489,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+4304,19-AA-5075,Claremont Colleges DS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.10462,-117.70511,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4357,19-AA-5088,Leinard Flynn . CalTrans Site 17,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.92957,-118.29611,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4356,19-AA-5291,Courtland Avenue Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.91672,-118.18086,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4355,19-AA-5293,Dairy Valley Reclamation,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.84946,-118.06252,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4354,19-AA-5294,Daley Trailer Camp Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.90969,-118.30106,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4358,19-AA-5336,Standard Oil of California,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.03234,-118.08697,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1296,19-AA-5350,City Of Santa Monica Landfill #2,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.0269,-118.4686,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1306,19-AA-5369,Huntington Park City Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.97389,-118.20611,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1312,19-AA-5378,Gardena Senior Housing,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.8762,-118.2967,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4322,19-AA-5380,General Tile,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.9214,-118.41026,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1332,19-AA-5556,State Of Ca Hwy Rd Maint AKA Caltrans Du,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.9731,-118.1215,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1364,19-AA-5624,Antelope Valley Public Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.56975,-118.15208,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1371,19-AA-5679,Maechlan Ranch,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,34.1307,-117.8146,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4171,19-AA-5741,City of Pomona IDS (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,34.06667,-117.75,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4209,19-AA-5745,Jackrabbit Flat IDS,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,34.54269,-117.91411,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4231,19-AA-5756,Billingsley IDS (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,34.61217,-117.67306,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4423,19-AA-5757,Smith and Thompson IDS,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,34.65287,-118.13187,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4854,19-AA-5760,Roaring Canyon IDS,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.33091,-118.31197,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5806,19-AA-5765,Ana G Ramirez Unpermitted Disposal Site,Solid Waste Landfill,No,Active,Unpermitted,Disposal Only,34.58732,-117.98597,Angela Gomez,No,Active,Unpermitted,Disposal,Solid Waste Facility
+5812,19-AA-5766,WPL Holdings LLC Unpermitted Disposal Site,Solid Waste Landfill,No,Active,Unpermitted,Disposal Only,34.48529,-117.94317,Angela Gomez,No,Active,Unpermitted,Disposal,Solid Waste Facility
+4320,19-AC-5004,North Avnue Dump / Osborn Construction D,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.1663,-118.0903,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4318,19-AC-5006,Pasadena City Landfill aka Rose Bowl Dum,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.15332,-118.1664,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1395,19-AF-0001,BKK Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.03354,-117.90483,Phillip Kovacs,No,Closed,Permitted,Disposal,Solid Waste Facility
+1399,19-AH-0001,Savage Canyon Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.9799,-118.0171,Lor Xiong,No,Active,Permitted,Disposal,Solid Waste Facility
+1400,19-AH-5004,Guirado Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.0036,-118.0631,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1401,19-AI-0001,Norwalk Dump Company,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,33.91111,-118.04444,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+1404,19-AI-5000,Kobra Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.9233,-118.0581,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1406,19-AI-5008,Kalico #2 - Neville Chemical,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.9154,-118.0609,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1407,19-AI-5009,Kalico #3 aka Norwalk Dump#3,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.9214,-118.0581,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1410,19-AI-5016,Waste Disposal Inc,Solid Waste Disposal Site,Yes,Closed,Permitted,Disposal Only,33.9485,-118.0584,Angela Gomez,Yes,Closed,Permitted,Disposal,Solid Waste Disposal Site
+1424,19-AK-0084,Paramount Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.85606,-118.15833,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1428,19-AK-5005,Crosby & Overton Transportation Co.,Solid Waste Landfill,Yes,Planned,Proposed,Disposal Only,33.8615,-118.15533,Lor Xiong,Yes,Planned,Proposed,Disposal,Solid Waste Facility
+1430,19-AK-5007,Long Beach Disposal,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.78187,-118.20944,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1432,19-AK-5010,"Weissker, Herman Inc.",Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.81222,-118.17523,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1433,19-AK-5011,US Naval Base Terminal Island(The Mole),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.7441,-118.2216,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1434,19-AK-5012,Ascon Construction - Long Beach,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.807,-118.18406,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1435,19-AK-5013,Monsanto-Long Beach,Solid Waste Disposal Site,Yes,Closed,Not Currently Regulated,Disposal Only,33.868,-118.158,Angela Gomez,Yes,Closed,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+1439,19-AK-5018,Woolner Oil Company,Solid Waste Disposal Site,No,Closed,TBD (Pending Investigation) ,Disposal Only,33.80822,-118.185,Angela Gomez,No,Closed,To Be Determined,Disposal,Solid Waste Disposal Site
+1441,19-AK-5020,Queen Mary,Solid Waste Disposal Site,Yes,Closed,TBD (Pending Investigation) ,Disposal Only,33.7509,-118.18922,Angela Gomez,Yes,Closed,To Be Determined,Disposal,Solid Waste Disposal Site
+1443,19-AK-5022,Coverstreet Stockpile,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.829,-118.165,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1447,19-AK-5026,Paramount Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.82833,-118.16611,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1456,19-AQ-0011,Gardena Valley #5 (Golden Eagle),Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.8421,-118.2823,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1459,19-AQ-0014,BKK Public Dump -Carson,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.85056,-118.27778,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1478,19-AQ-5034,Johns-Manvill Carson Plant,Solid Waste Disposal Site,Yes,Closed,Not Currently Regulated,Disposal Only,33.83333,-118.28333,Angela Gomez,Yes,Closed,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+1479,19-AQ-5037,Southwest Steel Rolling Mills #1,Solid Waste Disposal Site,No,Clean Closed,Unpermitted,Disposal Only,34.42824,-118.4698,Angela Gomez,No,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1491,19-AR-0002,Sunshine Canyon City Landfill Unit 2,Solid Waste Disposal Site,Yes,Absorbed,Permitted,Disposal Only,34.315,-118.515,Theodore Tasiopoulos,Yes,Absorbed,Permitted,Disposal,Solid Waste Disposal Site
+1491,19-AR-0002,Sunshine Canyon City Landfill Unit 2,Solid Waste Landfill,Yes,Absorbed,Permitted,Disposal Only,34.315,-118.515,Theodore Tasiopoulos,Yes,Absorbed,Permitted,Disposal,Solid Waste Facility
+1497,19-AR-0008,Bradley Landfill West And West Extension,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.23993,-118.38484,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+4776,19-AR-1238,City of Los Angeles multiple IDS (2136),Solid Waste Disposal Site,No,Clean Closed,Unpermitted,Disposal Only,34.05,-118.25,Angela Gomez,No,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4288,19-AS-5001,South  Pasadena City Dump,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.1255,-118.1453,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5124,19-CR-0829,Hellen Keller Park,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.91667,-118.28333,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4179,19-CR-5518,Palmdale Air Force Plant 42 OU3 Site18,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.61648,-118.10905,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4180,19-CR-5519,Palmdale Air Force Plant 42 OU3-Site 27,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.61648,-118.10905,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1701,20-AA-0002,Fairmead Solid Waste Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.06468,-120.1991,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+4145,20-CR-0013,Chukchansi  Indian IDS,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.23444,-119.70695,,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4151,20-CR-0014,Oakhurst Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,37.36,-119.64361,,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4905,20-CR-0015,Ahwahnee Hills Regional Park (2136),Solid Waste Disposal Site,Yes,Inactive,Unpermitted,Disposal Only,37.3795,-119.7314,,Yes,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+1727,21-AA-0001,Redwood Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.16564,-122.56835,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+1728,21-AA-0002,West Marin Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.09595,-122.78883,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+1761,22-AA-0001,Mariposa County Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.50432,-120.0058,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+1791,23-AA-0008,Laytonville Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.67108,-123.50748,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+1800,23-AA-0018,South Coast Solid Waste Site,Solid Waste Landfill,No,Inactive,Permitted,Disposal Only,38.83045,-123.5432,Alexis DeSchryver,No,Inactive,Permitted,Disposal,Solid Waste Facility
+1801,23-AA-0019,Ukiah Solid Waste Disposal Site,Solid Waste Landfill,No,Inactive,Permitted,Disposal Only,39.16944,-123.16417,Alexis DeSchryver,No,Inactive,Permitted,Disposal,Solid Waste Facility
+4192,23-CR-0044,Mt. View / Philo Greenwood Rds IDS (2136,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,39.08639,-123.47972,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1863,24-AA-0001,Highway 59 Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.4038,-120.49826,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+1864,24-AA-0002,Billy Wright Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.03866,-120.97099,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+1867,24-AA-0008,Calaveras Materials Inc.Western Stone DS,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,37.46996,-120.50282,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4445,24-CR-0024,Bird Land Illegal Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,36.98745,-120.70283,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1908,25-AA-0001,Alturas Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,41.45861,-120.56556,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+1911,25-AA-0004,Lake City Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.37,-120.08303,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+1931,25-CR-0002,Newell Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.88208,-121.35762,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1932,25-CR-0003,Canby Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.22833,-120.45,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4183,25-CR-0008,Historic Lake City Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.62944,-120.13817,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+1939,26-AA-0001,Walker Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.5545,-119.4548,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+1940,26-AA-0002,Bridgeport Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.26979,-119.21599,Rachel Beck,Yes,Closed,Permitted,Disposal,Solid Waste Facility
+1941,26-AA-0003,Pumice Valley Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.90694,-119.06528,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+1942,26-AA-0004,Benton Crossing Landfill,Solid Waste Landfill,No,Closing,Permitted,Disposal Only,37.68748,-118.78128,Rachel Beck,No,Closing,Permitted,Disposal,Solid Waste Facility
+1943,26-AA-0005,Chalfant Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.60559,-119.45799,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+4144,26-CR-0016,Crowley Lake Resort IDS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.57639,-118.73805,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4551,26-CR-0017,Katherine Vaughan IDS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.51004,-119.47183,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+1969,27-AA-0003,Lewis Road Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.88083,-121.69944,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+1971,27-AA-0005,Johnson Canyon Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,36.53167,-121.40667,Alexis DeSchryver,No,Active,Permitted,Disposal,Solid Waste Facility
+1972,27-AA-0006,Jolon Road Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.15943,-121.1454,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+1973,27-AA-0007,Crazy Horse Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.803,-121.61836,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+1976,27-AA-0010,Monterey Peninsula Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,36.70961,-121.76223,Alexis DeSchryver,No,Active,Permitted,Disposal,Solid Waste Facility
+4194,27-CR-0009,Crazy Horse Abandoned D. S.  (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,36.79667,-121.62166,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4487,27-CR-0011,Calabrese Property Burn Dump (2136),Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,36.625,-121.84278,Angela Gomez,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+4488,27-CR-0012,"Marks Ranch, IDS (2136)",Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,36.60638,-121.68418,Angela Gomez,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+2014,28-AA-0001,American Canyon Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.18056,-122.27556,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2015,28-AA-0002,Clover Flat Resource Recovery Park,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.584,-122.534,Benjamin On,No,Active,Permitted,Disposal,Solid Waste Facility
+2016,28-AA-0003,Berryessa Garbage Service Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.452,-122.1829,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2052,29-AA-0014,Alcalde Extention Illegal Disposal Site,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,39.1924,-121.11751,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2059,29-CR-0006,Candy Apple Construction,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,39.17785,-121.10576,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4243,29-CR-0024,Bear River High School DS,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,39.04732,-121.07279,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4278,29-CR-0026,Litchfield C and D Disposal Site,Solid Waste Disposal Site,Yes,Closed,Excluded,Disposal Only,39.22039,-121.01597,Angela Gomez,Yes,Closed,Excluded,Disposal,Solid Waste Disposal Site
+4396,29-CR-0029,Old Truckee Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,39.33479,-120.1767,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4825,29-CR-0033,Quinn Ranch Disposal Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,39.42561,-120.78112,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2078,30-AB-0012,Shell Processing Facility,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,33.66667,-117.98333,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+2082,30-AB-0016,Olinda Sanitary Landfill,Solid Waste Disposal Site,Yes,Closed,Permitted,Disposal Only,33.93667,-117.83833,Elora Camacho,Yes,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2083,30-AB-0017,Coyote Canyon Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.63041,-117.84351,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2084,30-AB-0018,Santiago Canyon Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.77639,-117.74111,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2085,30-AB-0019,Prima Deshecha Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.48654,-117.62491,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2086,30-AB-0026,City Of Huntington Beach Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.7074,-117.9981,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2088,30-AB-0028,Orange Co San Dist Sludge Processing Fac,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.66667,-117.81667,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2089,30-AB-0029,Los Alamitos JFTB Landfills,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,33.78901,-118.0663,Elora Camacho,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2093,30-AB-0035,Olinda Alpha Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.934,-117.841,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2095,30-AB-0166,Sparks-Rains LF,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.832,-117.98943,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2103,30-AB-0360,Frank R. Bowerman Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.71809,-117.70331,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+4719,30-AB-0406,Prima Deshecha Trash Removal Grant 2136,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.44154,-117.6452,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5577,30-AB-0472,Rio Santiago,Solid Waste Landfill,No,Active,Unpermitted,Disposal Only,33.8145,-117.787,Elora Camacho,No,Active,Unpermitted,Disposal,Solid Waste Facility
+4148,30-CR-0165,Anomaly Area 3 (MCAS El Toro MSC R1),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.68249,-117.71106,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4152,30-CR-0166,Seal Beach Naval Weapons Station Site 5,Solid Waste Disposal Site,Yes,Clean Closed,Pre-regulation,Disposal Only,33.74167,-118.08611,Elora Camacho,Yes,Clean Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4720,30-CR-0167,Prima Deshecha Trash Removal Grant 2136,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,33.44154,-117.6452,Elora Camacho,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2270,31-AA-0110,Roseville Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,38.76318,-121.26012,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2272,31-AA-0140,Loomis Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,38.8204,-121.17568,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2273,31-AA-0210,Western Regional Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.83583,-121.34472,Benjamin On,No,Active,Permitted,Disposal,Solid Waste Facility
+2275,31-AA-0310,Auburn Sanitary Landfill Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.95526,-121.09086,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2276,31-AA-0520,Meadow Vista Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,39.02389,-121.02408,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2277,31-AA-0530,Clipper Creek,Solid Waste Landfill,No,Closed,Unpermitted,Disposal Only,38.97525,-120.84577,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Facility
+2278,31-AA-0540,Foresthill Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,38.99965,-120.84577,Angela Gomez,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2279,31-AA-0550,City Of Colfax Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.0924,-120.9408,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+2280,31-AA-0560,Eastern Regional Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.29556,-120.21537,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+4176,31-CR-0025,Dutch Flat Diggins IDS,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,39.20812,-120.8402,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4403,31-CR-0026,Rocklin PD Quarry Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.78834,-121.23334,Angela Gomez,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2321,32-AA-0007,City Of Portola Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.95306,-121.03389,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2322,32-AA-0008,Gopher Hill Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.95681,-121.04108,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+2323,32-AA-0009,Chester Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,40.32667,-121.13833,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+2328,32-AA-0020,Crescent Mills Lumbermill (1&2),Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.09688,-120.90943,Michael Clegg,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2342,32-CR-0007,Canyon Dam LF,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,40.16532,-121.08246,Michael Clegg,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4124,32-CR-0029,Graeagle #2 (Greaegle Meadows),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,39.77308,-120.61755,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2367,33-AA-0006,Badlands Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.95349,-117.11758,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2368,33-AA-0007,Lamb Canyon Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.88389,-116.99722,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2369,33-AA-0008,Double Butte Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.71862,-117.10652,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2370,33-AA-0009,Mead Valley Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.79745,-117.28602,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2372,33-AA-0011,Edom Hill Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.87754,-116.4372,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2373,33-AA-0012,Coachella Valley Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.72606,-116.14358,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2374,33-AA-0013,Anza Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.53619,-116.62633,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2376,33-AA-0015,Oasis Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.43923,-116.0818,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2377,33-AA-0016,Desert Center Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.77754,-115.40867,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2378,33-AA-0017,Blythe Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.70478,-114.62673,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2380,33-AA-0020,Panorama Dump Site,Solid Waste Landfill,Yes,Inactive,Surrendered,Disposal Only,33.96667,-117.36667,Theodore Tasiopoulos,Yes,Inactive,Surrendered,Disposal,Solid Waste Facility
+2382,33-AA-0024,Rube Tucker Landfill,Solid Waste Disposal Site,No,Closed,Exempt,Disposal Only,33.87584,-117.5442,Angela Gomez,No,Closed,Exempt,Disposal,Solid Waste Disposal Site
+2391,33-AA-0060,Riverside Sand Company,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,33.96667,-117.48333,Angela Gomez,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+2392,33-AA-0067,Twin Pines Ranch Disposal Site,Solid Waste Disposal Site,Yes,Clean Closed,Exempt,Disposal Only,33.93333,-116.86667,Angela Gomez,Yes,Clean Closed,Exempt,Disposal,Solid Waste Disposal Site
+2394,33-AA-0069,Metropolitan Water District,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,33.7,-117.08333,Angela Gomez,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+2395,33-AA-0070,Sage Farm Disposal Site,Solid Waste Disposal Site,No,Active,Exempt,Disposal Only,33.46569,-116.93066,Theodore Tasiopoulos,No,Active,Exempt,Disposal,Solid Waste Disposal Site
+2396,33-AA-0071,Mecca II Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.57194,-116.00306,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2397,33-AA-0073,Inland Concrete Enterprises,Solid Waste Landfill,Yes,Inactive,Excluded,Disposal Only,33.96667,-117.36667,Theodore Tasiopoulos,Yes,Inactive,Excluded,Disposal,Solid Waste Facility
+2402,33-AA-0217,El Sobrante Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.79923,-117.46786,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+2412,33-AA-0228,Eagle Mountain Landfill,Solid Waste Landfill,Yes,Planned,Surrendered,Disposal Only,33.71667,-115.4,Theodore Tasiopoulos,Yes,Planned,Surrendered,Disposal,Solid Waste Facility
+2413,33-AA-0231,Philadelphia Recycling Mine,Solid Waste Disposal Site,No,Active,Notification,Disposal Only,34.03347,-117.54655,Theodore Tasiopoulos,No,Absorbed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2414,33-AA-0232,Esparanza Rd Illegal Dump Site,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.97877,-117.31944,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2432,33-AA-0260,Road Runner Ranch,Solid Waste Disposal Site,Yes,Abandoned,Unpermitted,Disposal Only,33.56667,-116.06667,Angela Gomez,Yes,Abandoned,Unpermitted,Disposal,Solid Waste Disposal Site
+2444,33-AA-0276,David Cervantez LF,Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,33.71667,-116.21667,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2445,33-AA-0277,House Of Agape Missions DS,Solid Waste Landfill,Yes,Clean Closed,Unpermitted,Disposal Only,33.66667,-117.33333,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Facility
+4498,33-CR-0059,Site Y - Camp Haan,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.8665,-117.26662,Angela Gomez,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4669,33-CR-0062,Lawson Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.54873,-116.1105,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4964,33-CR-0064,Cal-Citrus State Historic Park (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,33.89589,-117.4201,Angela Gomez,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2507,34-AA-0001,Sacramento County Landfill (Kiefer),Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.51667,-121.18667,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+2513,34-AA-0007,Dixon Pit Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.43333,-121.369,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+2517,34-AA-0012,White Rock Road Disposal Site - North,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.59848,-121.18549,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2524,34-AA-0020,L and D Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.528,-121.378,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+2527,34-AA-0029,EchoWater Resource Recovery Facility - Closed Grit & Screenings Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.445,-121.46778,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+2537,34-AA-0186,Silva Ranch Biosolids Project,Solid Waste Disposal Site,Yes,Active,Proposed,Disposal Only,38.3,-121.23333,Lauren Grant,Yes,Active,Unpermitted,Disposal,Solid Waste Disposal Site
+4153,34-CR-0001,Phoebe Hearst School Landfill,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,38.55861,-121.43166,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2583,35-AA-0001,John Smith Road Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.82476,-121.32316,Kassandra Pay,No,Active,Permitted,Disposal,Solid Waste Facility
+2591,35-AA-0011,Circle A Ranch,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,35.49591,-116.14161,Kassandra Pay,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+4384,35-CR-0054,New Idria Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,36.41963,-120.67425,Kassandra Pay,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2626,36-AA-0001,USMC - Yermo Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.86933,-116.94613,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2627,36-AA-0002,"Pfizer, Inc. Lucerne Valley Inert D.S.",Solid Waste Landfill,Yes,Inactive,Exempt,Disposal Only,34.55078,-116.89106,Megan Emslander,Yes,Inactive,Exempt,Disposal,Solid Waste Facility
+2628,36-AA-0003,Metro Water Dist - Iron Mountain,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.14574,-115.10972,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2629,36-AA-0004,Fort Irwin Road Disposal Site,Solid Waste Disposal Site,Yes,Closed,TBD (Pending Investigation) ,Disposal Only,34.5419,-116.552,,Yes,Closed,To Be Determined,Disposal,Solid Waste Disposal Site
+2637,36-AA-0017,California Street Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.08861,-117.221,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2643,36-AA-0028,Oro Grande Kiln Waste Dust Dump,Solid Waste Landfill,No,Active,Exempt,Disposal Only,34.60766,-117.32867,Megan Emslander,No,Active,Exempt,Disposal,Solid Waste Facility
+2646,36-AA-0039,Newberry Springs Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.81,-116.645,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2648,36-AA-0041,Trona-Argus Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.75416,-117.39343,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2651,36-AA-0044,Phelan Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.43817,-117.60955,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2652,36-AA-0045,Victorville Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.59333,-117.27,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2653,36-AA-0046,Barstow Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.83617,-117.01773,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2654,36-AA-0047,Yermo Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.86265,-116.95502,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2655,36-AA-0048,Apple Valley Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.49702,-117.10887,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2656,36-AA-0049,Baker Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.2339,-116.05897,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2657,36-AA-0050,Hesperia Solid Waste Disposal Facility,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.34728,-117.3483,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2658,36-AA-0051,Colton Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.04538,-117.3459,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2659,36-AA-0052,Yucaipa Refuse Disposal Site,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,34.0437,-117.0643,,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2661,36-AA-0054,Milliken Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.03796,-117.5661,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2662,36-AA-0055,Mid-Valley Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.14328,-117.42752,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2663,36-AA-0056,Big Bear Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.30603,-116.81992,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2664,36-AA-0057,Landers Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.23776,-116.36983,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2665,36-AA-0058,Morongo Disposal Site,Solid Waste Landfill,No,Closed,Surrendered,Disposal Only,34.05644,-116.55771,"Frank Davies, Jr.",No,Closed,Surrendered,Disposal,Solid Waste Facility
+2667,36-AA-0060,Twentynine Palms Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.1194,-115.96349,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2668,36-AA-0061,Lenwood-Hinkley Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.93962,-117.10701,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2669,36-AA-0062,Lucerne Valley Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.4307,-116.8542,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2673,36-AA-0067,USMC - 29 Palms Disposal Facility,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.24833,-116.06417,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2674,36-AA-0068,Fort Irwin Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.26589,-116.66233,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2678,36-AA-0074,Mitsubishi Cement Cushenbury Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.34986,-116.84639,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2679,36-AA-0076,George AFB Disposal Area B-1,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,34.5811,-117.39732,,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2685,36-AA-0084,Goldstone-Echo Class III Closed Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.3054,-116.79893,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+2687,36-AA-0086,Havasu Palms Disposal Site,Solid Waste Disposal Site,Yes,To be Determined,Not Currently Regulated,Disposal Only,34.59581,-114.56063,,Yes,To Be Determined,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+2688,36-AA-0087,San Timoteo Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.01283,-117.21477,Megan Emslander,No,Active,Permitted,Disposal,Solid Waste Facility
+2691,36-AA-0250,City Of Rialto Disposal Site,Solid Waste Landfill,Yes,Clean Closed,Exempt,Disposal Only,34.13066,-117.39072,,Yes,Clean Closed,Exempt,Disposal,Solid Waste Facility
+2693,36-AA-0287,George AFB (LF-12) Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.59056,-117.361,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2723,36-AA-0336,Bolo Station Landfill -Rail Cycle-,Solid Waste Landfill,Yes,Planned,Proposed,Disposal Only,34.55,-115.73333,Megan Emslander,Yes,Planned,Proposed,Disposal,Solid Waste Facility
+2732,36-AA-0347,City Of Upland Street Sweeping Debris,Solid Waste Landfill,Yes,Active,Exempt,Disposal Only,35.75708,-117.38099,Megan Emslander,Yes,Active,Exempt,Disposal,Solid Waste Facility
+2734,36-AA-0352,Joshua Tree Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.15126,-116.32594,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2766,36-AA-0405,Searles Valley Minerals Borrower Pit DS,Solid Waste Disposal Site,No,Closed,Exempt,Disposal Only,35.75706,-117.38147,,No,Closed,Exempt,Disposal,Solid Waste Disposal Site
+2786,36-CR-0010,Cedar Springs Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.29966,-117.32433,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2788,36-CR-0012,Church Street Landfill,Solid Waste Disposal Site,Yes,Closed,Pre-regulation,Disposal Only,34.06667,-117.16667,,Yes,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2790,36-CR-0014,Cooley Ranch Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.0434,-117.32536,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2799,36-CR-0023,George AFB Southeast Disposal Area(SEDA),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.55925,-117.35985,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2801,36-CR-0025,Guyaux Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.05368,-117.32218,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2805,36-CR-0029,Leach Lake Range Disposal Site,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,35.59683,-116.70711,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2818,36-CR-0043,Wrightwood Old Burn Dumpsite,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,34.35655,-117.61411,,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2839,36-CR-0064,George AFB Construction Debris (DP-03),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.60457,-117.36372,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4127,36-CR-0079,MCLB Barstow CAOC 20,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.86867,-116.68395,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4128,36-CR-0080,MCLB Barstow CAOC 23,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.88692,-116.86703,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4129,36-CR-0081,MCLB Barstow CAOC 7,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.89701,-116.86192,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4149,36-CR-0083,Route 66 Disposal Sites (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,34.55,-115.73333,,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4182,36-CR-0084,Mojave National Preserve IDS (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,35.17639,-115.50916,,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4259,36-CR-0085,Fort Irwin (FTIR) -002,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.2689,-116.66599,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4260,36-CR-0086,Fort Irwin (FTIR) -003,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.2632,-116.65739,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4261,36-CR-0087,Fort Irwin (FTIR) -004,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,35.26607,-116.6641,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4327,36-CR-0088,KARDOS Illegal Disposal Site (IDS),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,34.22326,-117.40753,,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2858,37-AA-0005,Ramona Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.0863,-116.8619,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+2859,37-AA-0006,Borrego Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.24667,-116.29333,Cody Oquendo,No,Active,Permitted,Disposal,Solid Waste Facility
+2860,37-AA-0007,Descanso Sanitary Landfill,Solid Waste Disposal Site,No,Clean Closed,Permitted,Disposal Only,32.8043,-116.65018,Elora Camacho,No,Clean Closed,Permitted,Disposal,Solid Waste Disposal Site
+2861,37-AA-0008,San Marcos Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,33.08882,-117.19703,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+2862,37-AA-0009,Otay Sanitary Landfill,Solid Waste Landfill,Yes,Absorbed,Permitted,Disposal Only,32.60333,-117.01667,Cody Oquendo,Yes,Absorbed,Permitted,Disposal,Solid Waste Facility
+2863,37-AA-0010,Otay Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,32.60333,-117.005,Cody Oquendo,No,Active,Permitted,Disposal,Solid Waste Facility
+2868,37-AA-0020,West Miramar Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,32.856,-117.162,Cody Oquendo,No,Active,Permitted,Disposal,Solid Waste Facility
+2871,37-AA-0023,Sycamore Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,32.86232,-117.02538,Cody Oquendo,No,Active,Permitted,Disposal,Solid Waste Facility
+2879,37-AA-0032,Gregory Canyon Landfill,Solid Waste Landfill,Yes,Planned,Surrendered,Disposal Only,33.34777,-117.11756,Cody Oquendo,Yes,Planned,Surrendered,Disposal,Solid Waste Facility
+2880,37-AA-0033,South Miramar Sanitary Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,32.83667,-117.15333,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2899,37-AA-0901,Box Canyon Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,33.3,-117.345,Elora Camacho,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+2900,37-AA-0902,San Onofre Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,33.39667,-117.54028,Cody Oquendo,No,Active,Permitted,Disposal,Solid Waste Facility
+2901,37-AA-0903,Las Pulgas Landfill,Solid Waste Landfill,No,Inactive,Permitted,Disposal Only,33.36444,-117.41921,Cody Oquendo,No,Inactive,Permitted,Disposal,Solid Waste Facility
+5330,37-AB-0026,Black Mountain Ranch Illegal Disposal,Solid Waste Landfill,No,Inactive,Unpermitted,Disposal Only,33.00522,-117.13787,Elora Camacho,No,Inactive,Unpermitted,Disposal,Solid Waste Facility
+2945,37-AH-0002,North Coastal SLF (Palomar Airport),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.12667,-117.28167,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2958,37-CR-0008,Benton Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.16532,-117.11882,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2968,37-CR-0018,Dillion Trail,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,32.565,-117.01667,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2969,37-CR-0019,Dixon Dam,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,33.16043,-117.03906,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+2972,37-CR-0022,Fairmount Burnsite,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,32.72228,-117.09425,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2974,37-CR-0024,Fallbrook Landfill,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.38,-117.25694,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+2994,37-CR-0045,Mayhew Dump (Escondido I),Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.09875,-117.09986,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+3020,37-CR-0071,San Ysidro Burnsite,Solid Waste Disposal Site,Yes,Clean Closed,Pre-regulation,Disposal Only,32.55833,-117.03833,Elora Camacho,Yes,Clean Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+3030,37-CR-0081,Vista Burnsite,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.21756,-117.26203,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+3038,37-CR-0090,Camp Kearny Mesa,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,32.77197,-117.17756,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+3054,37-CR-0108,Decker Dump,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,32.72364,-117.09433,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4333,37-CR-0115,Brown`s Fill Disposal Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,32.58789,-117.07217,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4564,37-CR-0116,Descanso Burn Site,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,32.87131,-116.64457,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5101,37-CR-0125,Pamo Road Dump/ Burnsite,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,33.08527,-116.85861,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4175,38-CR-0026,San Francisco IDS sites (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,37.76667,-122.41667,Michael Clegg,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+3094,39-AA-0001,Austin Road /Forward Landfill,Solid Waste Landfill,Yes,Absorbed,Surrendered,Disposal Only,37.88194,-121.19278,Harprit Mattu,Yes,Absorbed,Surrendered,Disposal,Solid Waste Facility
+3095,39-AA-0002,French Camp Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.91431,-121.29024,Lily Tieu,No,Closed,Permitted,Disposal,Solid Waste Facility
+3097,39-AA-0004,Foothill Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.03778,-120.93722,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+3102,39-AA-0010,Cove Contractors,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,37.9171,-121.27607,Lily Tieu,Yes,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3106,39-AA-0015,"Forward Landfill, Inc.",Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.87417,-121.18828,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+3113,39-AA-0022,North County Landfill & Recycling Center,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.097,-121.10194,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+4856,39-AA-0052,"Prima Frutta Packing, Inc.",Solid Waste Landfill,Yes,Closed,Not Currently Regulated,Disposal Only,38.0454,-121.1145,Michael Clegg,Yes,Closed,Not Currently Regulated,Disposal,Solid Waste Facility
+3168,40-AA-0001,City Of Paso Robles Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.66314,-120.53182,Ivan Palenyy,No,Active,Permitted,Disposal,Solid Waste Facility
+3169,40-AA-0002,Camp Roberts Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,35.77509,-120.7343,Ivan Palenyy,No,Active,Permitted,Disposal,Solid Waste Facility
+3170,40-AA-0003,Midway Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.17917,-119.55722,Ivan Palenyy,No,Closed,Permitted,Disposal,Solid Waste Facility
+3171,40-AA-0004,"Cold Canyon Landfill, Inc.",Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.1873,-120.59579,Ivan Palenyy,No,Active,Permitted,Disposal,Solid Waste Facility
+3172,40-AA-0006,California Valley Community Dist. SWDS,Solid Waste Disposal Site,Yes,Closed,Surrendered,Disposal Only,35.30855,-119.84742,Ivan Palenyy,Yes,Closed,Surrendered,Disposal,Solid Waste Disposal Site
+3174,40-AA-0008,Chicago Grade Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,35.52333,-120.63028,Ivan Palenyy,No,Active,Permitted,Disposal,Solid Waste Facility
+3176,40-AA-0014,California Valley Landfill,Solid Waste Disposal Site,No,Closed,Exempt,Disposal Only,35.30878,-119.84672,Ivan Palenyy,No,Closed,Exempt,Disposal,Solid Waste Disposal Site
+4248,40-CR-0035,Azevedo Fill,Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,35.13178,-120.55359,Ivan Palenyy,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+3223,41-AA-0002,Corinda Los Trancos Landfill ( Ox Mtn),Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,37.50057,-122.41078,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+3228,41-AA-0008,Hillside Class III Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.683,-122.444,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3230,41-AA-0010,3rd Ave LF/San Mateo Composting Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.5708,-122.2766,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3278,42-AA-0010,New Cuyama Sanitary Landfill,Solid Waste Landfill,No,Closed,Surrendered,Disposal Only,34.92785,-119.69331,Rachel Beck,No,Closed,Surrendered,Disposal,Solid Waste Facility
+3279,42-AA-0011,Foxen Canyon Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.69417,-120.13194,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+3280,42-AA-0012,Vandenberg AFB Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,34.7197,-120.52418,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+3281,42-AA-0013,Ventucopa Sanitary Landfill,Solid Waste Disposal Site,Yes,Clean Closed,Permitted,Disposal Only,34.82333,-119.44167,Angela Gomez,Yes,Clean Closed,Permitted,Disposal,Solid Waste Disposal Site
+3283,42-AA-0015,Tajiguas  Sanitary Landfill and Resource Recovery Center,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.48151,-120.1264,Gina Weber,Yes,Active,Permitted,Disposal,Solid Waste Facility
+3283,42-AA-0015,Tajiguas  Sanitary Landfill and Resource Recovery Center,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.48151,-120.1264,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+3284,42-AA-0016,Santa Maria Regional Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.95152,-120.38009,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+3285,42-AA-0017,City Of Lompoc Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.62555,-120.48298,Gina Weber,No,Active,Permitted,Disposal,Solid Waste Facility
+4632,42-AA-0076,Santa Maria IntegratedWasteMgmt Facility,Solid Waste Landfill,No,Planned,Permitted,Disposal Only,34.82323,-120.35551,Gina Weber,No,Planned,Permitted,Disposal,Solid Waste Facility
+4178,42-CR-0070,Tang Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,34.87667,-120.3825,Angela Gomez,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+3369,43-AA-0001,Santa Clara Landfill AKA All Purpose Lan,Solid Waste Disposal Site,Yes,Closed,Permitted,Disposal Only,37.45333,-122.10333,,Yes,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3372,43-AA-0004,Recology Pacheco Pass,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,36.99577,-121.4789,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3375,43-AA-0007,City Of Sunnyvale Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.41956,-122.02081,Anne Charles,Yes,Inactive,Not Currently Regulated,Disposal,Solid Waste Facility
+3385,43-AM-0001,City of Palo Alto Refuse Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.44932,-122.1074,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3386,43-AN-0001,Zanker Material Processing Facility,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,37.43615,-121.95122,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+3388,43-AN-0003,Newby Island Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.45897,-121.94108,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+3392,43-AN-0007,Zanker Road Resource Recovery Operation,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,37.43325,-121.95713,Lauren Grant,No,Closing,Permitted,Disposal,Solid Waste Facility
+3393,43-AN-0008,Kirby Canyon Recycl.& Disp. Facility,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.18507,-121.67109,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+3399,43-AN-0015,Guadalupe Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,37.21481,-121.89837,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+3404,43-AO-0001,All Purpose Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.41639,-121.97056,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3417,44-AA-0001,City of Santa Cruz Resource Recovery Fac,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,36.97602,-122.10608,Carl Schulze,No,Active,Permitted,Disposal,Solid Waste Facility
+3418,44-AA-0002,City Of Watsonville Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,36.914,-121.824,Carl Schulze,No,Active,Permitted,Disposal,Solid Waste Facility
+3419,44-AA-0003,Ben Lomond Solid Waste Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.09375,-122.07535,Carl Schulze,No,Closed,Permitted,Disposal,Solid Waste Facility
+3420,44-AA-0004,Buena Vista Drive Sanitary Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,36.91738,-121.81142,Carl Schulze,No,Active,Permitted,Disposal,Solid Waste Facility
+3423,44-AA-0007,RMC Lonestar (Former Landfill),Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,37.01357,-122.1951,Carl Schulze,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+3457,45-AA-0020,"Anderson Landfill, Inc.",Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,40.41639,-122.36,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+3463,45-AA-0043,West Central Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,40.48156,-122.53498,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+3465,45-AA-0058,Twin Bridges Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,40.4975,-122.18574,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3490,46-AA-0001,Loyalton Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.67,-120.22,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3512,47-AA-0001,McCloud Community Services District LF,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.24667,-122.12333,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3513,47-AA-0002,Yreka Solid Waste Landfill,Solid Waste Landfill,No,Inactive,Permitted,Disposal Only,41.70031,-122.59772,Isabelle Maalouf,No,Inactive,Permitted,Disposal,Solid Waste Facility
+3514,47-AA-0003,Black Butte Solid Waste Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.35278,-122.345,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3530,47-AA-0019,Weed Solid Waste Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.43167,-122.34833,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3532,47-AA-0026,Happy Camp Solid Waste Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.78,-123.4,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3533,47-AA-0027,Tulelake Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.99167,-121.6,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3537,47-AA-0031,Lava Beds Nat`l Monument Disp Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.7,-121.46667,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3539,47-AA-0033,Tennant Solid Waste Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,41.59167,-121.905,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3565,47-CR-0015,McCloud Mill LF,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,41.26333,-122.11667,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4222,47-CR-0032,Pryshepa Disposal Site (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,41.52699,-122.51949,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+3582,48-AA-0002,Recology Hay Road,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.312,-121.83722,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+3583,48-AA-0004,Rio Vista Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.1775,-121.68944,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3587,48-AA-0008,Mare Island Naval Shipyard Sanitary LF,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,38.10188,-122.28038,Michael Clegg,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3591,48-AA-0075,Potrero Hills Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,38.21188,-121.98081,Harprit Mattu,No,Active,Permitted,Disposal,Solid Waste Facility
+3592,48-AA-0076,Easterly Wastewater Treatment Plant,Solid Waste Landfill,Yes,Closed,Not Currently Regulated,Disposal Only,38.35,-121.91667,Michael Clegg,Yes,Closed,Not Currently Regulated,Disposal,Solid Waste Facility
+3621,49-AA-0001,Central Disposal Site,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.29964,-122.74951,Kate Whitney,No,Active,Permitted,Disposal,Solid Waste Facility
+3622,49-AA-0002,Annapolis Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.70667,-123.33944,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3623,49-AA-0003,Guerneville Landfill,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,38.49083,-122.96028,Elora Camacho,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3629,49-AA-0009,Casa Grande Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.22944,-122.60861,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3630,49-AA-0010,Advanced Course,Solid Waste Disposal Site,Yes,Clean Closed,Permitted,Disposal Only,38.54333,-122.667,Elora Camacho,Yes,Clean Closed,Permitted,Disposal,Solid Waste Disposal Site
+3656,49-AA-0247,Korbel Maintenance Disposal Site,Solid Waste Disposal Site,No,Inactive,Not Currently Regulated,Disposal Only,38.50083,-122.971,Kate Whitney,No,Inactive,Not Currently Regulated,Disposal,Solid Waste Disposal Site
+3658,49-AA-0250,Tubbs Island II,Solid Waste Landfill,Yes,Planned,Unpermitted,Disposal Only,38.1375,-122.42472,Elora Camacho,Yes,Planned,Unpermitted,Disposal,Solid Waste Facility
+3730,49-CR-0034,USCG Training Center Petaluma,Solid Waste Disposal Site,No,Closed,Pre-regulation,Disposal Only,38.25451,-122.79394,Elora Camacho,No,Closed,Pre-regulations,Disposal,Solid Waste Disposal Site
+4193,49-CR-0037,McIlvain Illegal Disposal Site (2136),Solid Waste Disposal Site,Yes,Closed,Unpermitted,Disposal Only,38.54744,-122.65255,Elora Camacho,Yes,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5311,49-CR-0042,Former Royal Tallow and Soap Facility,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.22993,-122.60533,Elora Camacho,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+5583,49-CR-0045,Reinecke Property,Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,38.58692,-122.82721,Elora Camacho,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+5488,49-CR-0429,Sampson/Field of the Wood,Solid Waste Disposal Site,No,Closing,Unpermitted,Disposal Only,38.25739,-122.70137,Elora Camacho,No,Closing,Unpermitted,Disposal,Solid Waste Disposal Site
+3733,50-AA-0001,Fink Road Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,37.38816,-121.13633,,No,Active,Permitted,Disposal,Solid Waste Facility
+3734,50-AA-0002,Geer Road Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.62609,-120.85,,No,Closed,Permitted,Disposal,Solid Waste Facility
+3735,50-AA-0003,Bonzi Sanitation Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.60566,-121.03684,,No,Closed,Permitted,Disposal,Solid Waste Facility
+3778,52-AA-0001,Tehama County/Red Bluff  Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,40.19565,-122.2965,Kelsey Orr,No,Active,Permitted,Disposal,Solid Waste Facility
+3781,52-AA-0004,Manton Transfer Station and SWDS,Solid Waste Disposal Site,No,Active,Notification,Non-Disposal Only,40.41947,-121.87858,Kelsey Orr,No,Closed,Surrendered,Disposal,Solid Waste Disposal Site
+3782,52-AA-0005,Mineral Transfer Station and SWDS,Solid Waste Disposal Site,No,Closed,Permitted,Both Disposal and Non-Disposal,40.34908,-121.62355,Michael Clegg,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3783,52-AA-0006,Paynes Creek Transfer Station and SWDS,Solid Waste Disposal Site,No,Active,Notification,Non-Disposal Only,40.32971,-121.91509,Kelsey Orr,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+4723,52-AA-0028,Reynolds Consumer Products - Red Bluff,Solid Waste Landfill,No,Active,Exempt,Disposal Only,40.15251,-122.2093,Kelsey Orr,No,Active,Exempt,Disposal,Solid Waste Facility
+3814,53-AA-0013,Weaverville Solid Waste Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,40.74389,-122.925,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3816,53-AA-0015,Hobel Disposal Site,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,41.58133,-123.74917,Elora Camacho,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3831,54-AA-0001,Earlimart Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.91989,-119.26696,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3834,54-AA-0004,Teapot Dome Disposal Site,Solid Waste Landfill,No,Inactive,Permitted,Disposal Only,36.02111,-119.10583,Joy Bowers,No,Inactive,Permitted,Disposal,Solid Waste Facility
+3838,54-AA-0008,Woodville Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.15056,-119.23139,Joy Bowers,No,Active,Permitted,Disposal,Solid Waste Facility
+3839,54-AA-0009,Visalia Disposal Site,Solid Waste Landfill,No,Active,Permitted,Disposal Only,36.39222,-119.39194,Joy Bowers,No,Active,Permitted,Disposal,Solid Waste Facility
+3840,54-AA-0010,Balance Rock Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.81067,-118.65417,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3841,54-AA-0011,Kennedy Meadows Disposal Site,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,35.991,-118.105,"Frank Davies, Jr.",No,Closed,Permitted,Disposal,Solid Waste Facility
+3893,55-AA-0001,Big Oak Flat Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.81286,-120.2269,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3894,55-AA-0002,Tuolumne County Central Sanitary LF,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,37.94773,-120.40665,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+3897,55-AA-0005,Sierra Conservation Center,Solid Waste Disposal Site,No,Closed,Permitted,Disposal Only,37.89052,-120.541,Michael Clegg,No,Closed,Permitted,Disposal,Solid Waste Disposal Site
+3901,55-AA-0009,New Jamestown Sanitary Landfill,Solid Waste Landfill,Yes,Planned,Proposed,Disposal Only,37.95,-120.41667,Isabelle Maalouf,Yes,Planned,Proposed,Disposal,Solid Waste Facility
+3952,56-AA-0005,Toland Road Landfill,Solid Waste Landfill,No,Active,Permitted,Disposal Only,34.4025,-118.99806,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+3954,56-AA-0007,Simi Valley Landfill & Recycling Center,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,34.29454,-118.79544,Theodore Tasiopoulos,No,Active,Permitted,Disposal,Solid Waste Facility
+3958,56-AA-0011,Bailard Landfill,Solid Waste Landfill,No,Closed,Surrendered,Disposal Only,34.22857,-119.22435,Rachel Beck,No,Closed,Surrendered,Disposal,Solid Waste Facility
+4678,56-CR-0074,Fishback Illegal Disposal Site (IDS),Solid Waste Disposal Site,Yes,To be Determined,Unpermitted,Disposal Only,34.24679,-118.664,,Yes,To Be Determined,Unpermitted,Disposal,Solid Waste Disposal Site
+4033,57-AA-0001,Yolo County Central Landfill,Solid Waste Landfill,No,Active,Permitted,Both Disposal and Non-Disposal,38.59641,-121.6824,Lauren Grant,No,Active,Permitted,Disposal,Solid Waste Facility
+4036,57-AA-0004,Univ Of Calif Davis Sanitary Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,38.53073,-121.8073,Rachel Beck,No,Closed,Permitted,Disposal,Solid Waste Facility
+4041,57-AA-0020,Spreckels Woodland Landfill,Solid Waste Disposal Site,No,Closed,Unpermitted,Disposal Only,38.68451,-121.72975,Michael Clegg,No,Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4052,57-CR-0002,Bryte Landfill /West Sacramento,Solid Waste Disposal Site,No,Clean Closed,Unpermitted,Disposal Only,38.60097,-121.58589,Michael Clegg,No,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site
+4068,58-AA-0003,Triplett Disposal Site,Solid Waste Disposal Site,Yes,Closed,Exempt,Disposal Only,39.165,-121.58333,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Disposal Site
+4069,58-AA-0004,Quinco Corp Disposal Site,Solid Waste Disposal Site,No,Closed,Exempt,Disposal Only,39.14333,-121.56167,Elora Camacho,No,Closed,Exempt,Disposal,Solid Waste Disposal Site
+4070,58-AA-0005,Recology Yuba-Sutter Landfill,Solid Waste Landfill,No,Closed,Permitted,Disposal Only,39.1671,-121.55708,Anne Charles,No,Closed,Permitted,Disposal,Solid Waste Facility
+4072,58-AA-0007,Speckertt (Linda Sand & Gravel) Disposal,Solid Waste Landfill,Yes,Closed,Exempt,Disposal Only,39.13375,-121.57149,Elora Camacho,Yes,Closed,Exempt,Disposal,Solid Waste Facility
+4075,58-AA-0011,Recology Ostrom Road LF Inc.,Solid Waste Landfill,No,Active,Permitted,Disposal Only,39.07306,-121.3935,Isabelle Maalouf,No,Active,Permitted,Disposal,Solid Waste Facility
+5743,58-AA-0034,Art and Ann Clegg Property,Solid Waste Disposal Site,No,Inactive,Unpermitted,Disposal Only,39.08433,-121.574,Elora Camacho,No,Inactive,Unpermitted,Disposal,Solid Waste Disposal Site
+4738,58-CR-0015,Cummings Property IDS (2136),Solid Waste Disposal Site,Yes,Clean Closed,Unpermitted,Disposal Only,39.43916,-121.3182,Elora Camacho,Yes,Clean Closed,Unpermitted,Disposal,Solid Waste Disposal Site

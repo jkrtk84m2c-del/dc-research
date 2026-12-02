@@ -1,0 +1,26 @@
+site_id,group,operator_to_verify,why_picked
+7,private,WM (to verify),Large Bay Area regional landfill; RNG/LFG plant on site
+8,private,Republic (to verify),Large East Bay landfill; long-running gas system
+3388,private,Republic (to verify),Bay-margin landfill (wet waste setting); San Jose's main disposal site
+3393,private,WM (to verify),South Bay regional landfill
+1727,private,WM (to verify),Marin landfill on former baylands (high-groundwater setting)
+3954,private,WM (to verify),Large Ventura County landfill with ongoing expansion history
+1035,private,WM (to verify),Antelope Valley regional landfill
+2871,private,Republic (to verify),San Diego's largest private landfill; recent expansion
+2863,private,Republic (to verify),Second large San Diego County private site
+4702,private,Republic (to verify),Existing customer; LA's largest landfill; long gas/odor regulatory history
+3582,private,Recology (to verify),Different private operator; Solano County regional site
+3171,private,Waste Connections (to verify),Waste Connections second data point after Potrero Hills
+2368,municipal,Riverside County (to verify),County system; Riverside County Board agendas and bids are public
+2367,municipal,Riverside County (to verify),Second Riverside County site (tests county-feed reuse)
+2093,municipal,OC Waste & Recycling (to verify),OCWR site; reuses the pilot's OCWR consultant lead
+1000,municipal,LA County Sanitation Districts / Glendale (to verify),Public site with published gas-system work
+2868,municipal,City of San Diego (to verify),City-run landfill; city CIP and bid portal
+4033,municipal,Yolo County (to verify),County site known for landfill-gas/bioreactor work
+742,municipal,Kern County (to verify),County site; Central Valley geography
+3733,municipal,Stanislaus County (to verify),County site; Central Valley geography
+2662,lead,San Bernardino County (to verify),Pilot bonus lead: EPA higher-operating-value response July 2026
+2085,lead,OC Waste & Recycling (to verify),Pilot bonus lead: Zone 4 gas header design and leachate collection
+1038,closed,LA County Sanitation Districts (to verify),Closed; very large gas system and power/RNG use (needs eligibility check)
+1130,closed,City of Los Angeles (to verify),Closed city landfill with an active gas system (needs eligibility check)
+216,closed,Republic (to verify),Closed bay-margin landfill; gas and leachate systems (needs eligibility check)

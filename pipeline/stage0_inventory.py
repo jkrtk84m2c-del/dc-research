@@ -14,10 +14,13 @@ LEDGER_COLS = ["site_id", "swis", "site_name", "source_rows", "site_op_status", 
                "disposition", "tier", "result_file", "checked_date", "note"]
 
 # Name/activity patterns that mark a non-MSW site (Process A s.3 exclusion list).
-NON_MSW = [(r"\binert\b", "inert landfill"), (r"\bC\s*&\s*D\b|construction|demolition", "C&D-only"),
+NON_MSW = [(r"\bIDS\b|illegal", "illegal disposal site cleanup"), (r"burn ?(dump|site)|burnsite", "burn dump"),
+           (r"\binert\b", "inert landfill"), (r"\bC\s*&\s*D\b|construction|demolition", "C&D-only"),
            (r"transfer", "transfer station"), (r"compost", "compost facility"),
-           (r"incinerat|waste.to.energy", "incinerator"), (r"\btire|\bash\b|wood ?waste|sludge|mine|tailings",
-           "special/industrial waste")]
+           (r"incinerat|waste.to.energy", "incinerator"), (r"\btire|\bash\b|wood ?waste|stump|sludge|\bmine\b|tailings|steel|borrow",
+           "special/industrial waste"), (r"cement|kiln|borax|monofill|biosolids|street sweeping|chemical waste|"
+           r"\bCWMI\b|posco|reynolds consumer|waste treatment site|unpermitted disposal site|material processing",
+           "industrial-only / hazardous / special-waste unit")]
 ACTIVE = {"active", "planned"}
 CLEAN = {"clean closed", "clean-closed"}
 
@@ -73,11 +76,18 @@ def main(path):
             for pat, why in NON_MSW:
                 if re.search(pat, text, re.I) and not is_cust:
                     status, reason = "EXCLUDED", f"{why} (matched in name/activity)"; break
+        small = all(r["Activity"].strip() == "Solid Waste Disposal Site" for r in rs) and \
+            r0["Site Regulatory Status"].strip().lower() != "permitted"
         if status is None:
             if op in CLEAN: status, reason = "EXCLUDED", "clean closed (waste removed)"
+            elif op == "absorbed" and not (op in ACTIVE or any(a.lower() in ACTIVE for a in aops)):
+                status, reason = "EXCLUDED", "absorbed into another site; screened under the parent site record"
             elif op in ACTIVE or any(a.lower() in ACTIVE for a in aops) or is_cust:
                 status = "ELIGIBLE"
                 reason = "existing customer" if is_cust else ("planned facility" if op == "planned" else "active MSW/disposal site")
+            elif small:
+                status, reason = "EXCLUDED", (f"small {op} disposal site ({r0['Site Regulatory Status'].strip()}, "
+                                              "not a permitted landfill); no indication of a gas collection system")
             else:
                 status, reason = "UNRESOLVED", f"{op or 'unknown'} site: needs GCCS/leachate-system check"
         ledger.append({"site_id": sid, "swis": r0["SWIS Number"].strip(), "site_name": name,
