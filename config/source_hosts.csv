@@ -1,0 +1,50 @@
+host,category,used_for,status_2026_12_02
+www.epa.gov,Federal agency,EPA Region 9 hot-well (HOV) letters; enforcement,allowed
+ww2.arb.ca.gov,State agency,CARB Landfill Methane Regulation; enforcement,allowed
+www2.calrecycle.ca.gov,State agency,Solid waste facility permits and notices,allowed
+www.calrecycle.ca.gov,State agency,SWIS facility pages,allowed
+ceqanet.lci.ca.gov,State agency,CEQA notices,allowed
+files.ceqanet.lci.ca.gov,State agency,CEQA documents,allowed
+www.waterboards.ca.gov,State agency,Water Board orders (leachate/WDRs),allowed
+waterboards.ca.gov,State agency,Water Board orders,allowed
+geotracker.waterboards.ca.gov,State agency,Landfill monitoring reports (leachate volumes),allowed
+www.baaqmd.gov,Air district,Bay Area permits; semi-annual gas-system reports,allowed
+www.aqmd.gov,Air district,South Coast permits; Hearing Board,allowed
+www.sdapcd.org,Air district,San Diego permits,allowed
+www.vcapcd.org,Air district,Ventura permits,allowed
+avaqmd.ca.gov,Air district,Antelope Valley permits,allowed
+www.slocleanair.org,Air district,San Luis Obispo permits,allowed
+www.ourair.org,Air district,Santa Barbara permits,allowed
+www.valleyair.org,Air district,San Joaquin Valley permits,allowed
+www.ysaqmd.org,Air district,Yolo-Solano permits,allowed
+www.airquality.org,Air district,Sacramento permits,allowed
+www.mdaqmd.ca.gov,Air district,Mojave Desert permits,allowed
+ocagendaext.oc.gov,County,Orange County Board agendas,allowed
+media.rivcocob.org,County,Riverside County Board agendas,allowed
+rcwaste.org,County,Riverside County Dept. of Waste Resources,allowed
+main.sbcounty.gov,County,San Bernardino County,allowed
+rmadocs.venturacounty.gov,County,Ventura County documents,allowed
+planning.lacity.gov,City,LA City Planning (Sunshine Canyon reports),allowed
+www.kerncounty.com,County,Kern County Board and bids,allowed
+www.stancounty.com,County,Stanislaus County Board,allowed
+stancounty.com,County,Stanislaus County Board,allowed
+www.yolocounty.gov,County,Yolo County,allowed
+public.destinyhosted.com,County,Yolo County Board minutes/packets,allowed
+www.sandiego.gov,City,City of San Diego budget/CIP/bids,allowed
+www.glendaleca.gov,City,City of Glendale Council agendas,allowed
+www.lacsd.org,Special district,LA County Sanitation Districts board/bids,allowed
+lacsd.org,Special district,LA County Sanitation Districts documents,allowed
+sanitation.lacity.gov,City,LA Sanitation (Lopez Canyon),allowed
+cityclerk.lacity.org,City,LA City Council files,allowed
+dpw.lacounty.gov,County,LA County Public Works / Task Force,allowed
+pw.lacounty.gov,County,LA County Public Works,allowed
+oclandfills.com,County,OC Waste & Recycling,allowed
+www.wm.com,Operator,WM site pages,allowed (grade C source)
+www.republicservices.com,Operator,Republic site pages,allowed (grade C source)
+samsearch.co,Bid aggregator,Public bid listings,allowed (grade B source)
+www.highergov.com,Bid aggregator,Public bid listings,allowed (grade B source)
+app.govly.com,Bid aggregator,Public bid listings,allowed (grade B source)
+projects.constructconnect.com,Bid aggregator,Construction bid listings,allowed (grade B source)
+bidbanana.thebidlab.com,Bid aggregator,Public bid listings,allowed (grade B source)
+www.wastedive.com,Trade news,Industry news,allowed (grade C source)
+www.wastetodaymagazine.com,Trade news,Industry news,allowed (grade C source)
