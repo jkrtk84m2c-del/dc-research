@@ -1,0 +1,90 @@
+{
+  "site_id": "3733",
+  "swis": "50-AA-0001",
+  "facility_name": "Fink Road Landfill",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Stanislaus County Department of Environmental Resources",
+  "owner": "Stanislaus County",
+  "public_private": "Public",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 2},
+  "strongest_signal": "Planned future expansion. WDR Order R5-2021-0060 (Central Valley Water Board, adopted 2021-10-15) lists LF-2 Cell 7 as a planned, composite-lined cell with an LCRS, plus an LF-2 infill/vertical expansion with construction estimated to begin in 2027. Per news reports (undated, after the Dec 2024 incinerator closure), daily intake has doubled since the Stanislaus waste-to-energy plant closed, and the county is accelerating Cell 7 (north of the former WTE site) and then the infill/vertical expansion. No Cell 7 design contract, bid or construction date was found. The feed's GCCS-expansion lead is now dated. The Board approved a $908,835 construction contract with Tetra Tech BAS on 2025-07-01 for the 'Landfill 2025 GCCS Expansion Project' (18 new gas extraction wells, SCS Engineers design; bid opened ~2025-05-16). That work was most likely built in 2025-26. COMPLETION STATUS NOT VERIFIED, and it is not treated as an open specification window.",
+  "watch_trigger": "Any Stanislaus County Board item, RFP or bid for Fink Road Cell 7 design/construction (LCRS, sump, leachate conveyance to SI-2), the LF-2 infill/vertical expansion, follow-on GCCS wells in new waste, or a WDR revision or Water Board design approval for Cell 7. Also any SJVAPCD ATC for new LFG wells/flare capacity, and the outcome of the 2024 Water Board NOV on pond freeboard.",
+  "review_date": "2027-03-01",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Fink Road / 50-AA-0001", "result": "useful"},
+    {"query": "Fink Road Landfill gas collection system expansion Stanislaus County Board of Supervisors", "result": "useful"},
+    {"query": "Fink Road Landfill Cell 7 construction bid Stanislaus County 2025 2026", "result": "useful"},
+    {"query": "Fink Road landfill waste-to-energy closure Cell 7 vertical expansion Stanislaus supervisors", "result": "useful"},
+    {"query": "\"Fink Road\" landfill \"Cell 7\" design OR construction OR CQA Stanislaus", "result": "nothing"},
+    {"query": "San Joaquin Valley Air Pollution Control District Fink Road landfill permit gas collection flare 2025", "result": "nothing"},
+    {"query": "valleyair.org \"Fink Road\" landfill Stanislaus County authority to construct", "result": "nothing"},
+    {"query": "Covanta Stanislaus waste-to-energy closure Fink Road landfill tonnage doubled Cell 7", "result": "useful"},
+    {"query": "Fetch stancounty.com BOS minutes 2025-07-01, 2025-09-30, agenda 2024-08-13 B06, 2024-11-12 DIS01", "result": "blocked"},
+    {"query": "Fetch turlockjournal.com and westsideconnect.com Fink Road articles", "result": "blocked"},
+    {"query": "Fetch www2.calrecycle.ca.gov PublicNotices/Details/3934", "result": "blocked"},
+    {"query": "curl ceqanet.lci.ca.gov/Project/1984071707", "result": "nothing"}
+  ],
+  "documents_read": [
+    {"url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/sacramento/r5-2021-0060_wdr.pdf", "title": "Central Valley RWQCB WDR Order R5-2021-0060, Stanislaus County DER, Fink Road Landfill (incl. Attachment L - Infill and Vertical Expansion Project)", "date": "2021-10-15"},
+    {"url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/stanislaus/r5-2021-0060-01_mrp%20.pdf", "title": "Revised Monitoring & Reporting Program R5-2021-0060-01, Fink Road Landfill", "date": ""},
+    {"url": "https://ceqanet.lci.ca.gov/Project/1984071707", "title": "CEQAnet SCH 1984071707 - Fink Road Landfill Expansion (Project Withdrawn; 2002 and earlier docs only)", "date": "2002-05-01"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Fink Road Landfill", "state": "CA", "epa_facility_id": "",
+      "operator": "Stanislaus County Department of Environmental Resources",
+      "signal_type": "Expansion / new cell",
+      "event_date": "",
+      "summary": "Planned LF-2 Cell 7 (composite-lined, with LCRS) and LF-2 infill/vertical expansion (construction est. to begin 2027; extends life ~27 yrs). Per news reports (undated), the county is accelerating this after the Dec 2024 WTE closure doubled intake. No design, bid or funding found yet.",
+      "source_url": "https://waterboards.ca.gov/centralvalley/board_decisions/adopted_orders/sacramento/r5-2021-0060_wdr.pdf",
+      "source_date": "2021-10-15",
+      "evidence_grade": "A",
+      "facts": "WDR R5-2021-0060 (adopted 2021-10-15): LF-2 has six cells; 'One additional compositely lined LF-2 cell (Cell 7) is planned for future construction' (Finding 13). Cell 7 lowest waste elevation 287 ft MSL listed as 'future Cell 7'. 2019 JTD includes 'A plan for infill and vertical expansion of LF-2 (construction estimated to begin in 2027) that would extend the estimated active life of the Facility by 27 years' (Finding 7.b); LF-2 to close after vertical expansion, est. 2050. LF-2 leachate goes to Class II surface impoundment SI-2 (Finding 22); some LF-2 cells have no LCRS sump and drain by pipe directly to SI-2 (MRP R5-2021-0060-01). WDR requires leachate sump, removal pump and controls to hold fluid at the minimum depth for efficient pump operation (standard provision). Reworld/Covanta Stanislaus WTE closed Dec 2024; a county document projected landfill life shortened 9-11 years to ~2039-2041 (search excerpt, not opened).",
+      "inferences": "The Turlock Journal report that intake doubled and Cell 7 (north of the former WTE site) is next likely moves Cell 7 design/construction into the 2026-2028 window. It is undated and unopened; treat as unverified. A new composite-lined cell needs LCRS and possibly a sump pump/riser pump and controls; whether Cell 7 uses a pumped sump or gravity drain to SI-2 is unknown. Cell 7 will later need GCCS wells, possibly with condensate handling.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from Stanislaus County DER (Fink Road Landfill) the Cell 7 design status, engineer of record and planned bid date, and whether the Cell 7 LCRS uses a pumped sump; also check the Board's 2025-26 agenda items on landfill capacity after the WTE closure."
+    },
+    {
+      "facility_name": "Fink Road Landfill", "state": "CA", "epa_facility_id": "",
+      "operator": "Stanislaus County Department of Environmental Resources",
+      "signal_type": "Capital project",
+      "event_date": "2025-07-01",
+      "summary": "Board approved a $908,835 construction contract with Tetra Tech BAS for the Fink Road Landfill 2025 GCCS Expansion Project (18 new gas extraction wells into Landfill Unit 2, SCS Engineers design). Awarded mid-2025; completion not verified; likely built, not a current spec window.",
+      "source_url": "https://www.stancounty.com/bos/minutes/2025/min07-01-25.pdf",
+      "source_date": "2025-07-01",
+      "evidence_grade": "B",
+      "facts": "Search excerpt of official BOS minutes 2025-07-01 (document not opened; stancounty.com blocked): Board approved a $908,835 budget and authorized the GSA Director/Purchasing Agent to execute a construction contract with Tetra Tech BAS, Inc. for the Landfill 2025 Gas Collection and Control System Expansion Project. Aggregator bid tabulation (ConstructConnect excerpt): bid date 2025-05-16, 4 bidders, award $908,835, 4000 Fink Road, Crows Landing. A county CEQA NOE (excerpt) describes expansion of the existing GCCS into Landfill Unit #2. WDR R5-2021-0060 Finding 56: the existing LF-1 GCCS has 28 vertical wells, condensate traps, blower and flare; the July 2019 extension added 37 vertical and 14 horizontal wells at LF-2 Cells 1-3 and connected LF-2 LCRS risers to the header.",
+      "inferences": "News (undated) attributes the 18-well count and SCS design; not confirmed in an official document. The scope may include condensate traps; no source shows dewatering pumps or liquid-loaded wells. COMPLETION STATUS NOT VERIFIED, but award 17 months ago at under $1M makes completion likely. Future phases are possible as Cell 7 and vertical expansion fill.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask Stanislaus County DER whether the 2025 GCCS expansion is complete, whether any new wells show liquid loading, and when the next GCCS phase is planned (SCS Engineers as designer)."
+    },
+    {
+      "facility_name": "Fink Road Landfill", "state": "CA", "epa_facility_id": "",
+      "operator": "Stanislaus County Department of Environmental Resources",
+      "signal_type": "Other regulatory / compliance",
+      "event_date": "2024-04-22",
+      "summary": "Central Valley Water Board NOV (issued 2024-04-22) after a Fink Road pond exceeded its maximum fill line by >=1 ft; reported to the Board of Supervisors 2024-08-13. Pond type (leachate SI-1/SI-2 vs stormwater) not confirmed. Liquid-capacity signal; current status unknown.",
+      "source_url": "https://stancounty.com/bos/agenda/2024/20240813/B06.pdf",
+      "source_date": "2024-08-13",
+      "evidence_grade": "B",
+      "facts": "Per statewide feed (from search excerpt of BOS item B06, 2024-08-13): RWQCB NOV issued 2024-04-22 after a pond exceeded maximum fill line by at least 1 ft. WDR R5-2021-0060: SI-1 (5 million gal) receives LF-3 leachate; SI-2 receives LF-2 leachate, LCRS liquid, underdrain liquid and LFG condensate (the only allowed condensate discharge point).",
+      "inferences": "If the pond was SI-1 or SI-2, this points to leachate/condensate storage or evaporation capacity strain, which may worsen with doubled intake. That could drive leachate hauling, transfer pumping or new storage. Not verified; feed graded this A but I could not open the document (stancounty.com blocked), so it is B here.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request the 2024-04-22 NOV and the county's response/corrective action from the Central Valley Water Board (CIWQS place ID 224472) to identify the pond and any leachate-handling upgrades."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21 audit. (1) The feed's 'GCCS expansion' lead looked like a pre-construction opportunity. Search excerpts of the 2025-07-01 BOS minutes show it was awarded to Tetra Tech BAS for $908,835 about 17 months ago. I did not rate it as an open spec window; completion is not verified. (2) 'GCCS expansion' does not imply dewatering pumps. No source shows liquid-loaded wells, dual-phase wells or pumps. Condensate traps exist (WDR Finding 56), but condensate alone does not prove a pumping requirement. (3) Cell 7 is documented only as 'planned for future construction' (2021 WDR). The 2027 start estimate is for infill/vertical expansion, not Cell 7, and dates from a 2019 JTD. The 'acceleration' comes from undated news I could not open. No funding, design contract or bid was found, so this stays Tier 3 (future expansion without design detail), not Tier 1/2. (4) LCRS: some LF-2 cells drain by gravity pipe to SI-2 without sumps, so a pumped Cell 7 LCRS is not assumed. (5) The 2024 NOV pond type is unknown; I did not call it a leachate problem. Downgraded from A to B because the source could not be opened. (6) No SJVAPCD, EPA HOV or CARB record was found for Fink Road (consistent with the EPA/CARB feed). Absence in search is not absence of records. (7) Contacts are omitted (Tier 3). LORENTZ fit not assessed.",
+  "limitations": [
+    "Hosts refused (proxy 403 / ENOTFOUND, not in session allowlist): www.stancounty.com and stancounty.com (BOS minutes 2025-07-01 and 2025-09-30, agenda items 2024-08-13 B06 and 2024-11-12 DIS01, CEQA NOE, ER landfill page); www.turlockjournal.com; www.westsideconnect.com; www2.calrecycle.ca.gov (public notice 3934). ceqanet.lci.ca.gov reached via curl (WebFetch ENOTFOUND), but SCH 1984071707 holds only the withdrawn 2002 expansion.",
+    "The GCCS award facts (date, amount, contractor) come from search-result excerpts of official minutes and an aggregator bid tab, not the opened document, so grade B.",
+    "The Turlock Journal / Westside Connect article dates were not determined; the Cell 7 'acceleration' and the 18-well/SCS details are unverified.",
+    "SJVAPCD permit records (Northern Region ATC/PTO for the Fink Road flare/GCCS) were not found by search; the district permit database was not queried directly.",
+    "Did not check for a 2025-26 WDR revision or Water Board design approval for Cell 7, beyond the revised MRP R5-2021-0060-01 (undated in the text read)."
+  ],
+  "checked_date": "2026-12-02"
+}
