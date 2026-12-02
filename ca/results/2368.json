@@ -7,23 +7,111 @@
   "operator": "Riverside County Department of Waste Resources",
   "owner": "County of Riverside",
   "public_private": "Public",
-  "disposition": "TIER 2",
+  "disposition": "TIER 3",
   "eligibility_note": "",
   "blocked_reason": "",
-  "scores": {"evidence_strength": 3, "commercial_timing": 3, "technical_relevance": 2},
-  "strongest_signal": "On-call gas collection construction contract shared with Badlands (NOE 26-04, dated 2026-06-15): new and replacement gas wells, gas piping, condensate drain piping. The matching RFP reportedly closed 2026-08-06. Award not verified as of 2026-12-02.",
-  "watch_trigger": "Riverside County Board of Supervisors award of the On-Call Construction of Landfill Gas Collection Systems contract (Badlands + Lamb Canyon); first task orders naming Lamb Canyon wells or condensate work; release of the Lamb Canyon Phase 3 Expansion Draft EIR (SCH 2025061126).",
+  "scores": {
+    "evidence_strength": 3,
+    "commercial_timing": 2,
+    "technical_relevance": 2
+  },
+  "strongest_signal": "Board packets (7/14/2026 and 10/6/2026, item 15.1): RCDWR 3-year on-call LFG collection construction contract for Badlands + Lamb Canyon (engineer's estimate $7.4M, work through 6/30/2029). The only bid (Tetra Tech BAS, $6,997,035, opened 8/13/2026) was rejected as non-responsive on 10/6/2026, and the contract was re-advertised with bids due 11/3/2026. Award not yet found as of 2026-12-02. The bid schedule and specs cover wells, horizontal wells, header/lateral pipe, valves and wellhead assemblies. They include no well pumps, no condensate sumps and no dewatering equipment.",
+  "watch_trigger": "Board of Supervisors award of the re-bid On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon (bids opened 11/3/2026; award item expected about Dec 2026 to Feb 2027); release of the Lamb Canyon Phase 3 Expansion Draft EIR (SCH 2025061126), in particular the first Phase 3 liner stage design (LCRS sump, leachate and condensate tanks); any RCDWR purchase of wellheads or condensate/leachate pumps for Lamb Canyon.",
   "review_date": "2027-01-11",
   "searches": [
-    {"query": "WebFetch ceqanet.lci.ca.gov/2026070481 (NOE 26-04) and /2025061126 (Phase 3 EIR NOP)", "result": "blocked"},
-    {"query": "Riverside County Board of Supervisors on-call construction landfill gas collection systems Badlands Lamb Canyon award 2026", "result": "useful"},
-    {"query": "Lamb Canyon Landfill Phase 3 Expansion Draft EIR 2026", "result": "useful"},
-    {"query": "WebFetch media.rivcocob.org 2026-04-28 and 2026-02-10 item 15.01 PDFs", "result": "blocked"},
-    {"query": "rivcocob 2026 Department of Waste Resources \"Lamb Canyon\" gas collection contract approve", "result": "nothing"},
-    {"query": "Lamb Canyon Landfill leachate OR condensate OR \"gas wells\" 2026 Riverside County Waste Resources", "result": "useful"},
-    {"query": "WebFetch files.ceqanet.lci.ca.gov/336904-1 (NOE 26-04 attachment)", "result": "blocked"}
+    {
+      "query": "WebFetch ceqanet.lci.ca.gov/2026070481 (NOE 26-04) and /2025061126 (Phase 3 EIR NOP)",
+      "result": "blocked"
+    },
+    {
+      "query": "Riverside County Board of Supervisors on-call construction landfill gas collection systems Badlands Lamb Canyon award 2026",
+      "result": "useful"
+    },
+    {
+      "query": "Lamb Canyon Landfill Phase 3 Expansion Draft EIR 2026",
+      "result": "useful"
+    },
+    {
+      "query": "WebFetch media.rivcocob.org 2026-04-28 and 2026-02-10 item 15.01 PDFs",
+      "result": "blocked"
+    },
+    {
+      "query": "rivcocob 2026 Department of Waste Resources \"Lamb Canyon\" gas collection contract approve",
+      "result": "nothing"
+    },
+    {
+      "query": "Lamb Canyon Landfill leachate OR condensate OR \"gas wells\" 2026 Riverside County Waste Resources",
+      "result": "useful"
+    },
+    {
+      "query": "WebFetch files.ceqanet.lci.ca.gov/336904-1 (NOE 26-04 attachment)",
+      "result": "blocked"
+    },
+    {
+      "query": "RECHECK curl ceqanet.lci.ca.gov/2026070481 + NOE 26-04 PDF attachment",
+      "result": "useful"
+    },
+    {
+      "query": "RECHECK curl ceqanet.lci.ca.gov/2025061126 (NOP page, document list CSV, Initial Study attachment)",
+      "result": "useful"
+    },
+    {
+      "query": "RECHECK curl rcwaste.org / www.rcwaste.org / rcwaste.rivco.gov (bid pages)",
+      "result": "blocked"
+    },
+    {
+      "query": "RECHECK media.rivcocob.org /proceeds/2026/ index: downloaded all 25 proceedings (1/13 to 11/3/2026), grep 'gas collection'",
+      "result": "useful"
+    },
+    {
+      "query": "RECHECK media.rivcocob.org 7/14/2026 and 10/6/2026 item 15.1 packets (contract documents, bid summary, drawings G0-G10)",
+      "result": "useful"
+    },
+    {
+      "query": "RECHECK media.rivcocob.org /agenda/2026/ (Nov-Dec agendas)",
+      "result": "blocked"
+    },
+    {
+      "query": "\"On-Call Construction of Landfill Gas Collection Systems\" Badlands Lamb Canyon Board of Supervisors award",
+      "result": "nothing"
+    },
+    {
+      "query": "Riverside County \"Gas Collection Systems\" Badlands Lamb Canyon award November 2026 OR December 2026 bid",
+      "result": "nothing"
+    }
   ],
-  "documents_read": [],
+  "documents_read": [
+    {
+      "url": "https://ceqanet.lci.ca.gov/2026070481",
+      "title": "CEQAnet NOE 26-04: On-Call Gas Collection Systems Construction Project (record page and NOE PDF attachment /2026070481/Attachment/5jqBIY)",
+      "date": "2026-06-15"
+    },
+    {
+      "url": "https://media.rivcocob.org/proceeds/2026/p2026_07_14_files/15.01001.pdf",
+      "title": "Riverside County BOS 7/14/2026 Item 15.1 (ID 30713): Approval of Contract Documents and Bid Advertisement, On-Call Gas Collection Systems Construction, Badlands and Lamb Canyon (763 pp. incl. specs)",
+      "date": "2026-07-14"
+    },
+    {
+      "url": "https://media.rivcocob.org/proceeds/2026/p2026_10_06_files/15.01001.pdf",
+      "title": "Riverside County BOS 10/6/2026 Item 15.1 (ID 31371): Rejection of Bids and Re-advertisement, with bid summary, Oct 2026 contract documents and drawings G0-G10 (745 pp.)",
+      "date": "2026-10-06"
+    },
+    {
+      "url": "https://media.rivcocob.org/proceeds/2026/",
+      "title": "Riverside County BOS proceedings index 2026 (meetings 1/13 to 11/3/2026)",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://ceqanet.lci.ca.gov/2025061126",
+      "title": "CEQAnet SCH 2025061126 Lamb Canyon Landfill Phase 3 Expansion Project: NOP record and document list",
+      "date": "2025-06-24"
+    },
+    {
+      "url": "https://ceqanet.lci.ca.gov/2025061126/Attachment/MEeMwM",
+      "title": "Initial Study, Lamb Canyon Landfill Phase 3 Expansion Project (Chambers Group for RCDWR)",
+      "date": "2025-06"
+    }
+  ],
   "signals": [
     {
       "facility_name": "Lamb Canyon Landfill",
@@ -31,15 +119,15 @@
       "epa_facility_id": "",
       "operator": "Riverside County Department of Waste Resources",
       "signal_type": "Bid / RFP (incl. municipal)",
-      "event_date": "2026-08-06",
-      "summary": "RCDWR on-call contract for gas collection system construction at Badlands AND Lamb Canyon (NOE 26-04): new and replacement gas collection wells, gas collection piping, condensate drain piping. The matching RFP reportedly closed 2026-08-06. No Board award found. SHARED CONTRACT: this is the same contract recorded at Badlands (site 2367). Count it once in pipeline totals.",
-      "source_url": "https://ceqanet.lci.ca.gov/2026070481",
-      "source_date": "2026-06-15",
-      "evidence_grade": "B",
-      "facts": "DOCUMENTED SIGNAL (search-result excerpts of the CEQAnet record; the notice itself could not be opened because ceqanet.lci.ca.gov, files.ceqanet.lci.ca.gov and media.rivcocob.org do not resolve in this session, so grade stays B): (1) NOE 26-04 'On-Call Gas Collection Systems Construction Project' (SCH 2026070481), dated 2026-06-15 and posted about 2026-07-14, Riverside County Department of Waste Resources. It approves contract documents for an on-call contract for gas collection system construction enhancements at Badlands and Lamb Canyon landfills, including new and replacement gas collection wells, gas collection piping, gas condensate drain piping and (per one excerpt) perimeter monitoring probes, all within existing permitted areas. It is a Class 2 categorical exemption and cites compliance with landfill air-quality regulations. (2) An aggregator listing (starbridge.ai, Riverside County Waste Resources Management District buyer page, search excerpt only, grade B) shows an RFP 'On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon Landfills', posted 2026-07-17 and closing 2026-08-06. (3) VERIFIED HISTORICAL FACT per the statewide feed: the Board of Supervisors accepted Lamb Canyon GCS Expansion Phase 4 as complete on 2025-03-18 under the 2021 Tetra Tech BAS on-call GCS components contract (Badlands, Corona, Lamb Canyon, Mecca II) (https://media.rivcocob.org/proceeds/2025/p2025_03_18_files/15.02001.pdf). (4) A May 2025 Board item sought replacement of the Lamb Canyon flare burner head (feed; completion not verified). AWARD STATUS: no 2026 Board of Supervisors award found as of 2026-12-02. Status: PROCUREMENT, AWARDED NOT VERIFIED.",
-      "inferences": "INFERENCE: With bids closing 2026-08-06, a Board award is likely in late 2026 or early 2027. Lamb Canyon task orders under the new contract could then include well drilling or replacement and condensate drain work, which would create a specification window for well-dewatering or condensate pumps, if the design calls for pumps at all. 'Condensate drain piping' is piping, not proof of a pump or sump. No source mentions pumps, dewatering, liquid-loaded wells or leachate at Lamb Canyon. The recurring Phase 1-4 GCS expansions point to a continuing well-installation program. Tetra Tech BAS held the predecessor contract; whether it bid or won this one is unknown.",
-      "suggested_disposition": "Promote",
-      "suggested_next_action": "Ask the RCDWR Purchasing/Engineering division for the RFP package and bid results for 'On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon Landfills' (closed 2026-08-06): bidders, the selected contractor, the Board agenda date, and whether the specs include well pumps, condensate sumps or dewatering. One request covers both Badlands and Lamb Canyon.",
+      "event_date": "2026-11-03",
+      "summary": "RCDWR 3-year on-call LFG collection construction contract for Badlands AND Lamb Canyon. First bid (one bidder, Tetra Tech BAS, $6,997,035) rejected as non-responsive 10/6/2026. Re-advertised with bids due 11/3/2026, engineer's estimate $7.4M, work through 6/30/2029. Award not yet found. Scope: vertical and horizontal gas wells, header and lateral pipe, valves, wellhead assemblies and probes. No pumps, condensate sumps or dewatering equipment in the bid schedule. SHARED CONTRACT: the same contract is recorded at Badlands (site 2367). Count it once in pipeline totals.",
+      "source_url": "https://media.rivcocob.org/proceeds/2026/p2026_10_06_files/15.01001.pdf",
+      "source_date": "2026-10-06",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (primary documents opened 2026-12-02): (1) CEQA NOE 26-04 (SCH 2026070481), dated 2026-06-15 and posted 2026-07-14, RCDWR (https://ceqanet.lci.ca.gov/2026070481). It covers an on-call contract for 'construction enhancements to gas collection systems' at Badlands and Lamb Canyon: 'new and replacement gas collection wells, gas collection piping, gas condensate drain piping, and perimeter monitoring probes', within existing permitted areas. Exemptions: 15061(b)(3), 15301, 15302, 15303, 15304. Contact: Katherine Veliz, Senior Planner. (2) BOS 7/14/2026 Item 15.1 (ID 30713, https://media.rivcocob.org/proceeds/2026/p2026_07_14_files/15.01001.pdf) approved the contract documents and advertisement for a new three-year contract, funded 100% by Waste Resources Enterprise Funds (FY 26/27 to 28/29). Engineer's estimate was $6,550,000 and bids were due 2026-08-06. (3) BOS 10/6/2026 Item 15.1 (ID 31371, https://media.rivcocob.org/proceeds/2026/p2026_10_06_files/15.01001.pdf) records that one bid was received on 2026-08-13: Tetra Tech BAS, Inc., $6,997,035. The bid was found non-responsive because listed subcontractor SD Drilling Inc. lacked active DIR registration and because more than one subcontractor was listed for the same portions of work. The Board rejected the bid and approved revised documents and re-advertisement. Bids are due 10:00 a.m. on 2026-11-03, after a mandatory job walk on 2026-10-15. The engineer's estimate was revised to $7,400,000 and the work must be completed by 2029-06-30. The Board will return to award the contract to the lowest responsive, responsible bidder. (4) Spec and bid schedule (Oct 2026 documents in the same packet). Special Provisions 1.1 lists the scope as 'header pipes, laterals, condensate drain pipes, well assemblies, valves, vertical gas collection wells, horizontal collection wells and gas monitoring probes'. Per-FY bid items are: mobilizations; trenching; horizontal wells (FY26/27 5,500 LF); aggregate pits; drilled and installed vertical wells up to 135, 220 and 320 ft (FY26/27 drilling 900 + 6,400 + 600 LF), including dual-casing wells; native wells and probes; 2-24 in. HDPE lateral and header pipe and relocations; butterfly valves; wellhead assembly install (16) and relocate (12); probe monuments; soil haul; and a T&M allowance of $700,000. Spec sections are 31-2133, 31-2300, 33-5126, 33-5126.10, 33-5216.26 and 33-5316. There is NO bid item or spec section for well pumps, condensate sumps or traps, condensate pumps, leachate pumps or level controls. The 'dewatering' clause (Section 3.02) covers only contractor removal of water from excavations. Spec 33-5316 2.01 states that 'The County shall provide the well head assemblies for new installations', and fittings and pipe supports are also County-furnished. Drawing index G1-G10 has no condensate sump or trap detail. Drawings were designed, drawn and checked by 'ACC' (dated 2026-08-04). (5) Drawing G5 (Lamb Canyon site map, Mar 2020 base) shows existing GCCS features, including a condensate sump near the north lined edge and condensate tanks (about 4,000 gal east; 10,000 gal southwest). These labels were read visually at low resolution. (6) The RFI contact named for the re-bid is Alexander Carry, acarry@rivco.gov (Notice Inviting Bids item 6). His title is not stated. Documents are signed by Andy Cortez, General Manager-Chief Engineer. (7) No Board item after 2026-11-03 is in the proceedings index, so the award is NOT YET FOUND as of 2026-12-02. (8) VERIFIED HISTORICAL FACT: the predecessor 2021 Tetra Tech BAS on-call GCS components contract covered Badlands, Corona, Lamb Canyon and Mecca II, and Lamb Canyon GCS Expansion Phase 4 was accepted as complete on 2025-03-18 (https://media.rivcocob.org/proceeds/2025/p2025_03_18_files/15.02001.pdf, per feed; not re-opened). Status: PROCUREMENT (RE-BID), AWARD NOT YET MADE.",
+      "inferences": "INFERENCE: The scope is drilling and piping. The specs give Lamb Canyon work no pump, sump or dewatering specification window under this contract. Condensate drain pipe drains by gravity to existing sumps and tanks. Because the County furnishes the wellhead assemblies itself, any well-level equipment (wellheads, and perhaps future in-well pumps) is bought directly by RCDWR outside this construction contract, which makes RCDWR engineering the relevant buyer rather than the contractor. Purchase of pumps is not documented. The existing condensate sump and tanks at Lamb Canyon imply some condensate or leachate liquid handling today, but the pumping method and its condition are unknown. Large drilled-well quantities (wells to 320 ft, dual casings) suggest a deep-waste program where liquid in wells is possible, but no source mentions liquid-loaded wells at Lamb Canyon. 'ACC' on the drawings may be Alexander Carry, but that is unconfirmed. Tetra Tech BAS, the incumbent, may re-bid once its subcontractor listing is corrected. That is not known.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Request from RCDWR (bid contact Alexander Carry, acarry@rivco.gov) the 11/3/2026 bid results and the planned Board award date for the re-bid On-Call Construction of Landfill Gas Collection Systems at Badlands and Lamb Canyon. Ask separately which County-furnished wellhead assemblies are used and whether any Lamb Canyon wells or condensate sumps currently need pumping. One request covers both Badlands and Lamb Canyon.",
       "state_facility_id": "33-AA-0007"
     },
     {
@@ -48,35 +136,39 @@
       "epa_facility_id": "",
       "operator": "Riverside County Department of Waste Resources",
       "signal_type": "Expansion / new cell",
-      "event_date": "2025-06",
-      "summary": "Lamb Canyon Landfill Phase 3 Expansion Project EIR (SCH 2025061126). An NOP was issued in 2025: permitted disturbance area 703.4 to 883.9 ac, disposal footprint 144.6 to 502.2 ac. No Draft EIR found as of 2026-12-02. PLANNING stage.",
+      "event_date": "2025-06-24",
+      "summary": "Lamb Canyon Landfill Phase 3 Expansion EIR (SCH 2025061126): NOP 6/24/2025 (review to 7/23/2025). Permitted disturbance area 703.4 to 883.9 ac, disposal footprint 144.6 to 502.2 ac, about 50 years of added capacity. Each Phase 3 lined stage includes leachate lines and storage tanks and gas condensate lines and storage tanks. As of 2026-12-02 CEQAnet still lists only the NOP (no Draft EIR). PLANNING stage.",
       "source_url": "https://ceqanet.lci.ca.gov/2025061126",
-      "source_date": "2025-06",
-      "evidence_grade": "B",
-      "facts": "DOCUMENTED SIGNAL (search-result excerpts of the CEQAnet record and statewide feed; the record could not be opened because ceqanet.lci.ca.gov does not resolve in this session, so grade stays B): RCDWR is lead agency for an EIR on the Lamb Canyon Landfill Phase 3 Expansion Project (SCH 2025061126) at 16411 Lamb Canyon Road, Beaumont. The NOP describes raising the permitted disturbance area by 180.5 ac (703.4 to 883.9 ac) and the disposal footprint from 144.6 to 502.2 ac, plus operating-hour changes. CalRecycle sent an NOP comment letter dated 2025-07-23. No Draft EIR, Final EIR or NOD was found in searches as of 2026-12-02. Separately, NOE 26-03 (2026-04-28) covers on-call site improvements and earthwork at Badlands and Lamb Canyon, including remediation of a landslide on a native slope at Lamb Canyon. That work is not gas or leachate specific.",
-      "inferences": "INFERENCE: A footprint expansion of this size would eventually need new lined cells with leachate collection (LCRS sumps and pumps) and GCCS extension. No design, schedule, funding or bid has been seen. The project still needs EIR certification and permit revisions, so any cell construction is probably several years out. Timing is unknown.",
+      "source_date": "2025-06-24",
+      "evidence_grade": "A",
+      "facts": "VERIFIED CURRENT FACT (CEQAnet record, its CSV document list and the Initial Study, opened 2026-12-02): (1) SCH 2025061126 is an NOP of a Draft EIR, received 2025-06-24 with state review 6/24 to 7/23/2025. Lead agency contact is Kinika Hesterly, Principal Planner, RCDWR (khesterl@rivco.gov). The consultant is Chambers Group, Inc. (Thomas Strand, Environmental Planning Manager). The project expands the disturbance area by 180.5 ac (703.4 to 883.9 ac) and the disposal footprint from 144.6 to 502.2 ac, giving about 50 years of capacity. Listed ongoing activities include 'landfill gas and groundwater/leachate monitoring and management, flare systems'. Comments were received from CalRecycle, CDFW and NAHC. The CEQAnet document list for this SCH number holds only the NOP: NO Draft EIR, Final EIR or NOD has been posted as of 2026-12-02. (2) Initial Study (https://ceqanet.lci.ca.gov/2025061126/Attachment/MEeMwM, June 2025), section 1.7.1 Project Schedule: Phase 3 is built in lined stages from north to south 'throughout the life of the landfill'. Each stage includes 'installation of leachate lines and storage tanks; installation of landfill gas lines; installation of gas condensate lines and storage tanks'. LCRS: 'The Project would use current LCRS design standard for all future landfill development phases'. Leachate drains through perforated pipe 'to the LCRS sump or tank' and 'The stored leachate is periodically pumped out, tested, and treated', often for dust control. The LFG system is 'an extensive network of horizontal and vertical gas collection wells... a blower... and flare stations'. It is 'routinely augmented' under SCAQMD permits, including 'adding/relocating tanks'. No dates, stage count, cell design or budget are given. (3) Separately, NOE 26-03 (2026-04-28) covers on-call site improvements and earthwork at Badlands and Lamb Canyon, including landslide remediation at Lamb Canyon. That work is not gas or leachate specific (feed; not re-opened).",
+      "inferences": "INFERENCE: Phase 3 stages will each need an LCRS sump, leachate and condensate storage tanks and some way to remove liquid from them. That could be submersible sump pumps, side-slope riser pumps or vacuum-truck removal ('periodically pumped out' does not say which). Pumping equipment is not specified. The first stage cannot be built until the EIR is certified and the SWFP and WDR are revised. The Draft EIR is already about 17 months after the NOP, so the first liner-stage design is probably 2028 or later. Timing is unknown.",
       "suggested_disposition": "Monitor",
-      "suggested_next_action": "Set a watch for the Phase 3 Draft EIR release on CEQAnet (SCH 2025061126). When it is released, check the project description for the cell phasing schedule and the LCRS and leachate-handling design.",
+      "suggested_next_action": "Watch CEQAnet SCH 2025061126 for the Draft EIR. When it is released, read the project description and the hydrology and utilities chapters for the first Phase 3 liner stage date and the LCRS sump and leachate/condensate tank design, including how the tanks are emptied.",
       "state_facility_id": "33-AA-0007"
     }
   ],
-  "contacts": [
-    {
-      "name": "Katherine Veliz",
-      "organization": "Riverside County Department of Waste Resources",
-      "org_type": "Municipality",
-      "title": "",
-      "functional_role": "Other",
-      "email": "",
-      "email_status": "",
-      "phone": "",
-      "phone_status": "",
-      "facility_name": "Lamb Canyon Landfill",
-      "state": "CA",
-      "source_url": "https://ceqanet.lci.ca.gov/2026041282",
-      "notes": "Named as RCDWR contact on CEQA notice SCH 2026041282 (imported MSW to Badlands/Lamb Canyon), from a search excerpt in the statewide feed. Title not seen. Not confirmed as contact for the gas collection contract or the Phase 3 EIR. Role status: RECENT - CONTINUING ROLE UNCONFIRMED. Also relevant to Badlands (site 2367). Unverified."
-    }
-  ],
-  "audit": "Process A s.21 audit. (a) Condensate drain piping was not treated as a pumping requirement: technical relevance is 2, and the pump, sump and dewatering scope is stated as unknown. (b) Award was not assumed: the RFP closed 2026-08-06, no Board award was found, and the status is PROCUREMENT, AWARDED NOT VERIFIED. (c) Completed work was not treated as an opportunity: Phase 4 GCS expansion (accepted 3/2025) is context only, and the May 2025 flare burner replacement is completion not verified and is not a liquid signal. (d) The consultant's role was not overstated: Tetra Tech BAS is recorded only as holder of the 2021 predecessor contract. (e) Funding was not assumed for the Phase 3 expansion: it is NOP stage only, kept at Monitor with timing unknown. (f) Grade was lowered: the feed rated the NOE and EIR NOP at A, but neither document could be opened (CEQAnet and rivcocob hosts unresolved), so both rows are B per the job note. (g) Tier 1 was considered and rejected: evidence 3 and timing 3 nominally meet the Tier 1 thresholds, but no source shows a pumping or liquid scope and the primary documents were not read. Tier 2 is kept because a real GCCS well and condensate contract is at award stage now. Lower to Tier 3 if the award or specs show drain-piping-only work with no pumps; raise to Tier 1 if they include well pumps, condensate sumps or dewatering. (h) No double count: the on-call contract is shared with Badlands (site 2367) and flagged as one contract in the summary. (i) No elevated-temperature, positive-pressure, dual-phase or liquid-loading claims were made: none were found, and the EPA/CARB feed found no HOV or temperature record for Lamb Canyon.",
-  "checked_date": "2026-12-02"
+  "contacts": [],
+  "audit": "Process A s.21 audit (re-check 2026-12-02). (a) Condensate existence was not treated as a pumping requirement. The contract specs were read in full. The bid schedule has no pump, sump, trap or level-control item, and 'dewatering' is excavation dewatering only. Technical relevance stays at 2, based on the existing condensate sump and tanks and the Phase 3 LCRS, not on this contract. (b) Award was not assumed. V1 said 'RFP closed 8/6/2026, award likely'. The primary record shows the only bid (opened 8/13) was rejected, and a re-bid was due 11/3/2026 with no award found. (c) Completed work was not treated as an opportunity: Phase 4 (2025) is context only. (d) The consultant's role was not overstated. Tetra Tech BAS is recorded as the predecessor contractor and the rejected 2026 bidder, not as the winner. (e) Funding was not assumed for Phase 3. It is NOP only, with no Draft EIR posted. Its leachate and condensate tanks are documented scope, but the pump method, schedule and budget are unknown. (f) Grades were raised to A only where the primary document was opened (CEQAnet NOE and NOP/IS, BOS packets). (g) Tier: v1's own rule was 'lower to Tier 3 if the specs show drain-piping-only work with no pumps'. The specs show exactly that, so TIER 2 becomes TIER 3. Tier 1 is not supported. Tier 2 also does not fit: no documented liquid-management condition (flooded wells, recurring liquid removal, leachate pumping problems) was found at Lamb Canyon. Commercial timing was lowered from 3 to 2 because the live procurement contains no Lorentz-relevant equipment and Phase 3 cell design is years out. (h) No double count: the contract is shared with Badlands (2367) and flagged in the summary. (i) No elevated-temperature, positive-pressure, dual-phase or liquid-loading claims were made. 'Two casings in one borehole' is a well construction type, not evidence of dual-phase extraction or pumps. (j) Contacts were removed from the contacts list because the site is now Tier 3 (contacts are for Tier 1-2 only). Named people (Katherine Veliz, Alexander Carry, Kinika Hesterly, Andy Cortez) are kept in facts with their sources.",
+  "checked_date": "2026-12-02",
+  "limitations": "rcwaste.org redirects to rcwaste.rivco.gov, and both it and www.rcwaste.org were refused by the session proxy (CONNECT 403), so the RCDWR bid page, addenda and 11/3/2026 bid results were not read. media.rivcocob.org /agenda/2026/ returns HTTP 500, and the proceedings index ends at the 11/3/2026 meeting, so later Board meetings (Nov 17 and Dec 1, if any) could not be checked for the award. Drawings G0-G10 are vector images. G1, G5 and G6 were viewed at screen resolution. Small labels on G5 (existing condensate sump and tanks) were read visually and may be imprecise. The bid tables are by fiscal year, not by site, so the Lamb Canyon share of the quantities is unknown. No SCAQMD Title V permit for Lamb Canyon was in the packet (Appendix B holds only Badlands' Facility ID 006979). www.aqmd.gov was not queried. GeoTracker and Water Board leachate records were not read. Absence in search is not absence of records.",
+  "recheck": {
+    "date": "2026-12-02",
+    "previous_disposition": "TIER 2",
+    "changes": [
+      "Tier 2 to Tier 3. Scores 3/3/2 to 3/2/2.",
+      "Signal 1 (gas contract) CONFIRMED and CORRECTED, grade B to A. The source is now the BOS 10/6/2026 packet. The bid was NOT due 8/6 and NOT awarded: one bid (Tetra Tech BAS, $6,997,035, opened 8/13/2026) was rejected as non-responsive on 10/6/2026. The contract was re-advertised with bids due 11/3/2026, the engineer's estimate went from $6.55M to $7.4M, and the term runs to 6/30/2029. No award is in the BOS proceedings through 11/3/2026.",
+      "Spec check: the bid schedule and specs contain NO well pumps, condensate sumps or traps, condensate or leachate pumps, or dewatering equipment. Scope is vertical and horizontal wells, HDPE header and laterals, butterfly valves, wellhead install and relocation, probes and a $700k/yr T&M allowance. Wellhead assemblies are County-furnished (spec 33-5316 2.01). Suggested disposition changed from Promote to Monitor.",
+      "Signal 2 (Phase 3 EIR) CONFIRMED, grade B to A, from the CEQAnet NOP record and Initial Study. Still NOP only, with no Draft EIR posted as of 2026-12-02. The Initial Study confirms each Phase 3 lined stage includes leachate lines and storage tanks and gas condensate lines and storage tanks, and that LCRS leachate is 'periodically pumped out'.",
+      "Contacts: Katherine Veliz's title was confirmed as Senior Planner (NOE 26-04). New names were found: Alexander Carry (bid RFI contact, acarry@rivco.gov), Kinika Hesterly (Principal Planner, Phase 3 EIR) and Andy Cortez (GM-Chief Engineer). All moved to facts because Tier 3 sites carry no contact rows.",
+      "BADLANDS (2367) IMPACT: the shared contract was rejected and re-bid, not awarded, and its specs have no pump, sump or dewatering scope. This supports Badlands staying at TIER 3, with no upgrade. Its signal row should be corrected the same way (grade A source BOS 10/6/2026; 8/13 single bid rejected; re-bid due 11/3/2026; $7.4M estimate). The Badlands SCAQMD permit R-F58662, included in the packet, lists 3 x 10,500-gal leachate tanks, a 10,500-gal condensate tank and a 5,000-gal condensate/leachate recirculation tank. That is new primary evidence for Badlands' liquid handling and is worth a Badlands re-check."
+    ],
+    "still_unverified": [
+      "Result of the 11/3/2026 re-bid and the Board award date. rcwaste.org, www.rcwaste.org and rcwaste.rivco.gov were refused by the proxy (403), media.rivcocob.org/agenda/2026/ returns 500, and the proceedings index ends at 11/3/2026.",
+      "Split of well and pipe quantities between Lamb Canyon and Badlands (bid tables are by fiscal year only).",
+      "How the existing Lamb Canyon condensate sump and tanks are emptied (pump type or truck). The labels were read from drawing G5 only.",
+      "Lamb Canyon SCAQMD permit equipment list (not in the packet; aqmd.gov not queried).",
+      "Whether 'ACC' on the drawings is Alexander Carry, and his title."
+    ]
+  }
 }

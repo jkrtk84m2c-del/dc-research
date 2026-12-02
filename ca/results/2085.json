@@ -12,12 +12,12 @@
   "blocked_reason": "",
   "scores": {
     "evidence_strength": 3,
-    "commercial_timing": 3,
+    "commercial_timing": 4,
     "technical_relevance": 3
   },
-  "strongest_signal": "New LFGCCS header for Prima Zone 4 Phase A: Tetra Tech BAS header design contract amended 8/11/2026 (cumulative $650,168, Phase A bid documents) and a separate design-permit-construct header solicitation with bids due 10/12/2026 (award not verified); Zone 4 Phase A cell/liner with required LCRS under construction by Sukut.",
-  "watch_trigger": "OC Board of Supervisors award of the Zone 4 Phase A LFGCCS header construction contract (expected Dec 2026-Q1 2027); Phase A LCRS pump submittals; Tetra Tech BAS concept for Zone 4 Phases B-I.",
-  "review_date": "2027-01-15",
+  "strongest_signal": "OC Board 12/1/2026 supplemental item S37D: award of IFB 299-3104108-AR, Prima Zone 4 Phase A Main Gas Line Project, to Sukut Construction ($6,789,725, 240-day term) plus Tetra Tech BAS construction support ($1,461,526). Scope: ~8,500 LF HDPE LFG header, 6,560 LF HDPE condensate pipe, 7,500 LF HDPE air supply pipe; Tetra Tech BAS CQA scope covers condensate sumps, compressed-air piping and dual-contained condensate piping. Vote outcome not yet in published minutes.",
+  "watch_trigger": "12/1/2026 Board minutes (confirm S37D vote); Notice to Proceed and Sukut condensate-sump/pump/compressed-air submittals (early 2027); Zone 4 Phase A liner/LCRS completion (adjusted 1/27/2027) and leachate sump pump supply; Tetra Tech BAS concept for Zone 4 Phases B-I; Prima Renewable Energy Preliminary Design (Tetra Tech BAS, approved 10/13/2026).",
+  "review_date": "2026-12-16",
   "searches": [
     {
       "query": "Statewide feeds ca/feeds/*.json for Prima Deshecha / 30-AB-0019",
@@ -50,6 +50,42 @@
     {
       "query": "OC Waste & Recycling Prima Deshecha Zone 4 project manager engineering Tetra Tech BAS gas header staff report contact",
       "result": "nothing"
+    },
+    {
+      "query": "curl OC agenda staff report fc75636c (8/11/2026 Amendment 2, MA-299-25010215)",
+      "result": "useful"
+    },
+    {
+      "query": "Orange County Board of Supervisors August 11 2026 minutes Prima Zone 4 gas header",
+      "result": "useful"
+    },
+    {
+      "query": "\"Prima Zone 4\" Phase A landfill gas collection header bid OC Waste Recycling",
+      "result": "useful"
+    },
+    {
+      "query": "curl bidbanana.thebidlab.com/bid/N15g4GihLP9pP1Zk5e0a (redirects to bidbanana.com)",
+      "result": "blocked"
+    },
+    {
+      "query": "OC Board summary action minutes 8/11/2026 Tetra Tech BAS approved",
+      "result": "nothing"
+    },
+    {
+      "query": "\"Prima\" \"Zone 4\" \"Phase A\" gas header construction contract award 2026 Orange County",
+      "result": "useful"
+    },
+    {
+      "query": "ocagendaext.oc.gov meeting list: minutes 6/23, 8/11, 10/13/2026 and agendas 8/25-12/1/2026 grepped for Prima/OCWR",
+      "result": "useful"
+    },
+    {
+      "query": "R9-2024-0003 Prima Deshecha waste discharge requirements order pdf waterboards.ca.gov",
+      "result": "useful"
+    },
+    {
+      "query": "waterboards.ca.gov San Diego adopted orders 2025 index (r9_2025_0006.pdf)",
+      "result": "useful"
     }
   ],
   "documents_read": [
@@ -72,6 +108,71 @@
       "url": "https://ceqanet.lci.ca.gov/1999041035/32",
       "title": "Subsequent EIR - Increase in Maximum Daily Operations, Prima Deshecha Landfill",
       "date": "2026-01-28"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae",
+      "title": "OC BOS Agenda Staff Report 26001565 - Approve Amendment Number Two to Prima Zone 4 Gas Header Design (Tetra Tech BAS, MA-299-25010215)",
+      "date": "2026-08-11"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/9d0278fc-3d67-4c88-9bd5-226c7fe0f145",
+      "title": "OC BOS Summary Action Minutes, 8/11/2026 (Item 24 approved 5-0)",
+      "date": "2026-08-11"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/188aa5d6-2348-401b-8716-2624d8fc1e83",
+      "title": "OC BOS Agenda Staff Report 26-001345 - Amendments to Prima Zone 4 Phase A Mass Excavation and Liner Project (Sukut CCO 6; Tetra Tech BAS and SWT amendments)",
+      "date": "2026-06-23"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/187c5308-34d8-44fa-9c26-a4febc7890ba",
+      "title": "Attachment C - Sukut Contract Change Order No. 6, MA-299-24010124 (signed 5/11-5/12/2026)",
+      "date": "2026-05-06"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/afa634c2-827c-44f6-8a3c-7306a2197a07",
+      "title": "OC BOS Summary Action Minutes, 6/23/2026 (Item 89 approved 5-0)",
+      "date": "2026-06-23"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/ee63e4f2-2536-44d8-b310-4aff4a4e8c0f",
+      "title": "OC BOS Supplemental Agenda Staff Report 26002114 - Award Zone 4 Phase A Main Gas Line Construction & CM/QA/QC Services (item S37D)",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/5c7f4eae-3b67-4532-8629-122d08705f3d",
+      "title": "Attachment A - Contract MA-299-27010417 Tetra Tech BAS (construction support, CQA scope)",
+      "date": "2026-11-23"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/f963f11c-cc94-4c81-ad58-8ffe74746741",
+      "title": "Attachment B - Contract MA-299-27010091 with Sukut Construction (contract terms; no technical specs)",
+      "date": "2026-11-23"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/c11cb1fa-2266-4a6c-b571-264413930575",
+      "title": "Attachment D - Solicitation Results, IFB 299-3104108-AR DBB Prima Zone 4 Phase A Main Gas Line Project",
+      "date": "2026-11-23"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/1ef34043-1955-49fb-bdce-2c6f653537ba",
+      "title": "OC BOS Final Agenda Modifications 12/1/2026 (S37D not continued or deleted)",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/0884e2a6-dc3e-4ff6-b585-5557ee9e0cef",
+      "title": "OC BOS Summary Action Minutes, 10/13/2026 (Item 19 Prima Renewable Energy Preliminary Design approved 5-0)",
+      "date": "2026-10-13"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/sandiego/board_decisions/adopted_orders/2025/r9_2025_0006.pdf",
+      "title": "San Diego Water Board Order R9-2025-0006, WDRs for OCWR Prima Deshecha Zone 4 Landfill (adopted 2/12/2025)",
+      "date": "2025-02-12"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/sandiego/board_info/agendas/2025/feb/item6/item06_sd3.pdf",
+      "title": "OCWR comment letter on Tentative Order R9-2024-0003 (to Josh Hufferd)",
+      "date": "2024-07-31"
     }
   ],
   "signals": [
@@ -81,15 +182,15 @@
       "epa_facility_id": "",
       "operator": "OC Waste & Recycling (County of Orange)",
       "signal_type": "Bid / RFP (incl. municipal)",
-      "event_date": "2026-10-12",
-      "summary": "OCWR solicitation for design, permitting and construction of a NEW landfill-gas collection and control system (LFGCCS) header in Prima Zone 4 Phase A (design-build style, fixed-price lump sum). Bids were due 10/12/2026; award status not verified. Pre-award/early-design window for header condensate handling (sumps, condensate pumps, controls).",
-      "source_url": "https://bidbanana.thebidlab.com/bid/N15g4GihLP9pP1Zk5e0a",
-      "source_date": "2026-09",
-      "evidence_grade": "B",
-      "facts": "[DOCUMENTED SIGNAL, grade B - bid aggregator listing seen only as a search-result excerpt; host not reachable from this session] OC Waste & Recycling sought bids for design, permitting and construction of a new LFGCCS header in Prima Zone 4 Phase A; Class A license; 10% bid security; mandatory pre-bid/site visit 9/30 9:00 am, questions due 10/5, bids due 10/12 2:00 pm (2026 per listing). OC Board agenda item (8/11/2026, https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae) also states a separate solicitation covers this header work (feed excerpt).",
-      "inferences": "[INFERENCE] A new header across a new cell typically requires condensate drainage points/sumps; whether pumped condensate sumps, dual-phase wells or level controls are in scope is NOT documented. [INFERENCE] Because the contract includes design, the selected contractor (or Tetra Tech BAS as County design consultant) may still be choosing pumps/controls after award. Award date, awardee and amount UNKNOWN as of 2026-12-02; bid closed ~7 weeks ago, so a Board award item may appear Dec 2026-Feb 2027.",
+      "event_date": "2026-12-01",
+      "summary": "OC Board 12/1/2026 supplemental item S37D: award of IFB 299-3104108-AR (design-bid-build) Prima Zone 4 Phase A Main Gas Line Project to low bidder Sukut Construction ($6,789,725; 240-day term) and Tetra Tech BAS construction support/CQA ($1,461,526). Scope includes HDPE LFG header, condensate pipe, compressed-air supply pipe and condensate sumps; construction/submittals expected early 2027. Vote outcome not yet in published minutes.",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/ee63e4f2-2536-44d8-b310-4aff4a4e8c0f",
+      "source_date": "2026-11-23",
+      "evidence_grade": "A",
+      "facts": "[DOCUMENTED SIGNAL, grade A - OC Agenda Staff Report 26002114 for 12/1/2026, opened] Project 'is the backbone for collecting landfill gas from Zone 4'; installs approx. 8,500 LF HDPE LFG conveyance header, 6,560 LF HDPE condensate pipe and 7,500 LF HDPE air supply pipe across Zone 4 and Zone 1, tying into the existing flare system; driven by upcoming CARB LMR update requiring a gas collector within 180 days of initial refuse filling of a Zone 4 cell. Pre-qualification issued 9/2/2026; IFB issued 9/23/2026 to 5 pre-qualified firms; 4 bids: Sukut $6,789,725.00, Toro Enterprises $8,328,967.64, Big Ben $9,770,448.00, Environmental Construction $13,469,806.00; Engineer's Estimate $9,128,900 (Attachment D). Recommended contracts MA-299-27010091 (Sukut, 240 calendar days from NTP) and MA-299-27010417 (Tetra Tech BAS). Tetra Tech BAS contract scope (Attachment A, p.23) includes observation/documentation of 'HDPE piping, fittings, valves, condensate sumps, air piping, dual-contained condensate piping' and pressure testing of compressed-air and condensate carrier piping, plus tie-in/startup with OCWR LFG O&M staff. Item was not continued or deleted per 12/1/2026 Final Agenda Modifications; 12/1/2026 minutes not yet published (vote unverified).",
+      "inferences": "[INFERENCE] A compressed-air supply line run alongside condensate piping and sumps usually serves pneumatic condensate (and possibly well-dewatering) pumps; the pump type, count, controls and whether pumps are contractor-furnished or OCWR-furnished are NOT documented in the documents opened (technical specs/drawings not opened). [INFERENCE] Design-bid-build: equipment is likely named in Tetra Tech BAS's specifications (possibly 'or equal'), so the remaining window is the contractor submittal/substitution stage after NTP (likely Q1 2027). [INFERENCE] The v1 aggregator description (design, permitting and construction; bids due 10/12/2026) appears to describe this same solicitation; the bid due date is not confirmed in the County record.",
       "suggested_disposition": "Promote",
-      "suggested_next_action": "Request from OC Waste & Recycling procurement (County e-procurement portal) the Zone 4 Phase A LFGCCS header bid package, plan holders list, bid tabulation and award status; check whether the specs include condensate sumps/pumps and whether equipment is still open for submittal."
+      "suggested_next_action": "Request from OCWR Procurement (Nikki Aragon) or the County PM (Richard Trujillo) the IFB 299-3104108-AR plans and specifications (condensate sump / pump / compressed-air sections) and the expected NTP date; ask Sukut (estimating) whether condensate pumps and controls are still open for submittal."
     },
     {
       "facility_name": "Prima Deshecha Landfill",
@@ -98,14 +199,14 @@
       "operator": "OC Waste & Recycling (County of Orange)",
       "signal_type": "Capital project",
       "event_date": "2026-08-11",
-      "summary": "OC Board of Supervisors item: Amendment 2 to contract MA-299-25010215 with Tetra Tech BAS, Inc. for Prima Zone 4 Gas Header Design (+~$202,884; cumulative NTE $650,168; term to 3/7/2028) to conceptualize Zone 4 Phases A-I and refine design/bid documents for Zone 4 Phase A. Board vote outcome not verified.",
+      "summary": "OC Board approved (8/11/2026, Item 24, 5-0) Amendment 2 to Tetra Tech BAS contract MA-299-25010215 for Prima Zone 4 Gas Header Design: +$202,884, cumulative NTE $650,168, term to 3/7/2028; scope = conceptual plans for Zone 4 Phases A-I plus refined Phase A design/bid documents and engineering support through solicitation and construction.",
       "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae",
       "source_date": "2026-08-11",
-      "evidence_grade": "B",
-      "facts": "[DOCUMENTED SIGNAL, kept at grade B: official County agenda document but NOT opened - ocagendaext.oc.gov is blocked in this session; content known only from search excerpts/statewide feed] Amendment Two to MA-299-25010215 with Tetra Tech BAS for Prima Zone 4 Gas Header Design: adds ~$202,884 (staff report) / $202,887 (agenda summary); cumulative NTE $650,168; extends to 3/7/2028; scope = conceptual plans for Zone 4 Phases A-I plus refined design and bid documents for Phase A. Separately (grade B, govly award aggregator excerpt) a 12/5/2024 award of $358,420 for design of the Zone 4 Phase A Main Gas Line. Tetra Tech BAS also holds the South Region LFG services (O&M) contract incl. Prima Deshecha (CEQAnet NOE SCH 2025081158, posted 8/26/2025 - opened, grade A).",
-      "inferences": "[INFERENCE] Tetra Tech BAS is both the County's header designer and the incumbent LFG O&M contractor, so it is the most likely party specifying condensate/dewatering equipment for Zone 4 Phases A-I. Future phases B-I imply repeat header/condensate work over many years. Board approval of Amendment 2 is assumed likely but NOT verified.",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, grade A - staff report 26001565 opened; vote confirmed in 8/11/2026 Summary Action Minutes, Item 24, motion Sarmiento/Wagner, Ayes: Nguyen, Sarmiento, Wagner, Chaffee, Foley - https://ocagendaext.oc.gov/ExtDocViewer/9d0278fc-3d67-4c88-9bd5-226c7fe0f145] Original contract awarded 11/19/2024 (#24), NTE $358,342, 30 months; Amendment 1 executed 5/13/2026 (+$88,942, to 9/9/2026, cumulative $447,284); Amendment 2 adds $202,884 (minutes say $202,887) for cumulative NTE $650,168 through 3/7/2028. Scope: LFG generation estimates, gas modeling and construction plans/documents for the Zone 4 Phase A header; conceptual plans for Zone 4 Phases A-I. Funded from OCWR Capital Project Fund 273 (FY 2026-27 budget). Department contacts: Tom Koutroulis, Hany Ahmed. Separately (grade A, 10/13/2026 minutes Item 19, approved 5-0): contract MA-299-27010248 with Tetra Tech BAS for Prima Deshecha Landfill Renewable Energy Preliminary Design, two-year term, $2,224,265.",
+      "inferences": "[INFERENCE] Tetra Tech BAS is the County's header designer, construction CQA firm and South Region LFG services contractor, so it is the most likely party specifying condensate/dewatering equipment for Phase A and future Phases B-I. Phases B-I imply repeat header/condensate work over many years (timing not documented). The renewable energy design may add gas conditioning/condensate handling, but its scope was not opened.",
       "suggested_disposition": "Promote",
-      "suggested_next_action": "Request the 8/11/2026 Board item minutes (approval) and Amendment 2 scope from the Clerk of the Board, then ask OCWR's Prima Zone 4 project manager / Tetra Tech BAS design lead whether condensate sumps and pumps are part of the Phase A header design and Phases B-I concept."
+      "suggested_next_action": "Ask Tetra Tech BAS (Caleb Moore) / OCWR PM Richard Trujillo which condensate sump pump and controls standard is specified for Phase A and whether the Zones 4 B-I concept and the renewable energy preliminary design will standardize condensate/dewatering equipment."
     },
     {
       "facility_name": "Prima Deshecha Landfill",
@@ -113,18 +214,153 @@
       "epa_facility_id": "",
       "operator": "OC Waste & Recycling (County of Orange)",
       "signal_type": "Expansion / new cell",
-      "event_date": "2023-09-26",
-      "summary": "Zone 4 (new 473-acre landfill area, nine phased lateral expansions) under construction: Sukut Construction Zone 4 Phase A mass excavation and liner contract MA-299-24010124 ($88.2M, approved 9/26/2023; June 2026 change order #6 would raise it to $98.7M and 1,185 days). San Diego Water Board WDR order (tentative R9-2024-0003) requires lined units with leachate collection and removal systems.",
-      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/fc75636c-77a2-4518-8adb-f61c3e1d08ae",
-      "source_date": "2026-08-11",
-      "evidence_grade": "B",
-      "facts": "[VERIFIED HISTORICAL FACT, grade A, opened] San Diego Water Board Notice of Determination (CEQAnet SCH 1999041035 doc, received 6/27/2024) for Amendment No. 4 GDP - Zone 4 Project: OCWR proposes a new Zone 4 landfill operated concurrently with Zone 1. CEQAnet SEIR (8/4/2021): imported soil for liner installation for all future Zone 4 phases. [DOCUMENTED SIGNAL, grade B, search excerpts only] Sukut contract MA-299-24010124 $88,206,536, 750-day term, Board approved 9/26/2023; June 2026 change order #6 +$9,819,459 to cumulative $98,741,594 and 1,185-day term (vote not verified); Tetra Tech BAS construction management contract extended to 7/30/2027 ($11,759,876). Tentative Order R9-2024-0003: nine phased expansions, Phase A 64 acres; discharger must build LCRS (adoption/final order number not verified; document host not reachable).",
-      "inferences": "[INFERENCE] Phase A liner/LCRS is likely already being built under Sukut's contract, so LCRS piping is probably committed; leachate sump pumps, risers and level controls may be in Sukut's scope, a separate OCWR purchase, or a later operations item - UNKNOWN. Construction appears active (term extended) but site progress not verified. Later Phases B-I create recurring new-cell LCRS opportunities.",
+      "event_date": "2026-06-23",
+      "summary": "Zone 4 Phase A (65 acres, ~12.3M CY capacity) liner/LCRS construction by Sukut (MA-299-24010124): Board approved CCO 6 on 6/23/2026 (Item 89, 5-0), cumulative $98,741,594, adjusted completion 1/27/2027. Scope includes leachate collection and gas collection systems. Water Board Order R9-2025-0006 (adopted 2/12/2025) requires LCRS sumps designed to hold fluid at or below 6 inches for efficient pump operation and monthly leachate volume reporting.",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/188aa5d6-2348-401b-8716-2624d8fc1e83",
+      "source_date": "2026-06-23",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, grade A - staff report 26-001345 and CCO 6 (Attachment C) opened; vote confirmed in 6/23/2026 Summary Action Minutes Item 89, motion Foley/Wagner, 5-0 - https://ocagendaext.oc.gov/ExtDocViewer/afa634c2-827c-44f6-8a3c-7306a2197a07] Project covers 65 acres, ~12.3M CY capacity, ~7M CY excavation, protective liner, 'installation of systems for leachate collection, landfill gas collection and facility drainage control'. Contract awarded 9/26/2023 ($88,206,536); CCO 1-5 (incl. CCO 3 'WMU-2, Grading, Drainage & LCRS Facility Piping Modifications' $181,457.96); CCO 6 +$9,819,458.86 for unforeseen geology (stockpile relocation, C3 buttress, remedial grading); adjusted completion 1/27/2027. Tetra Tech BAS construction management (MA-299-22011312) amended to $11,759,876 through 7/30/2027; SWT Engineering support to $360,049. [VERIFIED, grade A - Order R9-2025-0006, adopted 2/12/2025, https://www.waterboards.ca.gov/sandiego/board_decisions/adopted_orders/2025/r9_2025_0006.pdf] Corrects v1: tentative order R9-2024-0003 was adopted as R9-2025-0006. Spec. 12: LCRS must convey leachate to a lined sump, collection area or holding tank; capacity twice anticipated daily volume; 'keep the depth of fluid in any sump at or below six inches, the minimum depth needed to ensure efficient pump operation'; annual LCRS testing; monthly leachate volumes reported. Attachment B: leachate flows to leachate sumps downgradient of the waste prism.",
+      "inferences": "[INFERENCE] The order's 6-inch sump limit effectively requires pumped sumps with level control; whether Phase A sump pumps/controls are in Sukut's contract, OCWR-furnished, or still to be bought is NOT documented. With liner completion targeted 1/27/2027, any pump/controls submittal is likely now or already done. Phases B-I will repeat the LCRS sump requirement (timing undocumented).",
       "suggested_disposition": "Monitor",
-      "suggested_next_action": "Ask OCWR (Prima Zone 4 project manager) who supplies and when they will select the Phase A leachate sump/riser pumps and level controls (Sukut submittal vs. OCWR-furnished), and request the Phase A LCRS design drawings/specs."
+      "suggested_next_action": "Ask OCWR (Kevin Oxford, Sr. O&M Manager, or Richard Trujillo) whether the Zone 4 Phase A leachate sump pumps and level controls are already installed/submitted under Sukut's contract or will be OCWR-furnished at turnover (~Jan 2027)."
     }
   ],
   "contacts": [
+    {
+      "name": "Richard Trujillo",
+      "organization": "OC Waste & Recycling",
+      "org_type": "Municipality",
+      "title": "County Project Manager, Prima Zone 4 Phase A Main Gas Line Project",
+      "functional_role": "Project engineer",
+      "email": "richard.trujillo@ocwr.ocgov.com",
+      "email_status": "Unverified",
+      "phone": "949-728-3055",
+      "phone_status": "Unverified",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/5c7f4eae-3b67-4532-8629-122d08705f3d",
+      "notes": "CURRENT (contract notices, 11/23/2026). County PM named in Sukut contract MA-299-27010091 and Tetra Tech BAS contract MA-299-27010417; based at Prima Deshecha Landfill. Name misspelled 'Trujilly' once in Sukut contract. Best first engineering contact for Zone 4 condensate scope."
+    },
+    {
+      "name": "Hany Ahmed",
+      "organization": "OC Waste & Recycling",
+      "org_type": "Municipality",
+      "title": "Deputy Director, South Region",
+      "functional_role": "Site decision-maker (EM/GOM)",
+      "email": "",
+      "email_status": "",
+      "phone": "949-728-3043",
+      "phone_status": "Unverified",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/ee63e4f2-2536-44d8-b310-4aff4a4e8c0f",
+      "notes": "CURRENT. Department contact on 6/23, 8/11 and 12/1/2026 Board items for Prima Zone 4; signed Sukut CCO 6 as Deputy Director, South Region."
+    },
+    {
+      "name": "Kevin Oxford",
+      "organization": "OC Waste & Recycling",
+      "org_type": "Municipality",
+      "title": "Sr. O&M Manager (Project Manager on Zone 4 Phase A liner CCO 6)",
+      "functional_role": "O&M lead",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/187c5308-34d8-44fa-9c26-a4febc7890ba",
+      "notes": "RECENT (CCO 6 dated 5/6/2026). Listed as Project Manager for Zone 4 Phase A Mass Excavation & Liner; likely relevant to leachate sump pumps at turnover. No phone/email in source."
+    },
+    {
+      "name": "Tom Koutroulis",
+      "organization": "OC Waste & Recycling",
+      "org_type": "Municipality",
+      "title": "Director, OC Waste & Recycling",
+      "functional_role": "Regional approver",
+      "email": "",
+      "email_status": "",
+      "phone": "714-834-4122",
+      "phone_status": "Unverified",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/ee63e4f2-2536-44d8-b310-4aff4a4e8c0f",
+      "notes": "CURRENT. Department head; listed contact on all Prima Zone 4 Board items. Approver, not day-to-day engineering."
+    },
+    {
+      "name": "Nikki Aragon",
+      "organization": "OC Waste & Recycling",
+      "org_type": "Municipality",
+      "title": "Procurement Services (contract cc)",
+      "functional_role": "Procurement",
+      "email": "nikki.aragon@ocwr.ocgov.com",
+      "email_status": "Unverified",
+      "phone": "714-834-3712",
+      "phone_status": "Unverified",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/5c7f4eae-3b67-4532-8629-122d08705f3d",
+      "notes": "CURRENT. Procurement cc on Tetra Tech BAS contract MA-299-27010417; route for IFB 299-3104108-AR plans/specs and bid documents."
+    },
+    {
+      "name": "Caleb Moore",
+      "organization": "Tetra Tech BAS, Inc.",
+      "org_type": "Civil engineering firm",
+      "title": "Contract notice contact (construction support, Zone 4 Phase A Main Gas Line)",
+      "functional_role": "Project engineer",
+      "email": "caleb.moore@tetratech.com",
+      "email_status": "Unverified",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/5c7f4eae-3b67-4532-8629-122d08705f3d",
+      "notes": "CURRENT. Tetra Tech BAS, Diamond Bar office. Tetra Tech BAS is header designer (MA-299-25010215), CQA/construction support (MA-299-27010417) and South Region LFG services contractor. Exact title not stated in source."
+    },
+    {
+      "name": "Hal Arbogast",
+      "organization": "Tetra Tech BAS, Inc.",
+      "org_type": "Civil engineering firm",
+      "title": "Sr. Construction Manager, Zone 4 Phase A Mass Excavation & Liner",
+      "functional_role": "Project engineer",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/187c5308-34d8-44fa-9c26-a4febc7890ba",
+      "notes": "RECENT (signed CCO 6, 5/11/2026). Construction manager for the liner/LCRS contract; knows LCRS sump/pump submittal status. No phone/email in source."
+    },
+    {
+      "name": "Nicholas Osborne",
+      "organization": "Sukut Construction, LLC",
+      "org_type": "Other",
+      "title": "Contractor notice contact, Prima Zone 4 Phase A Main Gas Line contract",
+      "functional_role": "Partner",
+      "email": "estimating@sukut.com",
+      "email_status": "Unverified",
+      "phone": "(714) 540-5351",
+      "phone_status": "Unverified",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://ocagendaext.oc.gov/ExtDocViewer/f963f11c-cc94-4c81-ad58-8ffe74746741",
+      "notes": "CURRENT (contract MA-299-27010091, 11/23/2026). Apparent low bidder/awardee for gas line and liner contractor; email is a generic estimating mailbox. Title not stated."
+    },
+    {
+      "name": "Josh Hufferd",
+      "organization": "San Diego Regional Water Quality Control Board",
+      "org_type": "Regulator",
+      "title": "Engineering Geologist, Site Restoration and Waste Management Unit",
+      "functional_role": "Regulator",
+      "email": "",
+      "email_status": "",
+      "phone": "",
+      "phone_status": "",
+      "facility_name": "Prima Deshecha Landfill",
+      "state": "CA",
+      "source_url": "https://www.waterboards.ca.gov/sandiego/board_info/agendas/2025/feb/item6/item06_sd3.pdf",
+      "notes": "HISTORICAL (7/31/2024 OCWR comment letter addressee on Zone 4 WDR). Source for Zone 4 LCRS design/CQA reports via public records; not a buyer."
+    },
     {
       "name": "Ignacio Rincon",
       "organization": "OC Waste & Recycling",
@@ -171,6 +407,32 @@
       "notes": "HISTORICAL (6/27/2024 NOD for Zone 4). Regulator - source for the adopted Zone 4 WDR and Phase A LCRS design submittals via public records; not a buyer."
     }
   ],
-  "audit": "Process A s.21: (1) Header existence is not proof of pumped condensate - condensate/pump scope labeled INFERENCE in all rows; technical relevance held at 3, no Lorentz fit claimed. (2) Board approval of Amendment 2 (8/11/2026) and of Sukut change order #6 NOT verified - stated as unverified, not as funded fact. (3) Header bid closed 10/12/2026 (past date) - award status UNKNOWN; commercial timing reduced from 4 to 3 because the window may have narrowed if awarded in Nov 2026, though design-build scope may keep equipment selection open. (4) Sukut liner contract is active construction (approved 2023) - not treated as an upcoming spec opportunity for the liner itself; only LCRS pump/controls supply route flagged as unknown, row suggested Monitor. (5) Consultant role: Tetra Tech BAS role limited to documented scope (header design contract, LFG O&M services, construction management); not assumed to select pumps. (6) Evidence grade: OC agenda (ocagendaext.oc.gov), bid aggregator and Water Board documents could not be opened (hosts blocked), so those rows kept at grade B per feed note even though the agenda is an official record; only CEQAnet pages opened (grade A). Tier 1 retained on ES 3 / CT 3 because a current header design + header procurement + new-cell LCRS is a pre-construction specification event, but it depends on confirming the B-grade items. (7) Contacts are CEQA/regulator staff only; no engineering decision-maker was named in a readable source - gap flagged for David.",
-  "checked_date": "2026-12-02"
+  "audit": "Process A s.21 re-run 2026-12-02: (1) Condensate existence is not a pumping requirement - the documented scope is condensate sumps, condensate piping and 7,500 LF compressed-air piping; pneumatic pumps are labeled INFERENCE, so evidence strength held at 3 (not 4: pumps not explicitly named in documents opened). (2) Funding/approval: Amendment 2 (8/11) and Sukut CCO 6 (6/23) now confirmed approved in minutes; the 12/1/2026 gas line award is on the agenda and not continued, but the vote is NOT verified - stated as recommended award. (3) Temporal: v1 'bids due 10/12/2026' past date - County record shows IFB issued 9/23/2026 and bids received; award going to Board 12/1/2026, so the opportunity moved from bid to post-award submittal stage; construction (240 days) not started. Commercial timing raised 3->4 because equipment submittals/selection should occur after NTP (early 2027). (4) Liner contract is active construction near completion (1/27/2027) - not treated as an upcoming liner spec; LCRS sump pump row kept at Monitor. (5) Consultant role: Tetra Tech BAS roles limited to documented contracts (header design, CQA/construction support, CM, renewable energy preliminary design); not assumed to select pumps. (6) Correction: v1 described the header job as design-permit-construct per an aggregator; County record shows DBB IFB 299-3104108-AR with design by Tetra Tech BAS. Correction: WDR is adopted Order R9-2025-0006 (2/12/2025), not tentative R9-2024-0003. (7) Regulatory requirement (6-inch sump limit 'for efficient pump operation') is a condition, and the equipment opportunity depends on supply route - flagged unknown. (8) No Lorentz technical fit claimed. Tier 1 retained: ES 3 / CT 4 / TR 3, a current funded header construction with condensate sumps and air supply going to contract now.",
+  "checked_date": "2026-12-02",
+  "limitations": [
+    "bidbanana.thebidlab.com redirects to bidbanana.com, which the proxy refused (HTTP 403); aggregator bid listing not reopened (superseded by County records).",
+    "12/1/2026 Board Summary Action Minutes not yet published on ocagendaext.oc.gov; S37D award vote unverified (item was not continued or deleted per Final Agenda Modifications).",
+    "IFB 299-3104108-AR technical specifications and drawings not found/opened; Sukut contract Attachment B holds contract terms only, so condensate pump type and supply responsibility are unknown.",
+    "Zone 4 Phase A liner/LCRS plans and specs not opened; leachate sump pump supply route unknown.",
+    "oclandfills.com not checked (County agenda records answered the bid/award questions)."
+  ],
+  "recheck": {
+    "date": "2026-12-02",
+    "previous_disposition": "TIER 1",
+    "changes": [
+      "Amendment 2 to Tetra Tech BAS MA-299-25010215 confirmed: staff report opened and Board approval 8/11/2026 Item 24 (5-0) confirmed in minutes; B -> A.",
+      "Header solicitation corrected: County record is DBB IFB 299-3104108-AR (pre-qual 9/2/2026, IFB 9/23/2026, 4 bids), not design-permit-construct; recommended award 12/1/2026 (S37D) to Sukut $6,789,725 plus Tetra Tech BAS CQA $1,461,526; scope includes 6,560 LF condensate pipe, 7,500 LF air supply pipe and condensate sumps; source changed from bid aggregator to County staff report; B -> A.",
+      "Sukut liner contract and CCO 6 confirmed (CCO 6 document opened; Board approval 6/23/2026 Item 89, 5-0; adjusted completion 1/27/2027); project scope explicitly includes leachate collection and gas collection systems; B -> A.",
+      "Water Board order corrected: tentative R9-2024-0003 adopted as Order R9-2025-0006 on 2/12/2025; LCRS sumps must keep fluid at or below 6 inches 'for efficient pump operation'; monthly leachate volumes reported.",
+      "New finding: Tetra Tech BAS Prima Deshecha Renewable Energy Preliminary Design contract MA-299-27010248 ($2,224,265) approved 10/13/2026 (added to Capital project row facts).",
+      "Commercial timing 3 -> 4; evidence strength and technical relevance unchanged at 3; tier unchanged (TIER 1); review date moved to 2026-12-16 to check 12/1 minutes.",
+      "Contacts added: Richard Trujillo (County PM, Zone 4 Phase A gas line), Hany Ahmed (Deputy Director South Region), Kevin Oxford (Sr. O&M Manager), Tom Koutroulis (Director), Nikki Aragon (Procurement), Caleb Moore and Hal Arbogast (Tetra Tech BAS), Nicholas Osborne (Sukut), Josh Hufferd (Water Board) - all Unverified."
+    ],
+    "still_unverified": [
+      "Board vote on 12/1/2026 item S37D (minutes not yet published).",
+      "Whether condensate pumps (and pneumatic type) are in the gas line contract scope, and contractor- vs OCWR-furnished; specs/drawings not opened.",
+      "Bid due date of ~10/12/2026 (only in aggregator excerpt).",
+      "Supply route and status of Zone 4 Phase A leachate sump pumps and level controls."
+    ]
+  }
 }
