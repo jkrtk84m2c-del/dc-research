@@ -54,4 +54,4 @@ for your site, open the source document; if you can't, keep that finding at evid
 - List every host that refused you in `limitations` (or in blocked_reason if it stopped the job).
 
 ## Event-date check (added 2026-12-02)
-For every signal, say in `inferences` whether the project, bid or event has already passed and, if so, what follow-on opportunity remains (next phase, re-bid, standing order, installed pump fleet). If none remains, still record it, but say "PASSED - NO FOLLOW-ON" so the merge-time review can exclude it as too old.
+For every signal, say in `inferences` whether the project, bid or event has already passed and, if so, what follow-on opportunity remains (next phase, re-bid, standing order, installed pump fleet). If none remains, still record it, but say "PASSED - NO FOLLOW-ON" so the merge-time review can exclude it as too old. Name the source for any follow-on; an inferred follow-on with no source is not enough. If unsure, say so: the review keeps it and flags it for David.

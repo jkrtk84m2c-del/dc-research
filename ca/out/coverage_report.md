@@ -15,7 +15,7 @@
 
 Tier 1+2+3 + no-signal = 25 (eligible screened); + excluded/blocked/pending = 25
 
-- signals.csv rows: 41 · excluded as too old: 7 · contacts.csv rows: 34 · rows rejected by validation: 0
+- signals.csv rows: 41 · excluded as too old: 7 · kept as judgment call: 9 · contacts.csv rows: 34 · rows rejected by validation: 0
 
 ## Excluded as too old (7 signals)
 
@@ -30,6 +30,22 @@ Event already passed (bid closed or awarded, construction finished) with no foll
 | 2662 | Mid-Valley Sanitary Landfill | Capital project | 2025-12-16 | Flare station bid closed 12/16/2025 ('Award in Process'); flares/blowers only, no liquids scope documented | https://www.highergov.com/sl/contract-opportunity/ca-landfill-gas-flare-station-at-the-mid-va-58962105/ |
 | 3393 | Kirby Canyon Recycling & Disposal Facility | Operational failure | 2025-08-06 | Leachate pump trip/troubleshooting Jul-Aug 2025; no repair or replacement project documented. Pump questions are covered by the site's open watered-in-wells signal | https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1812/a1812_kirby_canyon_landfill_012826_2025_b-pdf.pdf?rev=81b3eed304724ee084867cfe1385f8c2&sc_lang=en |
 | 3733 | Fink Road Landfill | Capital project | 2025-07-01 | Contract awarded 7/2025 (18 wells, <$1M); research rates it likely built; next GCCS phase not documented. Site keeps its Cell 7 signal | https://www.stancounty.com/bos/minutes/2025/min07-01-25.pdf |
+
+## Kept, judgment call (9 signals)
+
+Event or document date has passed, but a source documents a possible follow-on, so the row was kept (when in doubt, keep). These are in signals.csv; their inferences start with "EVENT PASSED - KEPT AS JUDGMENT CALL". Confirm or reject them when sorting the inbox.
+
+| Site ID | Facility | Signal type | Event date | Why kept |
+|---|---|---|---|---|
+| 1038 | Puente Hills Landfill | Capital project | 2024-01 | Compressor purchase itself is past (Jan 2024), but the report documents an installed pneumatic-pump fleet: a standing retrofit/replacement opportunity |
+| 1038 | Puente Hills Landfill | Other regulatory / compliance | 2013-10-09 | Standing closure/post-closure order with ongoing condensate, LCRS and barrier pumping |
+| 1727 | Redwood Landfill | Permit action | 2009-08 | Order still in force (Feb 2024); requires ongoing pumping of leachate from gas wells |
+| 2367 | Badlands Landfill | Expansion / new cell | 2025-08-26 | Stage 1 complete (8/2025), but permit covers ~17 stages; next stage is the follow-on |
+| 2871 | Sycamore Landfill | Expansion / new cell | 2018-12-12 | Eleven future phases permitted; build-out ongoing |
+| 3171 | Cold Canyon Landfill | Expansion / new cell | 2015-07 | Future Modules 10-16 permitted; status unknown, not shown complete |
+| 3388 | Newby Island Sanitary Landfill | Permit action | 2005-05-01 | Order still operative; requires pumps in existing and future gas wells (ongoing) |
+| 3393 | Kirby Canyon Recycling & Disposal Facility | Capital project | 2025-09-23 | 2025 drilling is past, but the permit authorizes up to 50 new and 103 replacement wells: documented follow-on |
+| 3733 | Fink Road Landfill | Other regulatory / compliance | 2024-04-22 | NOV (2024); corrective action and pond status unknown, and intake has since doubled; not shown resolved |
 
 Whole ledger: 542 Site IDs → {'EXCLUDED': 280, 'UNRESOLVED': 141, 'ELIGIBLE': 121}
 

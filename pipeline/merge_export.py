@@ -1,7 +1,9 @@
 """Stage 3: merge ca/results/*.json -> signals.csv, contacts.csv, updated ledger, coverage report.
 Validates every row against the CRM spec; invalid rows go to rejects.csv, never silently fixed.
 Event-date check: every signal whose event_date is blank or before the run date must have a decision in
-config/event_date_review_<state>.csv (keep / exclude, with a reason). "exclude" = the project, bid or event
+config/event_date_review_<state>.csv (keep / keep-flag / exclude, with a reason). "keep-flag" = judgment call:
+the row is exported, its inferences start with "EVENT PASSED - KEPT AS JUDGMENT CALL: <reason>.", and it is listed in
+the coverage report under "Kept, judgment call" for David to confirm. "exclude" = the project, bid or event
 has passed and there is no follow-on opportunity; those rows leave signals.csv and are listed in the coverage
 report under "Excluded as too old". A past-dated row with no decision is rejected, not exported.
 Usage: python pipeline/merge_export.py [--scope scale_test|all] [--out ca/out]
@@ -22,7 +24,7 @@ def load_review(path):
 def main(scope, outdir):
     today = datetime.date.today().isoformat()
     review = load_review(ROOT / "config/event_date_review_ca.csv")
-    too_old = []
+    too_old, flagged = [], []
     ledger_path = ROOT / "ca/ledger.csv"
     ledger = list(csv.DictReader(open(ledger_path, newline="", encoding="utf-8")))
     in_scope = [s for s in ledger if scope == "all" or s["in_scale_test"]]
@@ -50,10 +52,13 @@ def main(scope, outdir):
             errs = validate_signal(row)
             if not errs and (not row["event_date"] or row["event_date"] < today):
                 rv = review.get((s["site_id"], row["signal_type"], row["event_date"], row["source_url"]))
-                if rv is None or rv["decision"] not in ("keep", "exclude"):
-                    errs = ["event date is past or blank and has no keep/exclude decision in config/event_date_review_ca.csv"]
+                if rv is None or rv["decision"] not in ("keep", "keep-flag", "exclude"):
+                    errs = ["event date is past or blank and has no keep/keep-flag/exclude decision in config/event_date_review_ca.csv"]
                 elif rv["decision"] == "exclude":
                     too_old.append({**row, "site_id": s["site_id"], "reason": rv["reason"]}); continue
+                elif rv["decision"] == "keep-flag":
+                    row["inferences"] = f"EVENT PASSED - KEPT AS JUDGMENT CALL: {rv['reason'].rstrip('.')}. " + row["inferences"]
+                    flagged.append({**row, "site_id": s["site_id"], "reason": rv["reason"]})
             (rejects.append({"file": "signals", "site_id": s["site_id"], "errors": "; ".join(errs), **row})
              if errs else signals.append(row))
     fac = {(r["facility_name"], r["state"]) for r in signals}
@@ -87,7 +92,7 @@ def main(scope, outdir):
              f"- Failed — BLOCKED: **{c['BLOCKED']}** · not run — PENDING: **{c['PENDING']}**", ""]
     lines += ["| Disposition | Sites |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(c.items())]
     lines += ["", f"Tier 1+2+3 + no-signal = {screened} (eligible screened); + excluded/blocked/pending = {len(in_scope)}",
-              "", f"- signals.csv rows: {len(signals)} · excluded as too old: {len(too_old)} · contacts.csv rows: {len(contacts)} · rows rejected by validation: {len(rejects)}"]
+              "", f"- signals.csv rows: {len(signals)} · excluded as too old: {len(too_old)} · kept as judgment call: {len(flagged)} · contacts.csv rows: {len(contacts)} · rows rejected by validation: {len(rejects)}"]
     if problems:
         lines += ["", "## Sites not done, and why", "", "| Site ID | Site | Status | Reason |", "|---|---|---|---|"]
         lines += [f"| {s['site_id']} | {s['site_name']} | {s['disposition']} | {problems[s['site_id']]} |"
@@ -99,6 +104,16 @@ def main(scope, outdir):
         lines += ["| Site ID | Facility | Signal type | Event date | Why excluded | Source |", "|---|---|---|---|---|---|"]
         lines += [f"| {r['site_id']} | {r['facility_name']} | {r['signal_type']} | {r['event_date'] or '(blank)'} | "
                   f"{r['reason']} | {r['source_url']} |" for r in too_old]
+    else:
+        lines += ["None."]
+    lines += ["", f"## Kept, judgment call ({len(flagged)} signals)", "",
+              "Event or document date has passed, but a source documents a possible follow-on, so the row was kept "
+              "(when in doubt, keep). These are in signals.csv; their inferences start with "
+              "\"EVENT PASSED - KEPT AS JUDGMENT CALL\". Confirm or reject them when sorting the inbox.", ""]
+    if flagged:
+        lines += ["| Site ID | Facility | Signal type | Event date | Why kept |", "|---|---|---|---|---|"]
+        lines += [f"| {r['site_id']} | {r['facility_name']} | {r['signal_type']} | {r['event_date'] or '(blank)'} | "
+                  f"{r['reason']} |" for r in flagged]
     else:
         lines += ["None."]
     full = collections.Counter(s["status"] for s in ledger)

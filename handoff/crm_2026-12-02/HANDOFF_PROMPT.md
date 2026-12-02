@@ -22,7 +22,7 @@ You are working on David's CRM. The research pipeline has produced a batch of fi
 | `contacts.csv` | 34 | **Import file** for contacts (all research-found, all `Unverified`) |
 | `site_map.csv` | 25 | Lookup: `facility_name` ↔ SWIS number (`state_facility_id`) ↔ CalRecycle name, tier, customer flag, review date. **Not** for import; use it to match sites |
 | `customers.csv` | 16 | David's existing-customer list (10 CA, 6 other states) with match method. Reference only |
-| `coverage_report.md` | — | Coverage counted by code: 25/25 done, 0 failed; 7 signals excluded as too old (listed with reasons) |
+| `coverage_report.md` | — | Coverage counted by code: 25/25 done, 0 failed; 7 signals excluded as too old, 9 kept as judgment calls (both listed with reasons) |
 | `RUN_SUMMARY.md` | — | Plain-language summary: top sites, re-check results, open items |
 | `SHA256SUMS` | — | Checksums. Verify them first: `sha256sum -c SHA256SUMS` |
 
@@ -51,6 +51,7 @@ Values used (all from the spec): `signal_type` (7 of the 11 values), `evidence_g
 ## Known data points to check in the preview
 
 - **Too-old signals were removed before export.** 7 signals whose project, bid or event had already passed with no follow-on opportunity are not in `signals.csv`; `coverage_report.md` lists them under "Excluded as too old". Don't re-add them. If the CRM already holds one of them from an earlier package, report it to David rather than deleting it.
+- **Judgment-call rows.** 9 rows have `inferences` starting "EVENT PASSED - KEPT AS JUDGMENT CALL: …" (listed in `coverage_report.md` under "Kept, judgment call"). Import them like any other row, as New; David decides on them when sorting.
 
 - **Partial dates.** 6 rows have a partial or blank `event_date` (e.g. `2026-02`, `2019`, or blank where the source gives no date), and 9 have a partial `source_date`. They're kept as the sources give them rather than invented. **Check the CRM accepts them.** If it needs full dates, ask David whether to use the first of the month/year or leave them blank. Don't fill them silently.
 - **Long text.** `facts` can run to ~3,900 characters and `summary` to ~710. Check field limits, and report rather than truncate.
