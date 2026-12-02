@@ -38,3 +38,8 @@ condensate pumps, leachate/LCRS pumps, level/pressure monitoring, controls). Rep
 ## Output
 Write `/home/user/dc-research/ca/results/<site_id>.json` (valid JSON, one file) as soon as you finish.
 Then reply with one line: site_id, disposition, and the strongest signal.
+
+## Note on the statewide feeds (2026-12-02)
+Both feed files were built mostly from search-result excerpts, because www.epa.gov, ww2.arb.ca.gov and
+ceqanet.lci.ca.gov were blocked at the time. Those hosts are now allowed. Before you rely on a feed finding
+for your site, open the source document; if you can't, keep that finding at evidence_grade B and say so.
