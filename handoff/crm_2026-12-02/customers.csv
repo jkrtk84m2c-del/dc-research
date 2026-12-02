@@ -1,0 +1,17 @@
+site_name,state,swis_number,ca_site_id,match_method,epa_facility_id,operator,customer_status,lorentz_application,customer_since,research_handling,account_notes
+El Sobrante Landfill,CA,33-AA-0217,2402,SWIS,,WM,Active customer,Gas-well dewatering,,Screen like other sites,Pilot control site (validated 2026-11-30). Please confirm details.
+Sunshine Canyon Landfill,CA,19-AA-2000,4702,SWIS,,Republic Services,Active customer,Gas-well dewatering,,Screen like other sites,Please confirm details. 2025 TAC report: 204 dewatering pumps installed in gas wells (brand unknown).
+Altamont Landfill,CA,01-AA-0009,7,name -> 'Altamont Landfill & Resource Recovery' (please confirm),,WM,Active customer,Leachate/LCRS,,Screen like other sites,
+Apex Landfill,NV,,,,,Republic Services,Active customer,Multiple,,Screen like other sites,
+Cedar Hills Landfill,WA,,,,,Municipality,Past customer,Gas-well dewatering,,Screen like other sites,
+Cold Canyon Landfill,CA,40-AA-0004,3171,"name -> 'Cold Canyon Landfill, Inc.' (please confirm)",,Waste Connections,Active customer,Leachate/LCRS,,Screen like other sites,
+Columbia Ridge Landfill,OR,,,,,WM,Active customer,Multiple,,Screen like other sites,
+Dry Creek Landfill,OR,,,,,Waste Connections,Active customer,Gas-well dewatering,,Screen like other sites,
+Otay Landfill,CA,37-AA-0010,2863,name -> 'Otay Landfill' (please confirm),,Republic Services,Active customer,Gas-well dewatering,,Screen like other sites,
+Potrero Hills Landfill,CA,48-AA-0075,3591,name -> 'Potrero Hills Landfill' (please confirm),,Waste Connections,Active customer,Leachate/LCRS,,Screen like other sites,
+Simi Valley,CA,56-AA-0007,3954,name -> 'Simi Valley Landfill & Recycling Center' (please confirm),,WM,Active customer,Leachate/LCRS,,Screen like other sites,
+Sycamore Landfill,CA,37-AA-0023,2871,name -> 'Sycamore Landfill' (please confirm),,Republic Services,Active customer,Leachate/LCRS,,Screen like other sites,
+Tehama County Landfill,CA,52-AA-0001,3778,name -> 'Tehama County/Red Bluff  Landfill' (please confirm),,Waste Connections,Active customer,Leachate/LCRS,,Screen like other sites,
+Wasatch Regional Landfill,UT,,,,,Republic Services,Active customer,Leachate/LCRS,,Screen like other sites,
+Wasco County Landfill,OR,,,,,Waste Connections,Active customer,Gas-well dewatering,,Screen like other sites,
+Western Regional Sanitary Landfill,CA,31-AA-0210,2273,name -> 'Western Regional Landfill' (please confirm),,Municipality,Active customer,Leachate/LCRS,,Screen like other sites,
