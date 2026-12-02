@@ -1,0 +1,40 @@
+{
+  "site_id": "3954",
+  "swis": "56-AA-0007",
+  "facility_name": "Simi Valley Landfill & Recycling Center",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Waste Management of California, Inc.",
+  "owner": "Waste Management of California, Inc.",
+  "public_private": "Private",
+  "disposition": "SCREENED - NO CURRENT PRIORITY SIGNAL",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 0, "commercial_timing": 0, "technical_relevance": 0},
+  "strongest_signal": "None current. Closest item: Modified SWFP (CalRecycle concurrence approved 2/23/2026, NOD posted 2/24/2026) incorporating an updated JTD; the 11/13/2025 county public notice for that application reportedly adds a third flare and updates the LFG collection system and perimeter monitoring network (notice text seen only as a search excerpt; PDF host unreachable). No well-liquid, dewatering, pump, leachate-project or new-cell bid evidence found.",
+  "watch_trigger": "Construction of the third flare / LFG collection system changes in the updated JTD (well-field expansion or header work with condensate or dewatering scope); a new Los Angeles Water Board WDR or next composite-liner phase design (new LCRS sump/riser); any EPA R9 HOV request or VCAPCD action citing liquid-filled wells; CARB LMR amendments effective 1/1/2027 driving wellfield changes.",
+  "review_date": "2027-04-05",
+  "searches": [
+    {"query": "Simi Valley Landfill gas collection wells liquid OR dewatering OR leachate Ventura County APCD 2025 2026", "result": "useful"},
+    {"query": "Simi Valley Landfill expansion new cell liner construction Waste Management 2026", "result": "nothing"},
+    {"query": "\"Simi Valley Landfill\" \"third flare\" OR \"landfill gas collection system\" permit modification 2025", "result": "useful"},
+    {"query": "vcapcd.org Simi Valley Landfill air monitors odor OR temperature OR gas wells 2025 2026", "result": "nothing"},
+    {"query": "Simi Valley Landfill gas wells liquid/watered/condensate/dual-phase/leachate NSPS report OR Title V Ventura", "result": "nothing"},
+    {"query": "\"Simi Valley Landfill\" 2026 Regional Board OR \"Cell D\" OR \"Phase 2\" OR \"higher operating value\" OR RNG plant construction", "result": "nothing"},
+    {"query": "FETCH https://rmadocs.venturacounty.gov/environmental-health/programs/solid-waste/publications/2025-11-13-public-notice-modified-swfp-svlrc.pdf", "result": "blocked"},
+    {"query": "FETCH https://www2.calrecycle.ca.gov/PublicNotices/Details/5619", "result": "blocked"},
+    {"query": "FETCH https://www.vcapcd.org/title-v-permits/", "result": "blocked"},
+    {"query": "FETCH https://www.ourair.org/wp-content/uploads/2023-03bcc-5-pp.pdf (2023 WM RNG/flare presentation)", "result": "blocked"},
+    {"query": "FETCH https://wm.com/location/california/ventura-county/landfill/expansion.jsp", "result": "blocked"}
+  ],
+  "documents_read": [
+    {"url": "https://ceqanet.lci.ca.gov/2007121148/8", "title": "NOD - Concurrence with the issuance of a Modified SWFP for Simi Valley Landfill and Recycling Center, SWIS 56-AA-0007 (CalRecycle approved 2/23/2026): updated owner/operator address, closure 2063 -> 2056, updated JTD", "date": "2026-02-24"},
+    {"url": "https://ceqanet.lci.ca.gov/2026021049", "title": "NOE - Simi Valley Landfill & Recycling Center SWFP Modification (remove 8,000 TPD sub-limit; max 12,000 TPD unchanged; closure 2056)", "date": "2026-02-27"},
+    {"url": "https://www.waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/non-npdes/Simi_Valley_Landfill/Simi%20Valley%20Landfill%20and%20Recycling%20Ctr_Tent%20WDR,%20CI%205643.pdf", "title": "LARWQCB tentative WDR (adopted as R4-2013-0044), CI 5643 - background on liner cells, LCRS, toe barrier sump/pump, leachate and condensate reintroduction", "date": "2013"}
+  ],
+  "signals": [],
+  "contacts": [],
+  "audit": "Section 21 audit: (1) The 11/13/2025 modified-SWFP notice (third flare, LFG collection system and perimeter probe updates) was considered for Tier 3 as 'GCCS work with unknown liquid scope' but not tiered: its text was seen only as a search excerpt (rmadocs.venturacounty.gov and CalRecycle unreachable), the CalRecycle NOD actually read describes the approval only as address/closure-date/updated-JTD changes, and a flare plus JTD update is not a construction project with well or condensate scope; no construction, bid or schedule was found. (2) The 2023 RNG project (about 10,300 SCFM to RNG; three flares needed at 16,500 SCFM) is known only from search excerpts; construction/completion NOT VERIFIED. (3) The LCRS, toe-barrier sump with pump, and leachate/condensate reintroduction are from the 2013 WDR (historical fact); no source shows a current leachate pumping problem or replacement, so not treated as a signal. (4) The August 2026 VCAPCD odor NOV (news) was tied to Lineage fire food waste, not to the gas system or liquids; not a signal. (5) No EPA R9 HOV letter, CARB action or VCAPCD temperature/liquid notice was found (statewide feed plus own search); absence in search is not absence of records. (6) Large site size was not used to raise the rating. No LORENTZ technical fit declared.",
+  "limitations": "Hosts that refused this session: rmadocs.venturacounty.gov (DNS/proxy), www2.calrecycle.ca.gov (DNS), www.vcapcd.org (DNS/proxy 403), www.ourair.org (proxy 403), wm.com (proxy 403). The VCAPCD Permit to Operate / Title V file and semi-annual NSPS/LMR gas-system reports, which are the best source for watered-in wells, could not be found or opened; a records request to VCAPCD (and the full 11/13/2025 SWFP application/JTD from Ventura County EHD) would close this gap. Current LARWQCB semi-annual leachate/condensate volume reports (GeoTracker) not reviewed.",
+  "checked_date": "2026-12-02"
+}

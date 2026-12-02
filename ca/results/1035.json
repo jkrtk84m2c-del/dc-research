@@ -1,0 +1,56 @@
+{
+  "site_id": "1035",
+  "swis": "19-AA-0050",
+  "facility_name": "Lancaster Landfill and Recycling Center",
+  "state": "CA",
+  "epa_facility_id": "",
+  "operator": "Waste Management of California, Inc. (subsidiary of Waste Management, Inc.)",
+  "owner": "Waste Management of California, Inc.",
+  "public_private": "Private",
+  "disposition": "TIER 3",
+  "eligibility_note": "",
+  "blocked_reason": "",
+  "scores": {"evidence_strength": 2, "commercial_timing": 2, "technical_relevance": 2},
+  "strongest_signal": "Lahontan Water Board revised WDRs (June 2016, WDID 6B190343001) authorize future lined cells, Western Expansion Phase 2B and Eastern Expansion Phases 3-7. Each must have an LCRS: the Eastern area is to get 3 new leachate sumps, and liquid above 30 cm must be removed. Design reports are due 120 days before each new phase. In 2016 the Eastern Expansion was expected in 3-9 years (2019-2025). No evidence was found that it was built or designed, so its current status is UNKNOWN.",
+  "watch_trigger": "Any Lahontan Water Board design report, CQA plan, revised WDR or tentative order for Lancaster Western Expansion Phase 2B or Eastern Expansion Phases 3-7; an AVAQMD permit application to expand the GCCS or condensate system (permits C006904/C006907); an EPA R9 HOV or wellhead-temperature item; LA County CUP 03-170 annual report showing new-cell construction.",
+  "review_date": "2027-04-05",
+  "searches": [
+    {"query": "Statewide feeds ca/feeds/*.json for Lancaster / 19-AA-0050", "result": "useful"},
+    {"query": "Lancaster Landfill Antelope Valley AQMD gas collection wells liquid OR watered OR leachate 2025 2026", "result": "useful"},
+    {"query": "FETCH avaqmd.ca.gov PD+SoB+Lancaster+Landfill_6-6-2024.pdf and LLRC+T5+Permit_9-6-2024.pdf (curl proxy 403; WebFetch DNS not resolved)", "result": "blocked"},
+    {"query": "Lancaster Landfill and Recycling Center Lahontan Water Board waste discharge requirements leachate order", "result": "useful"},
+    {"query": "Lancaster Landfill Waste Management expansion new cell OR module 2025 2026", "result": "nothing"},
+    {"query": "\"Lancaster Landfill\" \"Eastern Expansion\" OR \"Phase 2B\" OR \"Phase 3\" design report construction Lahontan", "result": "nothing"},
+    {"query": "\"Lancaster Landfill\" California EPA Region 9 higher operating value OR wellhead temperature OR notice of violation OR CalRecycle permit review 2024 2025 2026", "result": "nothing"},
+    {"query": "FETCH wm.com IMPXReport2023JanuarySubmittal.pdf (WM CUP 03-170 annual report; proxy 403)", "result": "blocked"},
+    {"query": "FETCH ceqanet.lci.ca.gov/1993101036 and /2025030027", "result": "useful"},
+    {"query": "FETCH www2.calrecycle.ca.gov/PublicNotices/Details/5566 (page loads but notice body is script-rendered; text not extracted)", "result": "nothing"}
+  ],
+  "documents_read": [
+    {"url": "https://www.waterboards.ca.gov/rwqcb6/board_info/agenda/2016/jun/Item_5.pdf", "title": "Lahontan Water Board Item 5 - Revised WDRs, Waste Management of California, Lancaster Landfill and Recycling Center (WDID 6B190343001), incl. MRP", "date": "2016-06-08"},
+    {"url": "https://ceqanet.lci.ca.gov/2025030027", "title": "NOE - Temporary Waiver of Wasteshed Restriction and Increase in Disposal Tonnage Limits at Local Landfills (LA County)", "date": "2025-03-03"},
+    {"url": "https://ceqanet.lci.ca.gov/1993101036", "title": "NOP - Revised SWFP / landfill expansion, Lancaster Landfill (SWIS 19-AA-0050)", "date": "1993-10-07"}
+  ],
+  "signals": [
+    {
+      "facility_name": "Lancaster Landfill and Recycling Center",
+      "state": "CA",
+      "epa_facility_id": "",
+      "operator": "Waste Management of California, Inc.",
+      "signal_type": "Expansion / new cell",
+      "event_date": "2016-06-08",
+      "summary": "Lahontan Water Board's revised WDRs authorize future lined phases: Western Expansion Phase 2B and Eastern Expansion Phases 3-7. Each phase needs a new LCRS, and the Eastern area adds 3 leachate sumps. Liquid above 30 cm in a sump must be removed. In 2016 the Eastern Expansion was projected for 2019-2025, but its construction and design status is not verified as of 2026-12-02. This is a watch item for new-cell LCRS sump pumps and level controls, not a current project.",
+      "source_url": "https://www.waterboards.ca.gov/rwqcb6/board_info/agenda/2016/jun/Item_5.pdf",
+      "source_date": "2016-06-08",
+      "evidence_grade": "A",
+      "facts": "[VERIFIED HISTORICAL FACT, Lahontan Water Board Item 5, June 2016 (WDID 6B190343001)] The site is an active Class III MSW landfill owned and operated by Waste Management. It has three areas: an unlined Original Area with no LCRS; the lined Western Expansion Area with LCRS (receiving waste since Dec 2004; Phases 1A, 1B, 1C and 2A active; Phase 2B future); and a future lined Eastern Expansion Area (Phases 3-7, LCRS required). Staff estimated Eastern construction would 'not occur for another 3 to 9 years depending on incoming waste rates'. The MRP names existing sumps SUMP1A/1B and SUMP1C/2A and future SUMPs 3/4, 5/6 and 7. The LCRS is designed to keep leachate at 1 ft or less. Sumps are monitored quarterly, liquid above 30 cm must be removed, and the volume removed and monthly leachate volumes must be reported. Design reports with plans and specs, signed by a CA-registered engineer, are due 120 days before each new lined phase. The LFG control system (in place since 1993) also controls groundwater VOCs; it was expanded in 2006, 2007, 2010 and late 2013, and the order required workplans on whether more gas control is needed. [VERIFIED HISTORICAL FACT, CEQAnet NOE 2025030027, 3/3/2025] LA County temporarily raised Lancaster's daily limit from 3,000 to 7,000 tpd for fire debris after the January 2025 fires.",
+      "inferences": "[INFERENCE] The projected Eastern Expansion window (2019-2025) has passed, so the cell may already be built, under design, or delayed. No construction or completion evidence was found, so its status is UNKNOWN and COMPLETION STATUS NOT VERIFIED. [INFERENCE] The 2025 fire-debris tonnage increase may have used airspace faster and moved the next lined phase earlier; this is not documented. [INFERENCE] The site is in the high desert, so leachate volumes are likely small. The sumps may be emptied with portable or riser pumps, or by vacuum truck; how liquid is actually removed is not documented. [INFERENCE] Liquid in the gas wells is unknown: AVAQMD permits list a separate gas condensate collection system (C006907, seen only in a search excerpt), but condensate existing does not prove a pumping need. No Lorentz fit is claimed.",
+      "suggested_disposition": "Monitor",
+      "suggested_next_action": "Ask the Lahontan Water Board (Victorville/South Lake Tahoe office, WDID 6B190343001 case file / GeoTracker) for any Phase 2B or Eastern Expansion design report or CQA plan submitted since 2016, plus the latest semi-annual monitoring report showing leachate sump volumes and how liquid is removed."
+    }
+  ],
+  "contacts": [],
+  "audit": "Process A s.21: (1) The single signal row is a 2016 WDR authorization, not a current project. The 2016 '3-9 years' estimate for the Eastern Expansion has passed, and no construction, design or completion evidence was found, so it is labeled status UNKNOWN / COMPLETION NOT VERIFIED and is not treated as an upcoming specification. Commercial timing is held at 2 and evidence at 2. (2) Leachate sumps exist and liquid above 30 cm must be removed. This was not taken as proof of installed pumps: the arid site may produce little leachate, and the removal method is undocumented, so technical relevance is 2. (3) AVAQMD's separate condensate-system permit (search excerpt only; avaqmd.ca.gov unreachable) was not treated as a pumping requirement. (4) No EPA R9 HOV, wellhead-temperature, NOV or AVAQMD liquids item was found, and the statewide feed lists Lancaster among sites with none, so no operating-problem signal is claimed. A Jan 2026 LA County Task Force item about an abatement order and new wells refers to 'AVLF' (Antelope Valley Landfill, Palmdale), a different site, and was excluded. Pennsylvania 'Lancaster Landfill' hits were excluded. (5) The 2025 tonnage increase is a temporary tonnage change with no equipment scope; it is used only as context in inferences. (6) Tier 3 rather than SCREENED - NO CURRENT PRIORITY SIGNAL because a documented, permitted new-cell program with defined new LCRS sumps exists and its status can be checked with one records request. If the Lahontan file shows the Eastern cells already built with no further phases near, downgrade to no-signal. No contacts (Tier 3). No Lorentz fit declared.",
+  "limitations": "Hosts that refused: avaqmd.ca.gov (curl CONNECT 403; WebFetch DNS not resolved), so the AVAQMD Title V permit (rev. 9/2024) and statement of basis (6/2024) and any semi-annual GCCS reports were NOT read; that is the main gap for gas-well liquids. www.wm.com (proxy 403): the WM CUP 03-170 annual report was not read. The CalRecycle public notice 5566 (12/31/2025 emergency waiver, per search excerpt) is script-rendered, so its text was not extracted. Lahontan orders after 2016 (if any) and GeoTracker were not searched directly. Absence in search is not absence of records.",
+  "checked_date": "2026-12-02"
+}
