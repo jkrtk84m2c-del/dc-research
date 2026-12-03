@@ -48,20 +48,20 @@ projects.constructconnect.com,Bid aggregator,Construction bid listings,allowed (
 bidbanana.thebidlab.com,Bid aggregator,Public bid listings,allowed (grade B source)
 www.wastedive.com,Trade news,Industry news,allowed (grade C source)
 www.wastetodaymagazine.com,Trade news,Industry news,allowed (grade C source)
-services.arcgis.com,state GIS (AZ ADEQ landfills),allowed 2026-12-03
-services1.arcgis.com,state/third-party GIS (OR landfills),allowed 2026-12-03
-azdeq.gov,AZ agency,allowed; site blocks automated access (Cloudflare)
-legacy.azdeq.gov,AZ agency,allowed; site blocks automated access (Cloudflare)
-static.azdeq.gov,AZ agency,allowed 2026-12-03
-ndep.nv.gov,NV agency,allowed 2026-12-03
-www.ndep.nv.gov,NV agency,allowed 2026-12-03
-deq.utah.gov,UT agency,allowed 2026-12-03
-documents.deq.utah.gov,UT agency,allowed 2026-12-03
-docs.google.com,UT DEQ public lists (Google Sheets),allowed 2026-12-03
-www.deq.idaho.gov,ID agency,allowed 2026-12-03
-www2.deq.idaho.gov,ID agency,allowed 2026-12-03
-www.oregon.gov,OR agency,allowed 2026-12-03
-cms.oregon.gov,OR agency,allowed 2026-12-03
-ecology.wa.gov,WA agency,allowed; site blocks automated access (Azure gateway 403)
-apps.ecology.wa.gov,WA agency,allowed; site blocks automated access (Azure gateway 403)
-maps.nccs.nasa.gov,HIFLD mirror,allowed; unreachable (502)
+services.arcgis.com,State agency / GIS (AZ NV UT ID OR WA),state GIS (AZ ADEQ landfills),allowed 2026-12-03
+services1.arcgis.com,State agency / GIS (AZ NV UT ID OR WA),state/third-party GIS (OR landfills),allowed 2026-12-03
+azdeq.gov,State agency / GIS (AZ NV UT ID OR WA),AZ agency,allowed; site blocks automated access (Cloudflare)
+legacy.azdeq.gov,State agency / GIS (AZ NV UT ID OR WA),AZ agency,allowed; site blocks automated access (Cloudflare)
+static.azdeq.gov,State agency / GIS (AZ NV UT ID OR WA),AZ agency,allowed 2026-12-03
+ndep.nv.gov,State agency / GIS (AZ NV UT ID OR WA),NV agency,allowed 2026-12-03
+www.ndep.nv.gov,State agency / GIS (AZ NV UT ID OR WA),NV agency,allowed 2026-12-03
+deq.utah.gov,State agency / GIS (AZ NV UT ID OR WA),UT agency,allowed 2026-12-03
+documents.deq.utah.gov,State agency / GIS (AZ NV UT ID OR WA),UT agency,allowed 2026-12-03
+docs.google.com,State agency / GIS (AZ NV UT ID OR WA),UT DEQ public lists (Google Sheets),allowed 2026-12-03
+www.deq.idaho.gov,State agency / GIS (AZ NV UT ID OR WA),ID agency,allowed 2026-12-03
+www2.deq.idaho.gov,State agency / GIS (AZ NV UT ID OR WA),ID agency,allowed 2026-12-03
+www.oregon.gov,State agency / GIS (AZ NV UT ID OR WA),OR agency,allowed 2026-12-03
+cms.oregon.gov,State agency / GIS (AZ NV UT ID OR WA),OR agency,allowed 2026-12-03
+ecology.wa.gov,State agency / GIS (AZ NV UT ID OR WA),WA agency,allowed; site blocks automated access (Azure gateway 403)
+apps.ecology.wa.gov,State agency / GIS (AZ NV UT ID OR WA),WA agency,allowed; site blocks automated access (Azure gateway 403)
+maps.nccs.nasa.gov,State agency / GIS (AZ NV UT ID OR WA),HIFLD mirror,allowed; unreachable (502)
