@@ -55,3 +55,6 @@ for your site, open the source document; if you can't, keep that finding at evid
 
 ## Event-date check (added 2026-12-02)
 For every signal, say in `inferences` whether the project, bid or event has already passed and, if so, what follow-on opportunity remains (next phase, re-bid, standing order, installed pump fleet). If none remains, still record it, but say "PASSED - NO FOLLOW-ON" so the merge-time review can exclude it as too old. Name the source for any follow-on; an inferred follow-on with no source is not enough. If unsure, say so: the review keeps it and flags it for David.
+
+## Not my territory (added 2026-12-03)
+Sites in `config/excluded_other_cm.txt` belong to other channel managers (currently Chiquita Canyon Landfill, Castaic, Site ID 1037, SWIS 19-AA-0052). Never research them, and never put a finding, signal or contact for them in a result or feed file. If a source you read for another site is about one of them, ignore that content and say so in `limitations`. The merge drops any row that names them and reports it.

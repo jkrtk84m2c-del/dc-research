@@ -52,10 +52,7 @@ def main(path):
     for col in ["Site Operational Status", "Site Regulatory Status", "Activity Classification", "Activity Category"]:
         print(f"Values of {col}: {dict(collections.Counter(r[col].strip() for r in rows))}")
 
-    other_cm = {}
-    for line in (ROOT / "config/excluded_other_cm.txt").read_text().splitlines():
-        if line.strip() and not line.startswith("#"):
-            sid, reason = line.split("\t", 1); other_cm[sid.strip()] = reason.strip()
+    from territory import not_mine, LABEL
     customers = [l.split("\t")[0].strip().lower() for l in (ROOT / "config/customers.txt").read_text().splitlines()
                  if l.strip() and not l.startswith("#")]
 
@@ -69,8 +66,9 @@ def main(path):
         # Numeric keys are CA Site IDs (exact match only); other keys are names (substring match).
         is_cust = any(c == sid if c.isdigit() else c in name.lower() for c in customers)
         status, reason = None, ""
-        if sid in other_cm:
-            status, reason = "EXCLUDED", other_cm[sid]
+        nm = not_mine(sid, r0["SWIS Number"].strip(), name)
+        if nm:
+            status, reason = "EXCLUDED", f"{LABEL}: {nm}"
         elif not any(re.search(r"landfill|disposal", r["Activity Classification"] + r["Activity"], re.I) for r in rs):
             status, reason = "EXCLUDED", "no landfill/disposal activity"
         else:

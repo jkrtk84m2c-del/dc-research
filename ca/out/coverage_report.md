@@ -1,4 +1,4 @@
-# Coverage report — scale_test — 2026-12-02
+# Coverage report — scale_test — 2026-12-03
 
 *Computed by `pipeline/merge_export.py` from the ledger and result files.*
 
@@ -16,6 +16,16 @@
 Tier 1+2+3 + no-signal = 25 (eligible screened); + excluded/blocked/pending = 25
 
 - signals.csv rows: 41 · excluded as too old: 7 · kept as judgment call: 9 · contacts.csv rows: 34 · rows rejected by validation: 0
+
+## Excluded – not my territory (1 site)
+
+Other channel managers' sites (`config/excluded_other_cm.txt`). Not researched, not in any site list, and never exported to signals.csv or contacts.csv.
+
+| Site ID | SWIS | Site | Status | Reason |
+|---|---|---|---|---|
+| 1037 | 19-AA-0052 | Chiquita Canyon Sanitary Landfill | Excluded – not my territory | Chiquita Canyon Sanitary Landfill (Castaic; SWIS 19-AA-0052): other channel manager's site |
+
+Rows dropped at merge because they named one of these sites: 0
 
 ## Excluded as too old (7 signals)
 

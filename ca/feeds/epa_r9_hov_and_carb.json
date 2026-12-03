@@ -1,432 +1,421 @@
 {
-  "feed": "EPA Region 9 HOV rulings + CARB Landfill Methane Regulation amendments and CA landfill enforcement (2024-2026)",
-  "checked_date": "2026-12-02",
-  "searches": [
+ "feed": "EPA Region 9 HOV rulings + CARB Landfill Methane Regulation amendments and CA landfill enforcement (2024-2026)",
+ "checked_date": "2026-12-02",
+ "searches": [
+  {
+   "query": "EPA Region 9 higher operating value landfill gas wellhead temperature response letter",
+   "result": "Found 4 EPA R9 HOV response PDFs (El Sobrante 9/30/25, Potrero Hills 9/19/25, Mid-Valley 7/7/26, Los Reales 7/7/26), all posted under epa.gov/system/files/documents/2026-08/"
+  },
+  {
+   "query": "epa.gov caa-permitting landfill higher operating value requests Region 9",
+   "result": "Same 4 R9 letters plus Region 7 Loess Hills (IA) 5/4/26; no index/listing page surfaced"
+  },
+  {
+   "query": "EPA higher operating value landfill determinations list page ... 2026",
+   "result": "No consolidated EPA list page found; Mid-Valley denials snippet (MVV03021, MVV03024, MVV03031)"
+  },
+  {
+   "query": "WebFetch mid-valley-landfill-response_7-7-26.pdf",
+   "result": "FAILED: www.epa.gov not reachable from this session (DNS/proxy block)"
+  },
+  {
+   "query": "WebFetch ww2.arb.ca.gov/rulemaking/2025/lmr; curl epa.gov / ww2.arb.ca.gov",
+   "result": "FAILED: both hosts blocked by session network policy (403 CONNECT)"
+  },
+  {
+   "query": "epa.gov HOV ... Sunshine Canyon OR Simi Valley OR Altamont OR Otay",
+   "result": "No HOV letters for those sites; surfaced SCS AB 28 bulletin, CARB ISOR"
+  },
+  {
+   "query": "Mid-Valley Sanitary Landfill EPA HOV July 7 2026 Tetra Tech wells liquids pumps",
+   "result": "No useful hits"
+  },
+  {
+   "query": "CARB LMR amendments approved Nov 2025 effective date OAL 145 wellhead",
+   "result": "Adopted 11/20/2025 (Res. 25-14); OAL approved; effective 1/1/2027"
+  },
+  {
+   "query": "El Sobrante EPA response 9/30/25 HOV liquids pumps denied",
+   "result": "Snippets: 102 wells non-representative (air intrusion, high liquids, low vacuum/flow); 73 denied for SSO/SAR; EPA recommends pump or leachate collection improvements"
+  },
+  {
+   "query": "EPA takes action against two Northern California landfills",
+   "result": "EPA R9 4/29/2026 settlements: Altamont ($215,000) and Kiefer ($196,936)"
+  },
+  {
+   "query": "Mid-Valley EPA R9 HOV SWMD wells MVV denied approved 145",
+   "result": "Only background (CalRecycle, Superfund NE expansion)"
+  },
+  {
+   "query": "Los Reales EPA response 7/7/26 EW71 155F",
+   "result": "EW71 approved at 150F, 155F not approved; monthly CO monitoring"
+  },
+  {
+   "query": "Altamont Landfill EPA settlement April 2026",
+   "result": "$215,000 for venting treated LFG from storage tanks; CARB Jan 2026 $33,000 LMR settlement (11 exceedance locations)"
+  },
+  {
+   "query": "mid-valley-landfill-response_7-7-26 SWMD Tetra Tech HOV liquids vacuum",
+   "result": "Addressees Johnny D. Gayman (SWMD) and Matthew Helo (Tetra Tech); EPA info request 12/11/2025; cover-integrity recommendation"
+  },
+  {
+   "query": "CARB LMR amendments summary changes ... 145 GCCS 6 months",
+   "result": "Resolution 25-14; wellhead temp/flow/composition monitoring added; plume response; no numbers in snippets"
+  },
+  {
+   "query": "CARB LMR factsheet 2026 wellhead 145F 131F",
+   "result": "145F compliance limit; 131/145/170F tiers; AB 28 131/146/170F tiers"
+  },
+  {
+   "query": "CARB settlement landfill methane regulation 2025/2026",
+   "result": "Anderson Landfill (WM) Dec 2025 $18,000"
+  },
+  {
+   "query": "California adopts most stringent landfill gas rules wastedive",
+   "result": "188 LMR landfills, 153 must control; effective 2027"
+  },
+  {
+   "query": "CARB strengthens protections ... satellite wellhead 2027",
+   "result": "CARB 2027 LMR Implementation Training Webinar 11/9/26; SCS May 2026 summary; 1/1/2028 ACO date"
+  },
+  {
+   "query": "CARB LMR GCCS installation 18 months reduced",
+   "result": "18->6 months after design plan approval (active), 30->18 (closed) per LA County factsheet/RCRC/B&B; SCS says 12 months -- conflict"
+  },
+  {
+   "query": "2026 NOV air district elevated temperature [target sites]",
+   "result": "BAAQMD Hearing Board petition (Newby Island), 53 NOVs; no hits for other targets"
+  },
+  {
+   "query": "BAAQMD hearing board 2026 Newby Island conditional order for abatement",
+   "result": "8/26/2026 Order for Abatement; automate GCCS wellfield monitoring/adjustment; 12/11/2025 H2S CEMS order"
+  },
+  {
+   "query": "Sunshine Canyon 2026 South Coast AQMD",
+   "result": "Odor NOV monthly summaries; Mar 2025 Order for Abatement; no temperature action found; Irvine (Bowerman) odor NOV 2/3/2026"
+  },
+  {
+   "query": "EPA R9 HOV response 2024 OR 2025 AZ/NV/HI/CA",
+   "result": "No additional R9 HOV letters found; AVAQMD permit references R9 HOV path"
+  },
+  {
+   "query": "Potrero Hills EPA response Sept 2025 HOV 35 wells",
+   "result": "33 of 35 determined; 8 wells denied at 145F; EPA recommends more vacuum and/or additional wells/pumps near PHL2119D"
+  }
+ ],
+ "regulatory_context": [
+  {
+   "item": "Federal NSPS XXX / EG Cf (40 CFR 62 subpart OOO) / NESHAP AAAA wellhead temperature",
+   "detail": "Interior wellhead LFG temperature limit 55C (131F); owner may request a higher operating value (HOV) for a particular well with a demonstration (no fire, no significant inhibition of methanogens) submitted to the Administrator. AAAA (40 CFR 63.1958(c)(2)) requires enhanced monitoring above 145F (62.8C) unless an HOV is approved. EPA reviews demonstrations well by well.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-62/subpart-OOO/section-62.16716",
+   "evidence_grade": "A"
+  },
+  {
+   "item": "EPA R9 HOV letters are published only as individual PDFs",
+   "detail": "All Region 9 HOV responses found were uploaded under /system/files/documents/2026-08/ (Aug 2026 batch) even though letters are dated Sep 2025 - Jul 2026. No EPA index page listing HOV determinations was found by search.",
+   "classification": "DOCUMENTED SIGNAL",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/el-sobrante-landfill-response_9-30-25.pdf",
+   "evidence_grade": "A"
+  },
+  {
+   "item": "CARB LMR amendments - adoption and effective date",
+   "detail": "CARB Board adopted amendments to the Regulation on Methane Emissions from MSW Landfills on 2025-11-20 (Resolution 25-14), unanimously; OAL approved and filed with Secretary of State; effective 2027-01-01. 188 landfills subject to LMR, 153 required to control emissions; 22 local air districts implement/enforce.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://ww2.arb.ca.gov/news/carb-strengthens-protections-curb-methane-emissions-landfills",
+   "evidence_grade": "A",
+   "other_urls": [
+    "https://ww2.arb.ca.gov/sites/default/files/barcu/board/res/2025/res25-14.pdf",
+    "https://ww2.arb.ca.gov/our-work/programs/landfill-methane-regulation",
+    "https://ca-rta.org/oal-approves-amendments-to-the-landfill-methane-regulation/",
+    "https://www.wastedive.com/news/california-landfill-methane-rule-update-adopted/806206/"
+   ]
+  },
+  {
+   "item": "CARB LMR amendments - wellhead temperature",
+   "detail": "New compliance limit of 145F at the wellhead; tiered corrective actions at 131F (corrective action still required, different timeline), 145F, and 170F; expedited corrective action if >170F at wellhead or any point in the well AND CO >= 1,000 ppmv (draft-stage RCRC summary; confirm in final text). 131F is a screening threshold, not an LMR violation.",
+   "classification": "VERIFIED CURRENT FACT (145F limit, per multiple secondary summaries of the adopted rule); 170F/CO detail = DOCUMENTED SIGNAL pending final-text check",
+   "source_url": "https://www.scsengineers.com/wp-content/uploads/2026/05/CARB-Landfill-Methane-Regulation-Amendments-May-2026.pdf",
+   "evidence_grade": "B",
+   "other_urls": [
+    "https://www.rcrcnet.org/wp-content/uploads/Documents/Advocacy&BW/Regulatory/CARB_LMR_RCRC-Draft-Summary-of-Proposed-Changes_2025-11.pdf",
+    "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/LMR/final%20reg%20ord%20att_a-1.pdf"
+   ]
+  },
+  {
+   "item": "CARB LMR amendments - wellhead monitoring",
+   "detail": "Existing monthly wellhead pressure monitoring expanded to monthly temperature, flow rate and gas composition; wellhead trend analysis against a 12-month baseline (CARB 2027 implementation training, 11/9/2026). More stringent surface and component leak monitoring; confirmatory re-monitoring after surface exceedances; mandatory investigation/repair of satellite- or aircraft-detected plumes; clarified duties of third-party GCCS owners/operators; wells under >=15 ft of waste showing LFG pressure must be connected.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
+   "evidence_grade": "A",
+   "other_urls": [
+    "https://dpw.lacounty.gov/epd/tf/Attachments/Minutes_Attachments/2026_Attachments/CARB_Landfill_Methane_Regulation_Factsheet_022026.pdf",
+    "https://ww2.arb.ca.gov/sites/default/files/2025-10/LMR_Overview_October%202025_EJAC.pdf"
+   ]
+  },
+  {
+   "item": "CARB LMR amendments - GCCS installation timeline",
+   "detail": "GCCS installation deadline shortened from 18 to 6 months after design plan approval for active landfills, and 30 to 18 months for closed/inactive (LA County-posted CARB factsheet Feb 2026, RCRC, Best Best & Krieger). CONFLICT: SCS Engineers May 2026 summary says 12 months active / 18 months closed, and 180-day (vs 120-day) Executive Officer review. For systems accepting LFG after 2027-07-01, design plan due >=6 months before. Must verify against adopted section 95464 text.",
+   "classification": "DOCUMENTED SIGNAL (figure conflicts between secondary sources)",
+   "source_url": "https://dpw.lacounty.gov/epd/tf/Attachments/Minutes_Attachments/2026_Attachments/CARB_Landfill_Methane_Regulation_Factsheet_022026.pdf",
+   "evidence_grade": "B",
+   "other_urls": [
+    "https://www.scsengineers.com/wp-content/uploads/2026/05/CARB-Landfill-Methane-Regulation-Amendments-May-2026.pdf",
+    "https://www.rcrcnet.org/wp-content/uploads/Documents/Advocacy&BW/Regulatory/CARB_LMR_RCRC-Draft-Summary-of-Proposed-Changes_2025-11.pdf"
+   ]
+  },
+  {
+   "item": "CARB LMR - enforcement timing",
+   "detail": "Amended requirements enforceable from 2027-01-01 (29 days after this check). CARB training slides state unsubmitted existing alternative compliance options (ACOs) become invalid 2028-01-01. Enforcement split: CARB plus 22 local air districts. Exceptions added for power outages/events beyond operator control.",
+   "classification": "VERIFIED CURRENT FACT (effective date); ACO date = DOCUMENTED SIGNAL (from slide snippet)",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
+   "evidence_grade": "A"
+  },
+  {
+   "item": "California AB 28 (2025-26) - subsurface elevated temperature events",
+   "detail": "Requires operators to notify air district and other agencies (8 per SCS) of subsurface elevated temperature events; tiers at 131F, 146F, 170F; CalRecycle minimum guidelines due by 2027-07-01. SCS says signed 2026-09-20 (single consultant source; confirm on leginfo).",
+   "classification": "DOCUMENTED SIGNAL",
+   "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB28",
+   "evidence_grade": "A (bill text) / B (signing date via SCS)",
+   "other_urls": [
+    "https://www.scsengineers.com/technicalbulletins/scs-technical-bulletin-2026-california-ab-28-subsurface-elevated-temperature-events-at-solid-waste-landfills/"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "site_name": "Mid-Valley Sanitary Landfill (Rialto, San Bernardino County)",
+   "state": "CA",
+   "matched_site_id": "2662",
+   "date": "2026-07-07",
+   "finding": "EPA R9 response to SWMD/Tetra Tech HOV request under 40 CFR 63.1958(c)(2) and 62.16716(c). EPA requested more info by email 2025-12-11. Letter includes a denials section (wells incl. MVV03021, MVV03024, MVV03031); says temps above 131F warrant ongoing review by SWMD; recommends improving cover integrity so vacuum/flow can be increased without air intrusion; corrective measures must not cause other exceedances (e.g. ceasing vacuum); SWMD may pursue permit changes with South Coast AQMD. Full well list, temperatures and any liquids/pump statement NOT read (epa.gov blocked).",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf",
+   "source_date": "2026-07-07",
+   "evidence_grade": "A",
+   "people": [
     {
-      "query": "EPA Region 9 higher operating value landfill gas wellhead temperature response letter",
-      "result": "Found 4 EPA R9 HOV response PDFs (El Sobrante 9/30/25, Potrero Hills 9/19/25, Mid-Valley 7/7/26, Los Reales 7/7/26), all posted under epa.gov/system/files/documents/2026-08/"
+     "name": "Johnny D. Gayman",
+     "organization": "San Bernardino County Solid Waste Management Division",
+     "title": "(addressee; title not seen)",
+     "email": "",
+     "phone": ""
     },
     {
-      "query": "epa.gov caa-permitting landfill higher operating value requests Region 9",
-      "result": "Same 4 R9 letters plus Region 7 Loess Hills (IA) 5/4/26; no index/listing page surfaced"
-    },
-    {
-      "query": "EPA higher operating value landfill determinations list page ... 2026",
-      "result": "No consolidated EPA list page found; Mid-Valley denials snippet (MVV03021, MVV03024, MVV03031)"
-    },
-    {
-      "query": "WebFetch mid-valley-landfill-response_7-7-26.pdf",
-      "result": "FAILED: www.epa.gov not reachable from this session (DNS/proxy block)"
-    },
-    {
-      "query": "WebFetch ww2.arb.ca.gov/rulemaking/2025/lmr; curl epa.gov / ww2.arb.ca.gov",
-      "result": "FAILED: both hosts blocked by session network policy (403 CONNECT)"
-    },
-    {
-      "query": "epa.gov HOV ... Sunshine Canyon OR Simi Valley OR Altamont OR Otay",
-      "result": "No HOV letters for those sites; surfaced SCS AB 28 bulletin, CARB ISOR"
-    },
-    {
-      "query": "Mid-Valley Sanitary Landfill EPA HOV July 7 2026 Tetra Tech wells liquids pumps",
-      "result": "No useful hits"
-    },
-    {
-      "query": "CARB LMR amendments approved Nov 2025 effective date OAL 145 wellhead",
-      "result": "Adopted 11/20/2025 (Res. 25-14); OAL approved; effective 1/1/2027"
-    },
-    {
-      "query": "El Sobrante EPA response 9/30/25 HOV liquids pumps denied",
-      "result": "Snippets: 102 wells non-representative (air intrusion, high liquids, low vacuum/flow); 73 denied for SSO/SAR; EPA recommends pump or leachate collection improvements"
-    },
-    {
-      "query": "EPA takes action against two Northern California landfills",
-      "result": "EPA R9 4/29/2026 settlements: Altamont ($215,000) and Kiefer ($196,936)"
-    },
-    {
-      "query": "Mid-Valley EPA R9 HOV SWMD wells MVV denied approved 145",
-      "result": "Only background (CalRecycle, Superfund NE expansion)"
-    },
-    {
-      "query": "Los Reales EPA response 7/7/26 EW71 155F",
-      "result": "EW71 approved at 150F, 155F not approved; monthly CO monitoring"
-    },
-    {
-      "query": "Altamont Landfill EPA settlement April 2026",
-      "result": "$215,000 for venting treated LFG from storage tanks; CARB Jan 2026 $33,000 LMR settlement (11 exceedance locations)"
-    },
-    {
-      "query": "mid-valley-landfill-response_7-7-26 SWMD Tetra Tech HOV liquids vacuum",
-      "result": "Addressees Johnny D. Gayman (SWMD) and Matthew Helo (Tetra Tech); EPA info request 12/11/2025; cover-integrity recommendation"
-    },
-    {
-      "query": "CARB LMR amendments summary changes ... 145 GCCS 6 months",
-      "result": "Resolution 25-14; wellhead temp/flow/composition monitoring added; plume response; no numbers in snippets"
-    },
-    {
-      "query": "CARB LMR factsheet 2026 wellhead 145F 131F",
-      "result": "145F compliance limit; 131/145/170F tiers; AB 28 131/146/170F tiers"
-    },
-    {
-      "query": "CARB settlement landfill methane regulation 2025/2026",
-      "result": "Anderson Landfill (WM) Dec 2025 $18,000"
-    },
-    {
-      "query": "California adopts most stringent landfill gas rules wastedive",
-      "result": "188 LMR landfills, 153 must control; effective 2027"
-    },
-    {
-      "query": "CARB strengthens protections ... satellite wellhead 2027",
-      "result": "CARB 2027 LMR Implementation Training Webinar 11/9/26; SCS May 2026 summary; 1/1/2028 ACO date"
-    },
-    {
-      "query": "CARB LMR GCCS installation 18 months reduced",
-      "result": "18->6 months after design plan approval (active), 30->18 (closed) per LA County factsheet/RCRC/B&B; SCS says 12 months -- conflict"
-    },
-    {
-      "query": "2026 NOV air district elevated temperature [target sites]",
-      "result": "BAAQMD Hearing Board petition (Newby Island), 53 NOVs; no hits for other targets"
-    },
-    {
-      "query": "BAAQMD hearing board 2026 Newby Island conditional order for abatement",
-      "result": "8/26/2026 Order for Abatement; automate GCCS wellfield monitoring/adjustment; 12/11/2025 H2S CEMS order"
-    },
-    {
-      "query": "Sunshine Canyon 2026 South Coast AQMD",
-      "result": "Odor NOV monthly summaries; Mar 2025 Order for Abatement; no temperature action found; Irvine (Bowerman) odor NOV 2/3/2026"
-    },
-    {
-      "query": "EPA R9 HOV response 2024 OR 2025 AZ/NV/HI/CA",
-      "result": "No additional R9 HOV letters found; AVAQMD permit references R9 HOV path"
-    },
-    {
-      "query": "Potrero Hills EPA response Sept 2025 HOV 35 wells",
-      "result": "33 of 35 determined; 8 wells denied at 145F; EPA recommends more vacuum and/or additional wells/pumps near PHL2119D"
+     "name": "Matthew Helo",
+     "organization": "Tetra Tech",
+     "title": "(addressee/consultant; title not seen)",
+     "email": "",
+     "phone": ""
     }
-  ],
-  "regulatory_context": [
+   ]
+  },
+  {
+   "site_name": "El Sobrante Landfill (Corona, Riverside County) - existing customer",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2025-09-30",
+   "finding": "EPA R9 response to USA Waste of California (WM) tiered HOV variance (145F all wells up to 180F for wells >160F). EPA approved 145F at 8 wells with conditions; 102 wells data non-representative (air intrusion, high liquids, or low vacuum/flow); 73 wells denied for SSO/SAR in zone of influence. EPA recommends increasing vacuum/flow at affected and nearby wells and addressing liquids in the well with a pump or other leachate collection system improvements.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/el-sobrante-landfill-response_9-30-25.pdf",
+   "source_date": "2025-09-30",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Potrero Hills Landfill (Suisun City, Solano County)",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2025-09-19",
+   "finding": "EPA R9 HOV determinations for 35 requested wells: determinations for all but PHL2012D and PHL2104D (insufficient info); approvals up to 145F for 25 wells with conditions incl. monthly CO at PHLF2209, PHL2004D, PHL2118D, PHL2120D, PHL2119D; 145F not approved for PHL2010D, PHL2013D, PHL2016D, PHL2016S, PHL2017S, PHL2104S, PHL2121S, PHLF1916. For hot cluster around PHL2119D EPA recommends increasing vacuum and/or installing additional wells/pumps to increase heat extraction at depth. (Pilot report named SCS contact; not re-seen in this sweep.)",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/potretro-hills-landfill-response_9-19-25.pdf",
+   "source_date": "2025-09-19 (filename) / 2025-09-17 per one snippet",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Los Reales Landfill (City of Tucson)",
+   "state": "AZ",
+   "matched_site_id": "",
+   "date": "2026-07-07",
+   "finding": "EPA R9 approved wellhead HOV of 150F for well EW71; did not approve requested 155F (no demonstration at/near 155F). Request dated 2025-08-21. EW71 averaged 145F (range 140-148F), CO avg 37 ppm (Aug 4-Dec 22, 2025). Condition: monthly CO monitoring (EPA Method 10) plus further conditions if >150F. No liquids/pump or consultant statement seen in snippets.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/los-reales-landfill-response_7-7-26.pdf",
+   "source_date": "2026-07-07",
+   "evidence_grade": "A",
+   "people": [
     {
-      "item": "Federal NSPS XXX / EG Cf (40 CFR 62 subpart OOO) / NESHAP AAAA wellhead temperature",
-      "detail": "Interior wellhead LFG temperature limit 55C (131F); owner may request a higher operating value (HOV) for a particular well with a demonstration (no fire, no significant inhibition of methanogens) submitted to the Administrator. AAAA (40 CFR 63.1958(c)(2)) requires enhanced monitoring above 145F (62.8C) unless an HOV is approved. EPA reviews demonstrations well by well.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-62/subpart-OOO/section-62.16716",
-      "evidence_grade": "A"
-    },
-    {
-      "item": "EPA R9 HOV letters are published only as individual PDFs",
-      "detail": "All Region 9 HOV responses found were uploaded under /system/files/documents/2026-08/ (Aug 2026 batch) even though letters are dated Sep 2025 - Jul 2026. No EPA index page listing HOV determinations was found by search.",
-      "classification": "DOCUMENTED SIGNAL",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/el-sobrante-landfill-response_9-30-25.pdf",
-      "evidence_grade": "A"
-    },
-    {
-      "item": "CARB LMR amendments - adoption and effective date",
-      "detail": "CARB Board adopted amendments to the Regulation on Methane Emissions from MSW Landfills on 2025-11-20 (Resolution 25-14), unanimously; OAL approved and filed with Secretary of State; effective 2027-01-01. 188 landfills subject to LMR, 153 required to control emissions; 22 local air districts implement/enforce.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://ww2.arb.ca.gov/news/carb-strengthens-protections-curb-methane-emissions-landfills",
-      "evidence_grade": "A",
-      "other_urls": [
-        "https://ww2.arb.ca.gov/sites/default/files/barcu/board/res/2025/res25-14.pdf",
-        "https://ww2.arb.ca.gov/our-work/programs/landfill-methane-regulation",
-        "https://ca-rta.org/oal-approves-amendments-to-the-landfill-methane-regulation/",
-        "https://www.wastedive.com/news/california-landfill-methane-rule-update-adopted/806206/"
-      ]
-    },
-    {
-      "item": "CARB LMR amendments - wellhead temperature",
-      "detail": "New compliance limit of 145F at the wellhead; tiered corrective actions at 131F (corrective action still required, different timeline), 145F, and 170F; expedited corrective action if >170F at wellhead or any point in the well AND CO >= 1,000 ppmv (draft-stage RCRC summary; confirm in final text). 131F is a screening threshold, not an LMR violation.",
-      "classification": "VERIFIED CURRENT FACT (145F limit, per multiple secondary summaries of the adopted rule); 170F/CO detail = DOCUMENTED SIGNAL pending final-text check",
-      "source_url": "https://www.scsengineers.com/wp-content/uploads/2026/05/CARB-Landfill-Methane-Regulation-Amendments-May-2026.pdf",
-      "evidence_grade": "B",
-      "other_urls": [
-        "https://www.rcrcnet.org/wp-content/uploads/Documents/Advocacy&BW/Regulatory/CARB_LMR_RCRC-Draft-Summary-of-Proposed-Changes_2025-11.pdf",
-        "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/LMR/final%20reg%20ord%20att_a-1.pdf"
-      ]
-    },
-    {
-      "item": "CARB LMR amendments - wellhead monitoring",
-      "detail": "Existing monthly wellhead pressure monitoring expanded to monthly temperature, flow rate and gas composition; wellhead trend analysis against a 12-month baseline (CARB 2027 implementation training, 11/9/2026). More stringent surface and component leak monitoring; confirmatory re-monitoring after surface exceedances; mandatory investigation/repair of satellite- or aircraft-detected plumes; clarified duties of third-party GCCS owners/operators; wells under >=15 ft of waste showing LFG pressure must be connected.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
-      "evidence_grade": "A",
-      "other_urls": [
-        "https://dpw.lacounty.gov/epd/tf/Attachments/Minutes_Attachments/2026_Attachments/CARB_Landfill_Methane_Regulation_Factsheet_022026.pdf",
-        "https://ww2.arb.ca.gov/sites/default/files/2025-10/LMR_Overview_October%202025_EJAC.pdf"
-      ]
-    },
-    {
-      "item": "CARB LMR amendments - GCCS installation timeline",
-      "detail": "GCCS installation deadline shortened from 18 to 6 months after design plan approval for active landfills, and 30 to 18 months for closed/inactive (LA County-posted CARB factsheet Feb 2026, RCRC, Best Best & Krieger). CONFLICT: SCS Engineers May 2026 summary says 12 months active / 18 months closed, and 180-day (vs 120-day) Executive Officer review. For systems accepting LFG after 2027-07-01, design plan due >=6 months before. Must verify against adopted section 95464 text.",
-      "classification": "DOCUMENTED SIGNAL (figure conflicts between secondary sources)",
-      "source_url": "https://dpw.lacounty.gov/epd/tf/Attachments/Minutes_Attachments/2026_Attachments/CARB_Landfill_Methane_Regulation_Factsheet_022026.pdf",
-      "evidence_grade": "B",
-      "other_urls": [
-        "https://www.scsengineers.com/wp-content/uploads/2026/05/CARB-Landfill-Methane-Regulation-Amendments-May-2026.pdf",
-        "https://www.rcrcnet.org/wp-content/uploads/Documents/Advocacy&BW/Regulatory/CARB_LMR_RCRC-Draft-Summary-of-Proposed-Changes_2025-11.pdf"
-      ]
-    },
-    {
-      "item": "CARB LMR - enforcement timing",
-      "detail": "Amended requirements enforceable from 2027-01-01 (29 days after this check). CARB training slides state unsubmitted existing alternative compliance options (ACOs) become invalid 2028-01-01. Enforcement split: CARB plus 22 local air districts. Exceptions added for power outages/events beyond operator control.",
-      "classification": "VERIFIED CURRENT FACT (effective date); ACO date = DOCUMENTED SIGNAL (from slide snippet)",
-      "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
-      "evidence_grade": "A"
-    },
-    {
-      "item": "California AB 28 (2025-26) - subsurface elevated temperature events",
-      "detail": "Requires operators to notify air district and other agencies (8 per SCS) of subsurface elevated temperature events; tiers at 131F, 146F, 170F; CalRecycle minimum guidelines due by 2027-07-01. SCS says signed 2026-09-20 (single consultant source; confirm on leginfo).",
-      "classification": "DOCUMENTED SIGNAL",
-      "source_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB28",
-      "evidence_grade": "A (bill text) / B (signing date via SCS)",
-      "other_urls": [
-        "https://www.scsengineers.com/technicalbulletins/scs-technical-bulletin-2026-california-ab-28-subsurface-elevated-temperature-events-at-solid-waste-landfills/"
-      ]
+     "name": "",
+     "organization": "City of Tucson (Environmental & General Services)",
+     "title": "requester; names not seen",
+     "email": "",
+     "phone": ""
     }
-  ],
-  "findings": [
+   ]
+  },
+  {
+   "site_name": "Loess Hills Regional Sanitary Landfill (EPA Region 7, not R9)",
+   "state": "IA",
+   "matched_site_id": "",
+   "date": "2026-05-04",
+   "finding": "EPA Region 7 approved HOV for well LHGEW046R (letter dated ~2026-05-01). Out of territory; recorded because it surfaced in the same EPA upload batch.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://www.epa.gov/system/files/documents/2026-08/loess-hills-regional-landfill-response_5-4-26.pdf",
+   "source_date": "2026-05-04",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Altamont Landfill & Resource Recovery (Alameda County)",
+   "state": "CA",
+   "matched_site_id": "7",
+   "date": "2026-04-29",
+   "finding": "EPA R9 settlement: Waste Management of Alameda County to pay $215,000 for venting treated landfill gas from storage tanks at the LFG treatment plant (observed in joint inspection with Bay Area Air District); gas now routed to flare. WM said no additional operational changes required. Not a wellfield/liquids issue.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations",
+   "source_date": "2026-04-29",
+   "evidence_grade": "A",
+   "people": [
     {
-      "site_name": "Mid-Valley Sanitary Landfill (Rialto, San Bernardino County)",
-      "state": "CA",
-      "matched_site_id": "2662",
-      "date": "2026-07-07",
-      "finding": "EPA R9 response to SWMD/Tetra Tech HOV request under 40 CFR 63.1958(c)(2) and 62.16716(c). EPA requested more info by email 2025-12-11. Letter includes a denials section (wells incl. MVV03021, MVV03024, MVV03031); says temps above 131F warrant ongoing review by SWMD; recommends improving cover integrity so vacuum/flow can be increased without air intrusion; corrective measures must not cause other exceedances (e.g. ceasing vacuum); SWMD may pursue permit changes with South Coast AQMD. Full well list, temperatures and any liquids/pump statement NOT read (epa.gov blocked).",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/mid-valley-landfill-response_7-7-26.pdf",
-      "source_date": "2026-07-07",
-      "evidence_grade": "A",
-      "people": [
-        {
-          "name": "Johnny D. Gayman",
-          "organization": "San Bernardino County Solid Waste Management Division",
-          "title": "(addressee; title not seen)",
-          "email": "",
-          "phone": ""
-        },
-        {
-          "name": "Matthew Helo",
-          "organization": "Tetra Tech",
-          "title": "(addressee/consultant; title not seen)",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    },
-    {
-      "site_name": "El Sobrante Landfill (Corona, Riverside County) - existing customer",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2025-09-30",
-      "finding": "EPA R9 response to USA Waste of California (WM) tiered HOV variance (145F all wells up to 180F for wells >160F). EPA approved 145F at 8 wells with conditions; 102 wells data non-representative (air intrusion, high liquids, or low vacuum/flow); 73 wells denied for SSO/SAR in zone of influence. EPA recommends increasing vacuum/flow at affected and nearby wells and addressing liquids in the well with a pump or other leachate collection system improvements.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/el-sobrante-landfill-response_9-30-25.pdf",
-      "source_date": "2025-09-30",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Potrero Hills Landfill (Suisun City, Solano County)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2025-09-19",
-      "finding": "EPA R9 HOV determinations for 35 requested wells: determinations for all but PHL2012D and PHL2104D (insufficient info); approvals up to 145F for 25 wells with conditions incl. monthly CO at PHLF2209, PHL2004D, PHL2118D, PHL2120D, PHL2119D; 145F not approved for PHL2010D, PHL2013D, PHL2016D, PHL2016S, PHL2017S, PHL2104S, PHL2121S, PHLF1916. For hot cluster around PHL2119D EPA recommends increasing vacuum and/or installing additional wells/pumps to increase heat extraction at depth. (Pilot report named SCS contact; not re-seen in this sweep.)",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/potretro-hills-landfill-response_9-19-25.pdf",
-      "source_date": "2025-09-19 (filename) / 2025-09-17 per one snippet",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Los Reales Landfill (City of Tucson)",
-      "state": "AZ",
-      "matched_site_id": "",
-      "date": "2026-07-07",
-      "finding": "EPA R9 approved wellhead HOV of 150F for well EW71; did not approve requested 155F (no demonstration at/near 155F). Request dated 2025-08-21. EW71 averaged 145F (range 140-148F), CO avg 37 ppm (Aug 4-Dec 22, 2025). Condition: monthly CO monitoring (EPA Method 10) plus further conditions if >150F. No liquids/pump or consultant statement seen in snippets.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/los-reales-landfill-response_7-7-26.pdf",
-      "source_date": "2026-07-07",
-      "evidence_grade": "A",
-      "people": [
-        {
-          "name": "",
-          "organization": "City of Tucson (Environmental & General Services)",
-          "title": "requester; names not seen",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    },
-    {
-      "site_name": "Loess Hills Regional Sanitary Landfill (EPA Region 7, not R9)",
-      "state": "IA",
-      "matched_site_id": "",
-      "date": "2026-05-04",
-      "finding": "EPA Region 7 approved HOV for well LHGEW046R (letter dated ~2026-05-01). Out of territory; recorded because it surfaced in the same EPA upload batch.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://www.epa.gov/system/files/documents/2026-08/loess-hills-regional-landfill-response_5-4-26.pdf",
-      "source_date": "2026-05-04",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Altamont Landfill & Resource Recovery (Alameda County)",
-      "state": "CA",
-      "matched_site_id": "7",
-      "date": "2026-04-29",
-      "finding": "EPA R9 settlement: Waste Management of Alameda County to pay $215,000 for venting treated landfill gas from storage tanks at the LFG treatment plant (observed in joint inspection with Bay Area Air District); gas now routed to flare. WM said no additional operational changes required. Not a wellfield/liquids issue.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations",
-      "source_date": "2026-04-29",
-      "evidence_grade": "A",
-      "people": [
-        {
-          "name": "Amy Miller",
-          "organization": "US EPA Region 9",
-          "title": "Enforcement and Compliance Assurance Division Director (quoted)",
-          "email": "",
-          "phone": ""
-        }
-      ]
-    },
-    {
-      "site_name": "Altamont Landfill & Resource Recovery (Alameda County)",
-      "state": "CA",
-      "matched_site_id": "7",
-      "date": "2026-01",
-      "finding": "CARB LMR settlement with Waste Management of Alameda County, Inc.: $33,000 for methane surface exceedances at 11 locations. Surface exceedances can signal wellfield underperformance (inference only).",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://ww2.arb.ca.gov/waste-management-alameda-county-inc-settlement",
-      "source_date": "2026-01",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Kiefer Landfill (Sacramento County)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2026-04-29",
-      "finding": "EPA R9 CAA settlement with Sacramento County, penalty $196,936; County disputes EPA interpretation. Docket CAA-09-2026-0011 shows complaint 10/06/2025, payment received (dates inconsistent with Apr 2026 release; may be same or separate action).",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations",
-      "source_date": "2026-04-29",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Newby Island Sanitary Landfill / Resource Recovery Park (San Jose)",
-      "state": "CA",
-      "matched_site_id": "3388",
-      "date": "2026-08-26",
-      "finding": "Bay Area Air District Hearing Board Order for Abatement against International Disposal Corp. of California and Browning-Ferris Industries of California (Republic) for longstanding violations/odors; requires automating the LFG collection system for continuous real-time monitoring and adjustment of gas wells, CEMS for H2S (per 2025-12-11 District notice), drone methane inspections. Petition cites 53 NOVs incl. temperature-related violations. Penalties via separate process. Strong wellfield-upgrade signal.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://www.baaqmd.gov/News-and-Events/Page-Resources/2026-News/082626-Newby-Island-Landfill",
-      "source_date": "2026-08-26",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Newby Island Sanitary Landfill",
-      "state": "CA",
-      "matched_site_id": "3388",
-      "date": "2026",
-      "finding": "BAAQMD Hearing Board petition (case 3772) for conditional order for abatement; states 53 NOVs for recurring noncompliance including temperature-related violations.",
-      "classification": "DOCUMENTED SIGNAL",
-      "source_url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/3772-petition-for-conditional-order-for-abatement-pdf.pdf?rev=89ecd2afe7204e539919065d936273d5&sc_lang=en",
-      "source_date": "2026",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Sunshine Canyon City/County Landfill (Sylmar)",
-      "state": "CA",
-      "matched_site_id": "4702",
-      "date": "2025-03 to 2026",
-      "finding": "South Coast AQMD Hearing Board Order for Abatement (Mar 2025) for odors; >150 NOVs (Rule 402/H&S 41700) since Jan 2023; monthly 2026 complaint/NOV summaries. No temperature/HOV action found in this sweep.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/may-jun-jul-2025/enforcement-update--sunshine-canyon-landfill-ordered-to-take-action",
-      "source_date": "2025",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Frank R. Bowerman Landfill (Irvine, OC Waste & Recycling)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2026-02-03",
-      "finding": "South Coast AQMD issued NOVs to Irvine landfill (Bowerman) for odors impacting nearby communities.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.aqmd.gov/docs/default-source/news-archive/2026/nov-to-irvine-landfill-for-odors-february-3-2026.pdf",
-      "source_date": "2026-02-03",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Anderson Landfill (Shasta County, WM)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2025-12",
-      "finding": "CARB LMR settlement $18,000 for methane >500 ppmv at 6 locations, remediated within a day.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://ww2.arb.ca.gov/anderson-landfill-inc-settlement",
-      "source_date": "2025-12",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Chiquita Canyon Landfill (Castaic)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2025-2026",
-      "finding": "Ongoing elevated-temperature reaction site (EPA UAO, CalEPA order, LA Water Board NOV 2026-01-06, AQMD NOV). Context for statewide driver; site not in eligible pipeline per this sweep's scope.",
-      "classification": "VERIFIED CURRENT FACT",
-      "source_url": "https://calepa.ca.gov/chiquita-canyon-response/",
-      "source_date": "2026",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "West Contra Costa Landfill (Richmond)",
-      "state": "CA",
-      "matched_site_id": "216",
-      "date": "2020-11 / 2025-05",
-      "finding": "BAAQMD Title V documents: specific wells approved to operate at an oxygen HOV of 15% under permit conditions (2020); Title V renewal document dated 2025-05-30. Closed site with active GCCS - supports resolving its UNRESOLVED GCCS status.",
-      "classification": "VERIFIED HISTORICAL FACT",
-      "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
-      "source_date": "2025-05-30",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "Prima Deshecha Landfill (OC Waste & Recycling)",
-      "state": "CA",
-      "matched_site_id": "2085",
-      "date": "2024",
-      "finding": "San Diego Water Board tentative order R9-2024-0003 document for Prima Deshecha Zone 4 (surfaced incidentally; consistent with pilot's Zone 4 leachate/gas header lead). Not opened.",
-      "classification": "DOCUMENTED SIGNAL",
-      "source_url": "https://waterboards.ca.gov/sandiego/board_decisions/tentative_orders/docs/r9_2024_0003/Prima_Deshecha_Zone_4_LF.pdf",
-      "source_date": "2024",
-      "evidence_grade": "A",
-      "people": []
-    },
-    {
-      "site_name": "All CA LMR-subject landfills (statewide)",
-      "state": "CA",
-      "matched_site_id": "",
-      "date": "2027-01-01",
-      "finding": "INFERENCE: amended LMR 145F wellhead limit plus monthly temperature/flow/composition monitoring from 2027-01-01 will force corrective action (vacuum, new wells, liquids removal) at hot wells statewide; sites already holding federal HOVs above 145F (e.g., El Sobrante, Potrero Hills, Mid-Valley) may face state-level conflict. Not confirmed how CARB treats federal HOVs.",
-      "classification": "INFERENCE",
-      "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
-      "source_date": "2026-11-09",
-      "evidence_grade": "A",
-      "people": []
+     "name": "Amy Miller",
+     "organization": "US EPA Region 9",
+     "title": "Enforcement and Compliance Assurance Division Director (quoted)",
+     "email": "",
+     "phone": ""
     }
-  ],
-  "limitations": [
-    "www.epa.gov and ww2.arb.ca.gov were blocked by this session's network policy (WebFetch DNS failure; curl 403). All EPA letter and CARB document content comes from search-engine snippets, not full reads. Hosts must be allowed to read full PDFs (well tables, liquids language, cc lists, emails).",
-    "No emails or phone numbers were captured: letters' cc blocks could not be read. Mid-Valley names (Gayman, Helo) are from snippets; titles unknown.",
-    "No EPA index page of HOV determinations was found; only 5 HOV letters surfaced (4 R9 + 1 R7). Others may exist that search does not index.",
-    "No EPA HOV letter, CARB action or air-district temperature notice was found for: Vasco Road, Kirby Canyon, Redwood (Marin), Simi Valley, Lancaster, Sycamore, Otay, Recology Hay Road, Cold Canyon, Lamb Canyon, Badlands, Olinda Alpha, Scholl Canyon, West Miramar, Yolo County Central, Bakersfield Metropolitan (Bena), Fink Road, Puente Hills, Lopez Canyon. Absence in search is not absence of records.",
-    "GCCS installation timeline conflict (6 vs 12 months active) unresolved; confirm in final regulation order (final reg ord att_a-1.pdf).",
-    "AB 28 signing date (2026-09-20) only from SCS bulletin.",
-    "Kiefer EPA docket dates conflict with the April 2026 press release.",
-    "Budget: ~24 searches/fetch attempts."
-  ]
+   ]
+  },
+  {
+   "site_name": "Altamont Landfill & Resource Recovery (Alameda County)",
+   "state": "CA",
+   "matched_site_id": "7",
+   "date": "2026-01",
+   "finding": "CARB LMR settlement with Waste Management of Alameda County, Inc.: $33,000 for methane surface exceedances at 11 locations. Surface exceedances can signal wellfield underperformance (inference only).",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://ww2.arb.ca.gov/waste-management-alameda-county-inc-settlement",
+   "source_date": "2026-01",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Kiefer Landfill (Sacramento County)",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2026-04-29",
+   "finding": "EPA R9 CAA settlement with Sacramento County, penalty $196,936; County disputes EPA interpretation. Docket CAA-09-2026-0011 shows complaint 10/06/2025, payment received (dates inconsistent with Apr 2026 release; may be same or separate action).",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.epa.gov/newsreleases/epa-takes-action-against-two-northern-california-landfills-clean-air-act-violations",
+   "source_date": "2026-04-29",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Newby Island Sanitary Landfill / Resource Recovery Park (San Jose)",
+   "state": "CA",
+   "matched_site_id": "3388",
+   "date": "2026-08-26",
+   "finding": "Bay Area Air District Hearing Board Order for Abatement against International Disposal Corp. of California and Browning-Ferris Industries of California (Republic) for longstanding violations/odors; requires automating the LFG collection system for continuous real-time monitoring and adjustment of gas wells, CEMS for H2S (per 2025-12-11 District notice), drone methane inspections. Petition cites 53 NOVs incl. temperature-related violations. Penalties via separate process. Strong wellfield-upgrade signal.",
+   "classification": "VERIFIED CURRENT FACT",
+   "source_url": "https://www.baaqmd.gov/News-and-Events/Page-Resources/2026-News/082626-Newby-Island-Landfill",
+   "source_date": "2026-08-26",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Newby Island Sanitary Landfill",
+   "state": "CA",
+   "matched_site_id": "3388",
+   "date": "2026",
+   "finding": "BAAQMD Hearing Board petition (case 3772) for conditional order for abatement; states 53 NOVs for recurring noncompliance including temperature-related violations.",
+   "classification": "DOCUMENTED SIGNAL",
+   "source_url": "https://www.baaqmd.gov/~/media/files/board-of-directors/hearing-board/agendas/2026-hb/3772-petition-for-conditional-order-for-abatement-pdf.pdf?rev=89ecd2afe7204e539919065d936273d5&sc_lang=en",
+   "source_date": "2026",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Sunshine Canyon City/County Landfill (Sylmar)",
+   "state": "CA",
+   "matched_site_id": "4702",
+   "date": "2025-03 to 2026",
+   "finding": "South Coast AQMD Hearing Board Order for Abatement (Mar 2025) for odors; >150 NOVs (Rule 402/H&S 41700) since Jan 2023; monthly 2026 complaint/NOV summaries. No temperature/HOV action found in this sweep.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/may-jun-jul-2025/enforcement-update--sunshine-canyon-landfill-ordered-to-take-action",
+   "source_date": "2025",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Frank R. Bowerman Landfill (Irvine, OC Waste & Recycling)",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2026-02-03",
+   "finding": "South Coast AQMD issued NOVs to Irvine landfill (Bowerman) for odors impacting nearby communities.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.aqmd.gov/docs/default-source/news-archive/2026/nov-to-irvine-landfill-for-odors-february-3-2026.pdf",
+   "source_date": "2026-02-03",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Anderson Landfill (Shasta County, WM)",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2025-12",
+   "finding": "CARB LMR settlement $18,000 for methane >500 ppmv at 6 locations, remediated within a day.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://ww2.arb.ca.gov/anderson-landfill-inc-settlement",
+   "source_date": "2025-12",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "West Contra Costa Landfill (Richmond)",
+   "state": "CA",
+   "matched_site_id": "216",
+   "date": "2020-11 / 2025-05",
+   "finding": "BAAQMD Title V documents: specific wells approved to operate at an oxygen HOV of 15% under permit conditions (2020); Title V renewal document dated 2025-05-30. Closed site with active GCCS - supports resolving its UNRESOLVED GCCS status.",
+   "classification": "VERIFIED HISTORICAL FACT",
+   "source_url": "https://www.baaqmd.gov/~/media/files/engineering/title-v-permits/a1840/a1840_wccc_landfill_053025_2024_a-pdf.pdf?rev=cdc070213b4a4c97a08a82722761a06a&sc_lang=es-mx",
+   "source_date": "2025-05-30",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "Prima Deshecha Landfill (OC Waste & Recycling)",
+   "state": "CA",
+   "matched_site_id": "2085",
+   "date": "2024",
+   "finding": "San Diego Water Board tentative order R9-2024-0003 document for Prima Deshecha Zone 4 (surfaced incidentally; consistent with pilot's Zone 4 leachate/gas header lead). Not opened.",
+   "classification": "DOCUMENTED SIGNAL",
+   "source_url": "https://waterboards.ca.gov/sandiego/board_decisions/tentative_orders/docs/r9_2024_0003/Prima_Deshecha_Zone_4_LF.pdf",
+   "source_date": "2024",
+   "evidence_grade": "A",
+   "people": []
+  },
+  {
+   "site_name": "All CA LMR-subject landfills (statewide)",
+   "state": "CA",
+   "matched_site_id": "",
+   "date": "2027-01-01",
+   "finding": "INFERENCE: amended LMR 145F wellhead limit plus monthly temperature/flow/composition monitoring from 2027-01-01 will force corrective action (vacuum, new wells, liquids removal) at hot wells statewide; sites already holding federal HOVs above 145F (e.g., El Sobrante, Potrero Hills, Mid-Valley) may face state-level conflict. Not confirmed how CARB treats federal HOVs.",
+   "classification": "INFERENCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/2027%20LMR%20Implementation%20Training%20Webinar_11-9-26.pdf",
+   "source_date": "2026-11-09",
+   "evidence_grade": "A",
+   "people": []
+  }
+ ],
+ "limitations": [
+  "www.epa.gov and ww2.arb.ca.gov were blocked by this session's network policy (WebFetch DNS failure; curl 403). All EPA letter and CARB document content comes from search-engine snippets, not full reads. Hosts must be allowed to read full PDFs (well tables, liquids language, cc lists, emails).",
+  "No emails or phone numbers were captured: letters' cc blocks could not be read. Mid-Valley names (Gayman, Helo) are from snippets; titles unknown.",
+  "No EPA index page of HOV determinations was found; only 5 HOV letters surfaced (4 R9 + 1 R7). Others may exist that search does not index.",
+  "No EPA HOV letter, CARB action or air-district temperature notice was found for: Vasco Road, Kirby Canyon, Redwood (Marin), Simi Valley, Lancaster, Sycamore, Otay, Recology Hay Road, Cold Canyon, Lamb Canyon, Badlands, Olinda Alpha, Scholl Canyon, West Miramar, Yolo County Central, Bakersfield Metropolitan (Bena), Fink Road, Puente Hills, Lopez Canyon. Absence in search is not absence of records.",
+  "GCCS installation timeline conflict (6 vs 12 months active) unresolved; confirm in final regulation order (final reg ord att_a-1.pdf).",
+  "AB 28 signing date (2026-09-20) only from SCS bulletin.",
+  "Kiefer EPA docket dates conflict with the April 2026 press release.",
+  "Budget: ~24 searches/fetch attempts.",
+  "2026-12-03: one Chiquita Canyon Landfill (Castaic) finding removed: Excluded – not my territory (other channel manager's site, config/excluded_other_cm.txt)."
+ ]
 }

@@ -10,6 +10,7 @@ Usage: python pipeline/merge_export.py [--scope scale_test|all] [--out ca/out]
 """
 import csv, json, pathlib, collections, argparse, datetime
 from crm_spec import SIGNAL_COLUMNS, CONTACT_COLUMNS, validate_signal, validate_contact
+from territory import not_mine, LABEL
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = {"TIER 1", "TIER 2", "TIER 3", "SCREENED - NO CURRENT PRIORITY SIGNAL", "EXCLUDED"}
@@ -24,7 +25,7 @@ def load_review(path):
 def main(scope, outdir):
     today = datetime.date.today().isoformat()
     review = load_review(ROOT / "config/event_date_review_ca.csv")
-    too_old, flagged = [], []
+    too_old, flagged, territory_drops = [], [], []
     ledger_path = ROOT / "ca/ledger.csv"
     ledger = list(csv.DictReader(open(ledger_path, newline="", encoding="utf-8")))
     in_scope = [s for s in ledger if scope == "all" or s["in_scale_test"]]
@@ -32,6 +33,8 @@ def main(scope, outdir):
     signals, contacts, rejects, problems = [], [], [], {}
     for s in in_scope:
         f = ROOT / "ca/results" / f"{s['site_id']}.json"
+        if not_mine(s["site_id"], s["swis"], s["site_name"]):
+            continue  # never researched or exported; listed under LABEL in the coverage report
         if not f.exists():
             s["disposition"] = s["disposition"] or "PENDING"; problems[s["site_id"]] = "no result file"; continue
         try:
@@ -49,6 +52,9 @@ def main(scope, outdir):
             row["state_facility_id"] = row["state_facility_id"] or s["swis"]
             row["facility_name"] = row["facility_name"] or res.get("facility_name", s["site_name"])
             row["state"] = row["state"] or "CA"
+            nm = not_mine("", row["state_facility_id"], row["facility_name"], row["summary"])
+            if nm:
+                territory_drops.append(f"signal: {row['facility_name']} / {row['signal_type']} / {row['event_date']}"); continue
             errs = validate_signal(row)
             if not errs and (not row["event_date"] or row["event_date"] < today):
                 rv = review.get((s["site_id"], row["signal_type"], row["event_date"], row["source_url"]))
@@ -67,6 +73,8 @@ def main(scope, outdir):
         if not f.exists() or s["site_id"] in problems and s["disposition"] == "BLOCKED": continue
         for r in json.loads(f.read_text()).get("contacts", []):
             row = {c: str(r.get(c, "") or "") for c in CONTACT_COLUMNS}
+            if not_mine("", "", row["facility_name"], row["organization"]):
+                territory_drops.append(f"contact: {row['name']} / {row['facility_name']}"); continue
             errs = validate_contact(row, fac)
             (rejects.append({"file": "contacts", "site_id": s["site_id"], "errors": "; ".join(errs), **row})
              if errs else contacts.append(row))
@@ -97,6 +105,14 @@ def main(scope, outdir):
         lines += ["", "## Sites not done, and why", "", "| Site ID | Site | Status | Reason |", "|---|---|---|---|"]
         lines += [f"| {s['site_id']} | {s['site_name']} | {s['disposition']} | {problems[s['site_id']]} |"
                   for s in in_scope if s["site_id"] in problems]
+    nm_sites = [x for x in ledger if x["reason"].startswith(LABEL)]
+    lines += ["", f"## {LABEL} ({len(nm_sites)} site{'s' if len(nm_sites) != 1 else ''})", "",
+              "Other channel managers' sites (`config/excluded_other_cm.txt`). Not researched, not in any site list, "
+              "and never exported to signals.csv or contacts.csv.", "",
+              "| Site ID | SWIS | Site | Status | Reason |", "|---|---|---|---|---|"]
+    lines += [f"| {x['site_id']} | {x['swis']} | {x['site_name']} | {LABEL} | {x['reason'][len(LABEL) + 2:]} |" for x in nm_sites]
+    lines += ["", f"Rows dropped at merge because they named one of these sites: {len(territory_drops)}"
+              + ("" if not territory_drops else " (" + "; ".join(territory_drops) + ")")]
     lines += ["", f"## Excluded as too old ({len(too_old)} signals)", "",
               "Event already passed (bid closed or awarded, construction finished) with no follow-on opportunity. "
               "Not in signals.csv; decisions in `config/event_date_review_ca.csv`.", ""]

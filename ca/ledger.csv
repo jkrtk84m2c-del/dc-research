@@ -142,7 +142,7 @@ site_id,swis,site_name,source_rows,site_op_status,site_reg_status,activities,act
 1003,19-AA-0015,Spadra Sanitary Landfill #2,172,Closed,Permitted,Solid Waste Landfill,Closed,UNRESOLVED,closed site: needs GCCS/leachate-system check,,,,,,,
 1025,19-AA-0040,Burbank Landfill Site No. 3,173,Active,Permitted,Solid Waste Landfill,Active,ELIGIBLE,active MSW/disposal site,,,,,,,
 1035,19-AA-0050,Lancaster Landfill and Recycling Center,174,Active,Permitted,Solid Waste Landfill,Active,ELIGIBLE,active MSW/disposal site,,private,TIER 3,3,ca/results/1035.json,2026-12-02,
-1037,19-AA-0052,Chiquita Canyon Sanitary Landfill,175,Active,Permitted,Solid Waste Landfill,Active,EXCLUDED,Chiquita Canyon Sanitary Landfill (19-AA-0052): other channel manager,,,,,,,
+1037,19-AA-0052,Chiquita Canyon Sanitary Landfill,175,Active,Permitted,Solid Waste Landfill,Active,EXCLUDED,Excluded – not my territory: Chiquita Canyon Sanitary Landfill (Castaic; SWIS 19-AA-0052): other channel manager's site,,,,,,,
 1038,19-AA-0053,Puente Hills Landfill,176,Closed,Permitted,Solid Waste Landfill,Closed,UNRESOLVED,closed site: needs GCCS/leachate-system check,,closed,TIER 3,3,ca/results/1038.json,2026-12-02,
 1041,19-AA-0056,Calabasas Landfill,177,Active,Permitted,Solid Waste Landfill,Active,ELIGIBLE,active MSW/disposal site,,,,,,,
 1042,19-AA-0057,Pitchess Honor Ranch Landfill,178,Closed,Permitted,Solid Waste Landfill,Closed,UNRESOLVED,closed site: needs GCCS/leachate-system check,,,,,,,

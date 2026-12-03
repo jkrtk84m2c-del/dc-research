@@ -1,2 +1,7 @@
-# Sites owned by other channel managers: Site ID<TAB>reason
-1037	Chiquita Canyon Sanitary Landfill (19-AA-0052): other channel manager
+# Sites that belong to other channel managers: excluded from ALL research ("Excluded – not my territory").
+# One per line: key<TAB>reason. Key = CA Site ID (exact), "swis:<SWIS number>" (exact) or "name:<text>" (case-insensitive
+# substring of a site or facility name; also catches mentions in signals, contacts and feed findings).
+1037	Chiquita Canyon Sanitary Landfill (Castaic; SWIS 19-AA-0052): other channel manager's site
+swis:19-AA-0052	Chiquita Canyon Sanitary Landfill (Castaic): other channel manager's site
+name:chiquita canyon	Chiquita Canyon Landfill (Castaic): other channel manager's site
+name:chiquita landfill	Chiquita Canyon Landfill (Castaic): other channel manager's site

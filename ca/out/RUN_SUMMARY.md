@@ -9,6 +9,7 @@ Updated the same day after re-checking 5 sites against primary sources.*
 - **Import files:** `signals.csv` (41 rows) and `contacts.csv` (34 rows, all research-found and Unverified). 0 rows fail the CRM v1.2 checks.
 - **Excluded as too old: 7 signals** (event already passed, no follow-on opportunity): Bena trenching bid and flare purchase, Scholl Canyon biogas plant, Puente Hills 2019 on-call contract, Mid-Valley flare station bid, Kirby Canyon 2025 leachate-pump trip, Fink Road 2025 GCCS expansion. Listed with reasons in `coverage_report.md`; every past-dated row's keep/exclude decision is in `config/event_date_review_ca.csv`. No site lost all its signals, so no tier changed.
 - **Kept, judgment call: 9 signals** whose date has passed but a source documents a follow-on (standing Water Board orders, permitted future phases, Kirby Canyon's well permit, Puente Hills' pneumatic pumps, Fink Road's unresolved violation notice). They are in `signals.csv` with inferences starting "EVENT PASSED - KEPT AS JUDGMENT CALL" and listed in `coverage_report.md`. Confirm or reject them when sorting.
+- **Excluded – not my territory:** Chiquita Canyon Landfill (Castaic), another channel manager's site. Not researched; no signals or contacts; listed in `coverage_report.md`.
 - **Stage 0 (whole state):** 542 sites → 280 excluded, 121 eligible, 141 closed needing the gas-system check.
 
 ## Re-checks after opening blocked sources (v1 copies in `ca/results/history/`)
