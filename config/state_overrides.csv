@@ -1,0 +1,3 @@
+site_id,field,value,source
+OR-LMOP-1248,status,UNRESOLVED,"Riverbend: LMOP (2024-09) and the 2019 DEQ list say open, but DEQ Solid Waste Permit 345 is titled a closure permit for a closed MSW landfill (title seen in search results 2026-12-03; permit not opened). Check status."
+OR-LMOP-1248,reason,"conflicting status: LMOP/2019 list open vs DEQ closure permit 345 (title only) - check whether closed and GCCS operating","see status override"

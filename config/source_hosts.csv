@@ -48,3 +48,20 @@ projects.constructconnect.com,Bid aggregator,Construction bid listings,allowed (
 bidbanana.thebidlab.com,Bid aggregator,Public bid listings,allowed (grade B source)
 www.wastedive.com,Trade news,Industry news,allowed (grade C source)
 www.wastetodaymagazine.com,Trade news,Industry news,allowed (grade C source)
+services.arcgis.com,state GIS (AZ ADEQ landfills),allowed 2026-12-03
+services1.arcgis.com,state/third-party GIS (OR landfills),allowed 2026-12-03
+azdeq.gov,AZ agency,allowed; site blocks automated access (Cloudflare)
+legacy.azdeq.gov,AZ agency,allowed; site blocks automated access (Cloudflare)
+static.azdeq.gov,AZ agency,allowed 2026-12-03
+ndep.nv.gov,NV agency,allowed 2026-12-03
+www.ndep.nv.gov,NV agency,allowed 2026-12-03
+deq.utah.gov,UT agency,allowed 2026-12-03
+documents.deq.utah.gov,UT agency,allowed 2026-12-03
+docs.google.com,UT DEQ public lists (Google Sheets),allowed 2026-12-03
+www.deq.idaho.gov,ID agency,allowed 2026-12-03
+www2.deq.idaho.gov,ID agency,allowed 2026-12-03
+www.oregon.gov,OR agency,allowed 2026-12-03
+cms.oregon.gov,OR agency,allowed 2026-12-03
+ecology.wa.gov,WA agency,allowed; site blocks automated access (Azure gateway 403)
+apps.ecology.wa.gov,WA agency,allowed; site blocks automated access (Azure gateway 403)
+maps.nccs.nasa.gov,HIFLD mirror,allowed; unreachable (502)
