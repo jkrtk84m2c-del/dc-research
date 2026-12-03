@@ -214,6 +214,10 @@ def main():
     if (ROOT / "config/state_overrides.csv").exists():
         for o in csv.DictReader(open(ROOT / "config/state_overrides.csv", encoding="utf-8")):
             over.setdefault(o["site_id"], []).append(o)
+    related = {}  # pairs that look alike (same owner, close by): kept as separate rows, linked by a note
+    if (ROOT / "config/related_sites.csv").exists():
+        for o in csv.DictReader(open(ROOT / "config/related_sites.csv", encoding="utf-8")):
+            related.setdefault(o["site_id"], []).append(f"related to {o['related_site_id']}: {o['note']}")
     forced = {}
     if (ROOT / "config/state_list_matches.csv").exists():
         forced = {m["state_list_id"]: (m["lmop_id"], m["note"]) for m in csv.DictReader(open(ROOT / "config/state_list_matches.csv", encoding="utf-8"))}
@@ -260,6 +264,7 @@ def main():
             for o in over.get(r["site_id"], []):
                 r["flags"] = (r["flags"] + "; " if r["flags"] else "") + f"override {o['field']}: {r[o['field']]!r} -> {o['value']!r} ({o['source']})"
                 r[o["field"]] = o["value"]
+            for n in related.get(r["site_id"], []): r["flags"] = (r["flags"] + "; " if r["flags"] else "") + n
             nm = not_mine(r["site_id"], "", r["site_name"], r["state_list_name"])
             if nm: r["status"], r["reason"] = "EXCLUDED", f"{LABEL}: {nm}"
         # keep research columns from an existing ledger
@@ -306,6 +311,7 @@ def build(ST, s, L, status, reason, note):
                  lfg_projects="; ".join(L["_projects"]), city=L["City"] or "")
         r["sources"] = "; ".join(x for x in (r["sources"], "EPA LMOP 2024-09") if x)
         if s and not s["county"]: r["county"] = L["County"] or ""
+        if s and not r["lat"]: r.update(lat=L["Latitude"] or "", lon=L["Longitude"] or "")  # state list has no point: use LMOP
         if not s:
             r.update(site_name=L["Landfill Name"], county=L["County"] or "", lat=L["Latitude"] or "", lon=L["Longitude"] or "")
     r["site_id"] = f"{ST}-LMOP-{L['Landfill ID']}" if L is not None else f"{ST}-{re.sub(r'[^A-Za-z0-9]+', '-', s['id']).strip('-')}"

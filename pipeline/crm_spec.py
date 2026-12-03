@@ -24,6 +24,9 @@ CONTACT_STATUSES = {"Verified", "Unverified", "Bounced"}  # research-found = Unv
 STATES = {"CA", "NV", "OR", "WA", "AZ", "UT", "ID"}
 # operator = parent company as named in the CRM, or the agency name for public sites (David, 2026-12-02).
 PARENT_OPERATORS = {"WM", "Republic Services", "Waste Connections", "Recology"}
+PARENT_VARIANTS = {"WM": ("waste management", "wm of", "wm inc", "wm,", "usa waste"),
+                   "Republic Services": ("republic services", "allied waste", "browning-ferris", "bfi "),
+                   "Waste Connections": ("waste connections",), "Recology": ("recology",)}
 LEGAL_ENTITY_MARKERS = ("(", ")", " Inc", "Inc.", " LLC", "L.L.C", " Corp", "d/b/a", "Waste Management of", "Waste Management, Inc", "Browning-Ferris")
 
 
@@ -39,6 +42,13 @@ def validate_signal(r):
     op = r.get("operator", "")
     if op not in PARENT_OPERATORS and any(m in op for m in LEGAL_ENTITY_MARKERS):
         errs.append(f"operator looks like a legal entity, not a parent/agency name: {op!r}")
+    # A name that starts like a parent ("Republic Services, Inc.", "Waste Management of Alameda County",
+    # "Waste Connections of California") must be written as the parent itself, or the CRM suggests a new
+    # organization on import. Agency names that merely contain "Waste Management" are fine.
+    low = op.lower()
+    for parent, variants in PARENT_VARIANTS.items():
+        if op != parent and any(low.startswith(v) for v in variants):
+            errs.append(f"operator {op!r} must be the parent name {parent!r}")
     return errs
 
 

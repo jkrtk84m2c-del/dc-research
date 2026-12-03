@@ -1,0 +1,7 @@
+site_id,related_site_id,note
+ID-LMOP-2185,ID-LMOP-2188,"Same county landfill complex (Landfill Rd off Hot Springs Rd, Salmon; LMOP 2024-09): open unit opened 1980 plus closed unit 1993-2015 ('North Rifle Range'), about 2.4 km apart. Separate LMOP records, so not a duplicate; research both in one job."
+ID-LMOP-2188,ID-LMOP-2185,"Closed unit of the Lemhi County complex (see ID-LMOP-2185); research with it."
+ID-LMOP-2168,ID-LMOP-2169,"Possible duplicate: LMOP has two closed Bingham County records about 0.4 km apart (rounded coordinates) with different addresses (700 N 1125 E Shelley; 1100 E Mountain View Rd Blackfoot) and closure years (2000; 2002). One gas/leachate check covers both; confirm whether they are one site."
+ID-LMOP-2169,ID-LMOP-2168,"Possible duplicate of ID-LMOP-2168 (see that row); one check covers both."
+WA-LMOP-20759,WA-LMOP-1610,"Not a duplicate: active Headquarters Landfill (3434 S Silver Lake Rd, Castle Rock; opened 1993; EPA ID 1008180) is separate from the closed Cowlitz County Landfill (85 Tennant Way, Longview; closed 2014; EPA ID 1005412), about 18 km apart. Same owner (Cowlitz County)."
+WA-LMOP-1610,WA-LMOP-20759,"Not a duplicate: closed predecessor of the Headquarters Landfill (see WA-LMOP-20759); same owner, separate EPA ID."
