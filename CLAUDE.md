@@ -40,8 +40,9 @@
 - **David:** —
 
 ### 5. Merge and quality check *(code)*
-- **AI:** Produce `signals.csv` and `contacts.csv` in the CRM format; match to existing sites and open deals; produce a coverage report (every site's status, blocked sites with reasons) and a one-screen summary (top sites, counts).
-- **David:** Skim the summary. *(~5 min)*
+- **AI:** Before export, check each signal's event date. If the project, bid or event has already passed (e.g. a bid already awarded, construction already finished) and no source documents a follow-on opportunity, leave it out of `signals.csv` and list it in the coverage report under "Excluded as too old", with the reason. Standing orders, permitted future phases, permits allowing more work, installed pump fleets and unresolved problems count as follow-on; an inferred follow-on with no source does not. When in doubt, keep the signal, mark it as a judgment call (its inferences start "EVENT PASSED - KEPT AS JUDGMENT CALL: <reason>") and list it under "Kept, judgment call". Record every decision in `config/event_date_review_<state>.csv`.
+- **AI:** Produce `signals.csv` and `contacts.csv` in the CRM format; match to existing sites and open deals; produce a coverage report (every site's status, blocked sites with reasons, signals excluded as too old, judgment-call keeps) and a one-screen summary (top sites, counts).
+- **David:** Skim the summary, including the too-old exclusions and judgment-call keeps. *(~5 min)*
 
 ### 6. Import into the CRM
 - **David:** Import → review preview (new / matched / conflicts) → approve. *(~2 min)*
