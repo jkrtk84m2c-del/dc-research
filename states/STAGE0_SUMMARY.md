@@ -50,10 +50,10 @@
 ## Decisions for David
 
 1. **Customer matches:** confirm the matches flagged below (matched by name).
-2. **Active MSW sites not in EPA LMOP (25 sites, mostly small rural):** currently ELIGIBLE (Process A includes active MSW landfills). Keep them, or exclude active sites with no LMOP record and no state size class? They would mostly stop at the first source check.
+2. ~~Active MSW sites not in EPA LMOP (25 sites)~~ DECIDED 2026-12-03: keep ELIGIBLE.
 3. **Utah closed sites of unknown class** (old town dumps not in LMOP) are excluded by rule. OK?
 4. **Other channel managers' sites** in these states, to add to `config/excluded_other_cm.txt`.
-5. **ID:** no agency list could be retrieved (Idaho DEQ publishes none), so Idaho rests on EPA LMOP (Sept 2024). Send a list if you have one. **WA** uses Ecology's 2024 disposal-by-facility file; confirm the three name matches marked 'please confirm' (`config/state_list_matches.csv`).
+5. **ID:** no agency list could be retrieved (Idaho DEQ publishes none), so Idaho rests on EPA LMOP (Sept 2024). Send a list if you have one. **WA** uses Ecology's 2024 disposal-by-facility file; its name matches (`config/state_list_matches.csv`) were confirmed 2026-12-03.
 6. **Status conflicts** (state list active vs LMOP closed, or ties in matching) are UNRESOLVED and listed below; the short check resolves them.
 
 ## AZ
@@ -158,8 +158,5 @@ Exclusion reasons:
 
 Flagged for David:
 
-- **Adams County Regional Landfill and Recycling Center** (ELIGIBLE): matched to LMOP 1605 by config/state_list_matches.csv: LMOP 'Bruce LF' (Adams County Public Works, Adams County) - please confirm
 - **Cedar Hills Regional Landfill** (ELIGIBLE): customer match: 'Cedar Hills Landfill' (please confirm)
 - **Northside Landfill** (UNRESOLVED): state list says active, LMOP says closed: check status. closed with gas collection on record (LMOP): check system still operates and capital work remains
-- **Whitman County Transfer Site and Landfill** (EXCLUDED): matched to LMOP 1655 by config/state_list_matches.csv: LMOP 'Whitman County LF' (Whitman County) - please confirm
-- **Yakima Training Center Limited Purpose Landfill** (EXCLUDED): matched to LMOP 1631 by config/state_list_matches.csv: LMOP 'Yakima Firing Center' (US Army; the Yakima Training Center was formerly the Yakima Firing Center) - please confirm

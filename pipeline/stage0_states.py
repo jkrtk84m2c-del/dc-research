@@ -333,12 +333,11 @@ def write_summary(summary, today):
               f"{float(r['waste_in_place_tons']):,.0f}{f' ({r[chr(119)+'ip_year']})' if r['wip_year'] else ''} | {r['gccs_in_place']} | {r['is_customer']} |" for r in top]
     L += ["", "## Decisions for David", "",
           "1. **Customer matches:** confirm the matches flagged below (matched by name).",
-          f"2. **Active MSW sites not in EPA LMOP ({small} sites, mostly small rural):** currently ELIGIBLE (Process A includes active MSW landfills). "
-          "Keep them, or exclude active sites with no LMOP record and no state size class? They would mostly stop at the first source check.",
+          f"2. ~~Active MSW sites not in EPA LMOP ({small} sites)~~ DECIDED 2026-12-03: keep ELIGIBLE.",
           "3. **Utah closed sites of unknown class** (old town dumps not in LMOP) are excluded by rule. OK?",
           "4. **Other channel managers' sites** in these states, to add to `config/excluded_other_cm.txt`.",
           "5. **ID:** no agency list could be retrieved (Idaho DEQ publishes none), so Idaho rests on EPA LMOP (Sept 2024). Send a list if you have one. "
-          "**WA** uses Ecology's 2024 disposal-by-facility file; confirm the three name matches marked 'please confirm' (`config/state_list_matches.csv`).",
+          "**WA** uses Ecology's 2024 disposal-by-facility file; its name matches (`config/state_list_matches.csv`) were confirmed 2026-12-03.",
           "6. **Status conflicts** (state list active vs LMOP closed, or ties in matching) are UNRESOLVED and listed below; the short check resolves them."]
     for ST, rows, nl, nm in summary:
         L += ["", f"## {ST}", "", "Exclusion reasons:", ""]
