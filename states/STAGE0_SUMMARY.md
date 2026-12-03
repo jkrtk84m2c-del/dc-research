@@ -9,8 +9,8 @@
 | UT | 507 | 55 | 513 | 28 | 22 | 463 | 1 |
 | ID | none available | 31 | 31 | 20 | 8 | 3 | 0 |
 | OR | 51 | 24 | 58 | 24 | 7 | 27 | 3 |
-| WA | none available | 54 | 54 | 15 | 35 | 4 | 1 |
-| **Total** | | | **763** | **138** | **92** | **533** | **6** |
+| WA | 45 | 54 | 81 | 14 | 33 | 34 | 1 |
+| **Total** | | | **790** | **137** | **90** | **563** | **6** |
 
 ## Largest sites in scope (by waste in place, EPA LMOP)
 
@@ -41,9 +41,9 @@
 | OR | Riverbend Landfill | UNRESOLVED | WM | 16,676,913 (2022) | Yes |  |
 | OR | Finley Buttes Regional Landfill | ELIGIBLE | Waste Connections, Inc. | 15,860,331 (2022) | Yes |  |
 | OR | St. Johns LF | UNRESOLVED | Metro, OR | 14,000,000 (1991) | Yes |  |
-| WA | Roosevelt Regional MSW Landfill | ELIGIBLE | Republic Services, Inc. | 64,964,161 (2022) | Yes |  |
-| WA | Cedar Hills Regional LF | ELIGIBLE | King County Solid Waste Division, WA | 44,692,721 (2022) | Yes | Y |
-| WA | Land Recovery Landfill | ELIGIBLE | Waste Connections, Inc. | 22,732,671 (2022) | Yes |  |
+| WA | Roosevelt Regional Landfill MSW | ELIGIBLE | Republic Services, Inc. | 64,964,161 (2022) | Yes |  |
+| WA | Cedar Hills Regional Landfill | ELIGIBLE | King County Solid Waste Division, WA | 44,692,721 (2022) | Yes | Y |
+| WA | LRI Landfill | ELIGIBLE | Waste Connections, Inc. | 22,732,671 (2022) | Yes |  |
 | WA | Hidden Valley LF | UNRESOLVED | Land Recovery, Inc. (LRI) | 17,425,280 | Yes |  |
 | WA | Olympic View Sanitary LF, Inc. (OVSL) | UNRESOLVED | WM | 14,612,441 (2003) | Yes |  |
 
@@ -53,7 +53,7 @@
 2. **Active MSW sites not in EPA LMOP (25 sites, mostly small rural):** currently ELIGIBLE (Process A includes active MSW landfills). Keep them, or exclude active sites with no LMOP record and no state size class? They would mostly stop at the first source check.
 3. **Utah closed sites of unknown class** (old town dumps not in LMOP) are excluded by rule. OK?
 4. **Other channel managers' sites** in these states, to add to `config/excluded_other_cm.txt`.
-5. **ID and WA:** no agency list could be retrieved (ID publishes none; WA Ecology blocks automated access). If you have lists, send them; otherwise these two states rest on EPA LMOP (Sept 2024).
+5. **ID:** no agency list could be retrieved (Idaho DEQ publishes none), so Idaho rests on EPA LMOP (Sept 2024). Send a list if you have one. **WA** uses Ecology's 2024 disposal-by-facility file; confirm the three name matches marked 'please confirm' (`config/state_list_matches.csv`).
 6. **Status conflicts** (state list active vs LMOP closed, or ties in matching) are UNRESOLVED and listed below; the short check resolves them.
 
 ## AZ
@@ -150,8 +150,16 @@ Flagged for David:
 
 Exclusion reasons:
 
+- 16 × inert waste landfill (Ecology)
+- 10 × limited-purpose landfill (Ecology): industrial/special waste, not MSW
 - 4 × very small closed site without GCCS on record (LMOP)
+- 3 × limited-purpose landfill (Ecology): industrial/special waste, not MSW (also in LMOP, no GCCS and <1M t or no size data)
+- 1 × incinerator / waste-to-energy (Ecology)
 
 Flagged for David:
 
-- **Cedar Hills Regional LF** (ELIGIBLE): customer match: 'Cedar Hills Landfill' (please confirm)
+- **Adams County Regional Landfill and Recycling Center** (ELIGIBLE): matched to LMOP 1605 by config/state_list_matches.csv: LMOP 'Bruce LF' (Adams County Public Works, Adams County) - please confirm
+- **Cedar Hills Regional Landfill** (ELIGIBLE): customer match: 'Cedar Hills Landfill' (please confirm)
+- **Northside Landfill** (UNRESOLVED): state list says active, LMOP says closed: check status. closed with gas collection on record (LMOP): check system still operates and capital work remains
+- **Whitman County Transfer Site and Landfill** (EXCLUDED): matched to LMOP 1655 by config/state_list_matches.csv: LMOP 'Whitman County LF' (Whitman County) - please confirm
+- **Yakima Training Center Limited Purpose Landfill** (EXCLUDED): matched to LMOP 1631 by config/state_list_matches.csv: LMOP 'Yakima Firing Center' (US Army; the Yakima Training Center was formerly the Yakima Firing Center) - please confirm

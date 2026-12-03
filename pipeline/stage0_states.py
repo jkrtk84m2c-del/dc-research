@@ -1,7 +1,7 @@
 """Stage 0 for AZ, NV, UT, ID, OR, WA: build one draft site list (ledger) per state, in code.
 
 Inputs (data/states/, see SOURCES.md): EPA LMOP database (all states) plus the state agency list where one could be
-retrieved (AZ ADEQ GIS, NV NDEP list, UT DEQ lists, OR DEQ list via HIFLD 2019). ID and WA: LMOP only.
+retrieved (AZ ADEQ GIS, NV NDEP list, UT DEQ lists, OR DEQ list via HIFLD 2019, WA Ecology 2024 disposal file). ID: LMOP only.
 
 Every record gets exactly one status: ELIGIBLE, UNRESOLVED (short gas/leachate-system or eligibility check) or EXCLUDED
 (with the reason). Customers are flagged and kept in scope. Other channel managers' sites -> "Excluded – not my territory".
@@ -19,7 +19,7 @@ STATES = ["AZ", "NV", "UT", "ID", "OR", "WA"]
 COLS = ["site_id", "state", "site_name", "county", "city", "status", "reason", "is_customer", "lead_note",
         "lmop_id", "epa_facility_id", "state_list_id", "state_list_name", "state_class", "lmop_status", "state_list_status",
         "ownership", "owner", "operator", "gccs_in_place", "lfg_wells", "waste_in_place_tons", "wip_year",
-        "closure_year", "lfg_projects", "lat", "lon", "sources", "match_note", "flags",
+        "closure_year", "state_msw_tons", "state_total_tons", "lfg_projects", "lat", "lon", "sources", "match_note", "flags",
         "in_scale_test", "disposition", "tier", "result_file", "checked_date", "note"]
 KEEP = ["in_scale_test", "disposition", "tier", "result_file", "checked_date", "note"]
 
@@ -104,6 +104,24 @@ def load_ut():
     return out
 
 
+def load_wa():
+    """WA Ecology 'Solid waste disposal data by facility' (2024; file updated 2/24/2026), uploaded by David.
+    Group rows (facility types) are followed by facility rows. Out-of-state landfills ('(Oregon)') are skipped."""
+    ws = openpyxl.load_workbook(DATA / "wa_ecology_disposal_by_facility_2024.xlsx", read_only=True, data_only=True)["2024"]
+    rows = [r for r in ws.iter_rows(values_only=True) if any(v is not None for v in r)]
+    h = rows[2]; i_msw, i_tot = h.index("Municipal/Commercial Solid Waste"), h.index("Grand Total")
+    groups = {"Energy Recovery and Incineration", "Inert Waste Landfill", "Limited Purpose Landfill", "Municipal Solid Waste Landfill (351)"}
+    out, grp = [], None
+    for r in rows[3:]:
+        name = str(r[0]).strip()
+        if name in groups: grp = name; continue
+        if name == "Grand Total" or re.search(r"\((Oregon|Idaho)\)", name): continue
+        out.append(dict(state="WA", id=f"WA Ecology: {name}", name=name, county="", cls=grp, status="received waste in 2024",
+                        lat=None, lon=None, src="WA Ecology disposal by facility 2024 (updated 2/24/2026)",
+                        msw=r[i_msw] or 0, tot=r[i_tot] or 0))
+    return out
+
+
 def load_or():
     out = []
     for a in (x["attributes"] for x in json.load(open(DATA / "or_landfills_hifld_from_deq_2019.json"))["features"]):
@@ -142,6 +160,11 @@ def state_rule(s):
         if cls in ("INDUSTRIAL", "C&D"): return "EXCLUDED", f"DEQ type {cls}: not an MSW landfill"
         if cls == "MUNICIPAL": return ("UNRESOLVED", "closed MSW landfill: check for GCCS/leachate system") if closed else ("ELIGIBLE", "active MSW landfill (OR DEQ 2019 list)")
         return "UNRESOLVED", f"type not given ({cls}); check eligibility"
+    if s["state"] == "WA":
+        if cls.startswith("Municipal"): return "ELIGIBLE", f"active MSW landfill: {s['msw']:,.0f} t MSW received in 2024 (Ecology)"
+        if cls.startswith("Limited"): return "EXCLUDED", "limited-purpose landfill (Ecology): industrial/special waste, not MSW"
+        if cls.startswith("Inert"): return "EXCLUDED", "inert waste landfill (Ecology)"
+        if cls.startswith("Energy"): return "EXCLUDED", "incinerator / waste-to-energy (Ecology)"
     return "UNRESOLVED", "unclassified"
 
 
@@ -172,7 +195,7 @@ def match(s, cands):
         shared = st & lt
         d = km((s["lat"], s["lon"]), (num(L["Latitude"]), num(L["Longitude"])))
         score = (2 if same_cty else 0) + 2 * len(shared) + (3 if d is not None and d < 2 else 0)
-        if (same_cty and shared) or (d is not None and d < 2) or (len(shared) >= 2):
+        if (same_cty and shared) or (d is not None and d < 2) or (len(shared) >= 2) or (not s["county"] and shared):
             scored.append((score, L, shared, d))
     scored.sort(key=lambda x: -x[0])
     if scored:
@@ -186,11 +209,15 @@ def match(s, cands):
 
 def main():
     lmop = load_lmop()
-    lists = {"AZ": load_az(), "NV": load_nv(), "UT": load_ut(), "ID": [], "OR": load_or(), "WA": []}
+    lists = {"AZ": load_az(), "NV": load_nv(), "UT": load_ut(), "ID": [], "OR": load_or(), "WA": load_wa()}
     over = {}
     if (ROOT / "config/state_overrides.csv").exists():
         for o in csv.DictReader(open(ROOT / "config/state_overrides.csv", encoding="utf-8")):
             over.setdefault(o["site_id"], []).append(o)
+    forced = {}
+    if (ROOT / "config/state_list_matches.csv").exists():
+        forced = {m["state_list_id"]: (m["lmop_id"], m["note"]) for m in csv.DictReader(open(ROOT / "config/state_list_matches.csv", encoding="utf-8"))}
+    forced_l = {v[0] for v in forced.values()}
     cust = [c for c in csv.DictReader(open(ROOT / "config/customers.csv", encoding="utf-8")) if c["state"] in STATES]
     leads = {"AZ": {"glendale": "Lead: Glendale RFP 26-18 for LFG O&M (2026), ~82 gas wells and ~20 condensate sumps per RFP 21-01 (leads/out_of_state_leads.md)",
                     "los reales": "Lead: EPA Region 9 HOV letter for well EW71 (7/7/2026) (leads/out_of_state_leads.md)"}}
@@ -202,7 +229,11 @@ def main():
         for s in lists[ST]:
             status, reason = state_rule(s)
             msw_like = status != "EXCLUDED" or "small" in reason or "unknown" in reason
-            L, note = match(s, [x for x in Ls if x["Landfill ID"] not in used]) if msw_like else (None, "")
+            if s["id"] in forced:
+                L = next(x for x in Ls if str(x["Landfill ID"]) == forced[s["id"]][0])
+                note = f"matched to LMOP {L['Landfill ID']} by config/state_list_matches.csv: {forced[s['id']][1]}"
+            else:
+                L, note = match(s, [x for x in Ls if x["Landfill ID"] not in used and str(x["Landfill ID"]) not in forced_l]) if msw_like else (None, "")
             if L is not None:
                 used[L["Landfill ID"]] = s["id"]
                 ls, lr = lmop_rule(L)
@@ -262,6 +293,7 @@ def build(ST, s, L, status, reason, note):
     r = {c: "" for c in COLS}
     r.update(state=ST, status=status, reason=reason, match_note=note)
     if s:
+        r.update(state_msw_tons=f"{s['msw']:.0f}" if s.get("msw") else "", state_total_tons=f"{s['tot']:.0f}" if s.get("tot") else "")
         r.update(site_name=s["name"], county=s["county"], state_list_id=s["id"], state_list_name=s["name"], state_class=s["cls"],
                  state_list_status=s["status"], lat=s["lat"] or "", lon=s["lon"] or "", sources=s["src"])
     if L is not None:
@@ -273,6 +305,7 @@ def build(ST, s, L, status, reason, note):
                  wip_year=L["Waste in Place Year"] or "", closure_year=L["Landfill Closure Year"] or "",
                  lfg_projects="; ".join(L["_projects"]), city=L["City"] or "")
         r["sources"] = "; ".join(x for x in (r["sources"], "EPA LMOP 2024-09") if x)
+        if s and not s["county"]: r["county"] = L["County"] or ""
         if not s:
             r.update(site_name=L["Landfill Name"], county=L["County"] or "", lat=L["Latitude"] or "", lon=L["Longitude"] or "")
     r["site_id"] = f"{ST}-LMOP-{L['Landfill ID']}" if L is not None else f"{ST}-{re.sub(r'[^A-Za-z0-9]+', '-', s['id']).strip('-')}"
@@ -304,16 +337,16 @@ def write_summary(summary, today):
           "Keep them, or exclude active sites with no LMOP record and no state size class? They would mostly stop at the first source check.",
           "3. **Utah closed sites of unknown class** (old town dumps not in LMOP) are excluded by rule. OK?",
           "4. **Other channel managers' sites** in these states, to add to `config/excluded_other_cm.txt`.",
-          "5. **ID and WA:** no agency list could be retrieved (ID publishes none; WA Ecology blocks automated access). "
-          "If you have lists, send them; otherwise these two states rest on EPA LMOP (Sept 2024).",
+          "5. **ID:** no agency list could be retrieved (Idaho DEQ publishes none), so Idaho rests on EPA LMOP (Sept 2024). Send a list if you have one. "
+          "**WA** uses Ecology's 2024 disposal-by-facility file; confirm the three name matches marked 'please confirm' (`config/state_list_matches.csv`).",
           "6. **Status conflicts** (state list active vs LMOP closed, or ties in matching) are UNRESOLVED and listed below; the short check resolves them."]
     for ST, rows, nl, nm in summary:
         L += ["", f"## {ST}", "", "Exclusion reasons:", ""]
         for k, v in collections.Counter(re.sub(r"\(LMOP: .*?\)", "(LMOP)", r["reason"]) for r in rows if r["status"] == "EXCLUDED").most_common():
             L.append(f"- {v} × {k}")
-        flag = [r for r in rows if r["is_customer"] == "Y" or r["lead_note"] or "TIE" in r["match_note"] or "check status" in r["reason"] or "override" in r["flags"]]
+        flag = [r for r in rows if r["is_customer"] == "Y" or r["lead_note"] or "TIE" in r["match_note"] or "please confirm" in r["match_note"] or "check status" in r["reason"] or "override" in r["flags"]]
         if flag:
-            L += ["", "Flagged for David:", ""] + [f"- **{r['site_name']}** ({r['status']}): " + "; ".join(x for x in (r["flags"], r["lead_note"], r["match_note"] if "TIE" in r["match_note"] else "", r["reason"] if "check status" in r["reason"] else "") if x) for r in flag]
+            L += ["", "Flagged for David:", ""] + [f"- **{r['site_name']}** ({r['status']}): " + "; ".join(x for x in (r["flags"], r["lead_note"], r["match_note"] if ("TIE" in r["match_note"] or "please confirm" in r["match_note"]) else "", r["reason"] if "check status" in r["reason"] else "") if x) for r in flag]
     (ROOT / "states/STAGE0_SUMMARY.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L[:14]))
 
