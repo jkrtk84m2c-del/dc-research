@@ -1,0 +1,205 @@
+site_id,swis,site_name,lmop_id,lmop_name,epa_facility_id,method,shared_name_tokens,distance_km,lmop_status,operator,owner,ownership,waste_in_place_tons,wip_year,gccs_in_place
+6,01-AA-0008,Tri Cities Recycling & Disposal Fac,137,Tri-Cities Landfill,1007836,name + location,cities tri,0.06,Closed,WM,WM,Private,13899918,2012,Yes
+7,01-AA-0009,Altamont Landfill & Resource Recovery,39,Altamont Landfill & Resource Recovery Facility,1007699,name + location,altamont recovery resource,0.62,Open,WM,WM,Private,68280716,2022,Yes
+8,01-AA-0010,Vasco Road Sanitary Landfill,309,Vasco Road SLF,1007040,name + location,road vasco,0.00,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,29202727,2022,Yes
+75,03-AA-0001,Amador Co SLF/Buena Vista Class II LF,41,Amador County SLF,,name + location,amador slf,0.00,Closed,Amador Disposal Service Inc,"Amador County, CA",Public,1013553,,Yes
+108,04-AA-0002,Neal Road Recycling and Waste Facility,220,Neal Road Recycling and Waste Facility,1004052,name + location,neal road,0.00,Open,"Butte County, CA","Butte County, CA",Public,7388518,2022,Yes
+153,05-AA-0014,Red Hill Sanitary Landfill,257,Red Hill SLF,,name + location,hill red,0.00,Closed,"Calaveras County, CA","Calaveras County, CA",Public,,,No
+157,05-AA-0023,Rock Creek Landfill,262,Rock Creek LF,,name + location,creek rock,0.00,Open,"Calaveras County, CA","Calaveras County, CA",Public,470515,2004,No
+193,06-AA-0001,Evans Road Landfill,148,Evans Road LF,,name + location,evans road,0.53,Closed,"Colusa County, CA","Colusa County, CA",Public,200000,,No
+194,06-AA-0002,Stonyford Disposal Site,285,Stonyford Disposal Site,,name + location,stonyford,0.00,Open,"Colusa County, CA","Colusa County, CA",Public,10000,2004,No
+216,07-AA-0001,West Contra Costa Landfill,320,West Contra Costa SLF,1005195,name + location,contra costa west,0.47,Closed,"Republic Services, Inc.","Republic Services, Inc.",Private,14950000,2006,Yes
+217,07-AA-0002,Acme Landfill,36,Acme LF,,name + location,acme,1.01,Closed,Acme Fill Corporation,Acme Fill Corporation,Private,10800000,2002,Yes
+228,07-AA-0032,Keller Canyon Landfill,184,Keller Canyon LF,1004011,name + location,canyon keller,0.79,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,24405474,2022,Yes
+298,08-AA-0006,Crescent City Landfill,130,Crescent City SLF,,name + location,crescent,1.07,Closed,Del Norte Solid Waste Management Authority,County of Del Norte,Public,482866,2006,No
+347,10-AA-0004,City Of Clovis Landfill,107,City of Clovis LF,1011669,name + location,clovis,0.00,Open,"City of Clovis, CA","City of Clovis, CA",Public,2127221,2022,Yes
+349,10-AA-0006,Coalinga Disposal Site,121,Coalinga Disposal Site,,name + location,coalinga,0.00,Closed,"Fresno County, CA",Chevron USA,Private,580350,,No
+352,10-AA-0009,American Avenue Disposal Site,42,American Avenue Landfill,1004417,name + location,american avenue,1.38,Open,"Fresno County, CA","Fresno County, CA",Public,17077591,2022,Yes
+355,10-AA-0013,"Orange Avenue Disposal Service, Inc",233,Orange Avenue Disposal Inc.,,name + location,avenue orange,0.18,Closed,,Caglia Environmental,Private,1000000,2004,Yes
+458,11-AA-0001,Glenn County Landfill,160,Glenn County LF Site,,name + location,glenn,0.21,Closed,"Glenn County, CA","Glenn County, CA",Public,540000,,No
+494,12-AA-0005,Cummings Road Landfill,106,Cummings Road Landfill,1007736,name + location,cummings road,0.21,Closed,City Garbage Company,"Humboldt Waste Management Authority, CA",Public,1843516,2000,Yes
+590,13-AA-0001,Imperial Solid Waste Site,325,Imperial Waste Site,,name + location,imperial,0.00,Closed,"Imperial County, CA","Imperial County, CA",Public,171000,,No
+591,13-AA-0004,Calexico Solid Waste Site,89,Calexico Solid Waste Disposal Site,,name + location,calexico,0.00,Open,"Imperial County, CA",Imperial Irrigation District,Public,500000,2004,No
+592,13-AA-0005,Ocotillo Solid Waste Site,230,Ocotillo Cut & Fill,,name + location,ocotillo,4.51,Closed,"Imperial County, CA",United States Bureau of Land Management,Public,25000,2004,No
+595,13-AA-0008,Brawley Solid Waste Site,81,Brawley Disposal Site,,name + location,brawley,1.70,Closed,"Imperial County, CA","Imperial County, CA",Public,400000,2004,No
+596,13-AA-0009,Niland Solid Waste Site,226,Niland Cut & Fill Site,,name + location,niland,0.00,Open,"Imperial County, CA","Imperial County, CA",Public,50000,2004,No
+597,13-AA-0010,Hot Spa Solid Waste Site,177,Hot Spa Cut & Fill Site,,name + location,hot spa,0.00,Open,"Imperial County, CA","Imperial County, CA",Public,50000,2004,No
+598,13-AA-0011,Salton City Solid Waste Site,266,Salton City Solid Waste Site,,name + location,salton,0.00,Open,BURRTEC,BURRTEC,Private,50000,2004,No
+603,13-AA-0019,Imperial Landfill,179,Allied Imperial Landfill,1006197,name + location,imperial,0.25,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,5252478,2022,Yes
+646,14-AA-0003,Lone Pine Landfill,200,Lone Pine Disposal Site,,name + location,lone pine,0.00,Open,Inyo County Integrated Waste Management,Los Angeles Department of Water & Power (LADWP),Public,100000,2004,No
+647,14-AA-0004,Independence Landfill,180,Independence Disposal Site,,name + location,independence,0.00,Open,Inyo County Integrated Waste Management,Los Angeles Department of Water & Power (LADWP),Public,100000,2004,No
+648,14-AA-0005,Bishop Sunland Solid Waste Site,71,Bishop Sunland,,name + location,bishop sunland,0.00,Open,Inyo County Integrated Waste Management,Los Angeles Department of Water & Power (LADWP),Public,250000,2004,No
+649,14-AA-0006,Shoshone Landfill,277,Shoshone Disposal Site,,name + location,shoshone,0.00,Open,Inyo County Integrated Waste Management,United States Bureau of Land Management,Public,15708,,No
+650,14-AA-0007,Tecopa Landfill,291,Tecopa Disposal Site,,name + location,tecopa,0.00,Open,Inyo County Integrated Waste Management,,Public,48707,,No
+693,15-AA-0044,Bakersfield Sanitary Landfill,11260,Bakersfield City Landfill,1007654,name + location,bakersfield,0.00,Closed,"City of Bakersfield, CA","City of Bakersfield, CA",Public,,,Yes
+694,15-AA-0045,Boron Sanitary Landfill,76,Boron SLF,,name + location,boron,0.00,Open,"Kern County, CA","Kern County, CA",Public,458500,2009,No
+698,15-AA-0050,Arvin Sanitary Landfill,50,Arvin SLF,1002689,name + location,arvin,0.43,Closed,"Kern County, CA","Kern County, CA",Public,4171392,,Yes
+699,15-AA-0051,Glennville Landfill,161,Glennville LF,,name + location,glennville,0.00,Closed,"Kern County, CA",United States Forest Service,Public,50000,,No
+703,15-AA-0055,Kern Valley Sanitary Landfill,187,Kern Valley LF,,name + location,kern valley,4.99,Closed,"Kern County, CA",United States Bureau of Land Management,Public,276507,,No
+705,15-AA-0057,Shafter-Wasco Recycling & Sanitary LF,275,Shafter-Wasco SLF,1006149,name + location,shafter wasco,0.00,Open,"Kern County, CA","Kern County, CA",Public,3164654,2009,Yes
+706,15-AA-0058,Mojave-Rosamond Sanitary Landfill,215,Mojave-Rosamond SLF,,name + location,mojave rosamond,0.00,Open,"Kern County, CA","Kern County, CA",Public,979470,2009,No
+707,15-AA-0059,Ridgecrest Recycling & Sanitary Landfill,260,Ridgecrest-Inyokern SLF,1002897,name + location,ridgecrest,0.00,Open,"Kern County, CA","Kern County, CA",Public,3013520,2008,Yes
+709,15-AA-0061,Taft Recycling & Sanitary Landfill,288,Taft SLF,,name + location,taft,0.00,Open,"Kern County, CA","Kern County, CA",Public,1627135,2009,No
+710,15-AA-0062,Tehachapi Sanitary Landfill,292,Tehachapi SLF,,name + location,tehachapi,0.00,Open,"Kern County, CA","Kern County, CA",Public,1649600,2008,Yes
+714,15-AA-0067,North Belridge Landfill,228,North Belridge Solid Waste Disposal Site,,name + location,belridge north,0.00,Closed,Aera Energy LLC,Aera Energy LLC,Private,39761,,No
+723,15-AA-0150,"Main Base Sanitary Landfill, Edwards AFB",145,Edwards Air Force Base-Main Base LF,,name + location,base edwards main,0.00,Open,United States Air Force,United States Air Force,Public,300000,2004,No
+742,15-AA-0273,Bakersfield Metropolitan (Bena) SLF,58,Bakersfield Metropolitan SLF (BENA),1002896,name + location,bakersfield metropolitan slf,0.13,Open,"Kern County, CA","Kern County, CA",Public,12413341,2022,Yes
+758,15-AA-0308,Lost Hills Environmental Waste Facility,202,Lost Hills SLF,,name + location,hills lost,1.04,Closed,"Kern County, CA","Kern County, CA",Public,82140,2009,No
+898,16-AA-0004,Avenal Regional Landfill,52,Avenal Regional Landfill,1003328,name + location,avenal,0.00,Open,"Waste Connections, Inc.","City of Avenal, CA",Public,5138236,2022,Yes
+902,16-AA-0009,Hanford Sanitary Landfill,165,Hanford SLF,1011716,name + location,hanford,0.00,Closed,Kings Waste and Recycling Authority,Kings Waste and Recycling Authority,Public,2250385,1997,Yes
+930,17-AA-0001,Eastlake Sanitary Landfill,143,Eastlake SLF,1011676,name + location,eastlake,0.10,Open,"Lake County, CA","Lake County, CA",Public,2628989,2022,Yes
+957,18-AA-0004,Madeline Disposal Facility,205,Madeline Disposal Facility,,name + location,madeline,0.11,Closed,"Lassen Regional Solid Waste Management Authority, CA",United States Bureau of Land Management,Public,10000,,No
+958,18-AA-0005,Ravendale Disposal,254,Ravendale Disposal,,name + location,ravendale,0.00,Closed,"Lassen Regional Solid Waste Management Authority, CA","Lassen Regional Solid Waste Management Authority, CA",Public,11616,,No
+962,18-AA-0009,Bass Hill Landfill,194,Bass Hill LF,,name + location,bass hill,0.00,Open,"Lassen Regional Solid Waste Management Authority, CA","Lassen Regional Solid Waste Management Authority, CA",Public,351480,2011,No
+963,18-AA-0010,Westwood Landfill,323,Westwood Disposal Facility,,name + location,westwood,0.00,Open,"Lassen Regional Solid Waste Management Authority, CA","W.M. Beaty & Associates, Inc.",Private,50000,2004,No
+964,18-AA-0011,Herlong Disposal Facility (Landfill),169,Herlong Disposal Facility,,name + location,herlong,0.00,Closed,"Lassen Regional Solid Waste Management Authority, CA",United States Bureau of Land Management,Public,50000,,No
+966,18-AA-0013,Sierra Army Depot,278,Sierra Army Depot,1013147,name + location,army depot sierra,0.00,Open,United States Army,United States Army,Public,153892,2022,No
+1000,19-AA-0012,Scholl Canyon Landfill,274,Scholl Canyon SLF,1003198,name + location,canyon scholl,0.63,Open,"Sanitation Districts of Los Angeles County, CA","City of Glendale, CA",Public,35238684,2022,Yes
+1003,19-AA-0015,Spadra Sanitary Landfill #2,354,Spadra LF,1003395,name + location,spadra,0.28,Closed,"Sanitation Districts of Los Angeles County, CA","Sanitation Districts of Los Angeles County, CA",Public,17268344,2000,Yes
+1025,19-AA-0040,Burbank Landfill Site No. 3,84,Burbank LF Site No. 3,1007600,name + location,burbank no,0.00,Open,"City of Burbank, CA","City of Burbank, CA",Public,2000000,,Yes
+1035,19-AA-0050,Lancaster Landfill and Recycling Center,314,Lancaster Landfill,1007841,name + location,lancaster,0.00,Open,WM,WM,Private,8783782,2022,Yes
+1038,19-AA-0053,Puente Hills Landfill,352,Puente Hills LF,1003199,name + location,hills puente,0.00,Closed,"Sanitation Districts of Los Angeles County, CA","Sanitation Districts of Los Angeles County, CA",Public,142250454,2013,Yes
+1041,19-AA-0056,Calabasas Landfill,87,Calabasas SLF,1003599,name + location,calabasas,1.01,Open,"Sanitation Districts of Los Angeles County, CA","Sanitation Districts of Los Angeles County, CA",Public,28906913,2022,Yes
+1046,19-AA-0061,Pebbly Beach (Avalon) Disposal Site,21148,Pebbly Beach Disposal Site,,name + location,beach pebbly,0.34,Open,Avalon Environmental Services,"City of Avalon, CA",Public,,,Unknown
+1047,19-AA-0062,Two Harbors Landfill Site,301,Two Harbors LF Site,,name + location,harbors two,0.00,Closed,Catalina Cove & Camp Agency,Santa Catalina Island Conservancy,Private,25000,,No
+1048,19-AA-0063,San Clemente Island Landfill,21149,San Clemente Island Landfill,,name + location,clemente island san,0.22,Open,United States Navy,United States Navy,Public,,,Unknown
+1130,19-AA-0820,Lopez Canyon Sanitary Landfill,201,Lopez Canyon SLF,1006107,name + location,canyon lopez,0.38,Closed,"City of Los Angeles, Bureau of Sanitation, CA","City of Los Angeles, Bureau of Sanitation, CA",Public,19103290,1996,Yes
+1364,19-AA-5624,Antelope Valley Public Landfill,47,Antelope Valley Recycling and Disposal Facility,1007710,name + location,antelope valley,0.30,Open,WM,WM,Private,12645970,2022,Yes
+1395,19-AF-0001,BKK Sanitary Landfill,72,BKK Landfill-Phases I & II,1011449,name + location (generic or differing name words) - please confirm,bkk,0.78,Closed,BKK Corporation,BKK Corporation,Private,49245368,1996,Yes
+1399,19-AH-0001,Savage Canyon Landfill,116,Savage Canyon LF,1005782,name + location,canyon savage,0.00,Open,"City of Whittier, CA","City of Whittier, CA",Public,4124182,2022,Yes
+1497,19-AR-0008,Bradley Landfill West And West Extension,78,Bradley Landfill,1007951,name + location (generic or differing name words) - please confirm,bradley west,0.49,Closed,WM,WM,Private,61302299,2007,Yes
+1701,20-AA-0002,Fairmead Solid Waste Disposal Site,150,Fairmead Solid Waste Disposal Site,1003202,name + location,fairmead,0.00,Open,Redrock Environmental Group,"Madera County, CA",Public,5473770,2022,Yes
+1727,21-AA-0001,Redwood Landfill,258,Redwood SLF,1007668,name + location,redwood,0.95,Open,WM,WM,Private,17011540,2022,Yes
+1728,21-AA-0002,West Marin Sanitary Landfill,321,"West Marin Sanitary Landfill, Inc.",,name + location,marin west,4.25,Closed,"West Marin Sanitary Landfill, Inc.","West Marin Sanitary Landfill, Inc.",Private,135488,,No
+1761,22-AA-0001,Mariposa County Sanitary Landfill,206,Mariposa County SLF,,name + location,mariposa,0.00,Open,,"Mariposa County, CA",Public,720000,,No
+1800,23-AA-0018,South Coast Solid Waste Site,282,South Coast Refuse Disposal,,name + location,coast south,0.08,Closed,Mendocino County Division of Solid Waste,Mendocino County Division of Solid Waste,Public,54600,,No
+1801,23-AA-0019,Ukiah Solid Waste Disposal Site,115,City of Ukiah Solid Waste Disposal Site,1004828,name + location,ukiah,0.00,Closed,"City of Ukiah, CA","City of Ukiah, CA",Public,2200000,1998,No
+1863,24-AA-0001,Highway 59 Landfill,172,Highway 59 Landfill,1006216,name + location,59 highway,1.10,Open,"Merced County Regional Waste Authority, CA","Merced County Regional Waste Authority, CA",Public,8636612,2022,Yes
+1864,24-AA-0002,Billy Wright Disposal Site,70,Billy Wright Landfill,1006218,name + location,billy wright,0.15,Open,"Merced County Regional Waste Authority, CA","Merced County Regional Waste Authority, CA",Public,2841484,2022,No
+1908,25-AA-0001,Alturas Sanitary Landfill,40,Alturas SLF,,name + location,alturas,0.00,Open,"Modoc County, CA","Modoc County, CA",Public,33872,,No
+1939,26-AA-0001,Walker Landfill,313,Walker SLF,,name + location,walker,0.00,Open,"Mono County, CA",United States Bureau of Land Management,Public,50000,2004,No
+1941,26-AA-0003,Pumice Valley Landfill,252,Pumice Valley SLF,,name + location,pumice valley,0.00,Open,"Mono County, CA",,Public,55800,,No
+1942,26-AA-0004,Benton Crossing Landfill,64,Benton Crossing SLF,,name + location,benton crossing,0.00,Closed,"Mono County, CA",Los Angeles Department of Water & Power (LADWP),Public,246000,,No
+1969,27-AA-0003,Lewis Road Sanitary Landfill,199,Lewis Road SLF,,name + location,lewis road,0.00,Closed,"Monterey County, CA","Monterey County, CA",Public,443400,2002,Yes
+1971,27-AA-0005,Johnson Canyon Sanitary Landfill,182,Johnson Canyon SLF,1007128,name + location,canyon johnson,0.00,Open,"Salinas Valley Solid Waste Authority, CA","Salinas Valley Solid Waste Authority, CA",Public,4025090,2022,Yes
+1972,27-AA-0006,Jolon Road Sanitary Landfill,183,Jolon Road SLF,,name + location,jolon road,1.56,Closed,"Monterey County, CA",Carmel Marina Corp,Private,169200,,No
+1973,27-AA-0007,Crazy Horse Sanitary Landfill,129,Crazy Horse Landfill,1004419,name + location,crazy horse,0.98,Closed,"Salinas Valley Solid Waste Authority, CA","Salinas Valley Solid Waste Authority, CA",Public,1642549,2002,Yes
+1976,27-AA-0010,Monterey Peninsula Landfill,217,Monterey Peninsula SLF,1004550,name + location,monterey peninsula,0.57,Open,"Monterey Regional Waste Management District, CA","Monterey Regional Waste Management District, CA",Public,14154230,2022,Yes
+2014,28-AA-0001,American Canyon Sanitary Landfill,44,American Canyon SLF,1004465,name + location,american canyon,0.00,Closed,Napa-Vallejo Waste Management Authority,Napa-Vallejo Waste Management Authority,Public,4830026,1995,Yes
+2015,28-AA-0002,Clover Flat Resource Recovery Park,11160,Clover Flat Landfill,1013696,name + location,clover flat,0.09,Open,,Clover Flat Resource Recovery Park,Private,1833520,2022,Yes
+2016,28-AA-0003,Berryessa Garbage Service Disposal Site,66,Berryessa Garbage Service Disposal Site,,name + location,berryessa garbage service,0.00,Closed,Gomez Boys,Gomez Boys,Private,50000,,No
+2083,30-AB-0017,Coyote Canyon Sanitary Landfill,128,Coyote Canyon SLF,1002104,name + location,canyon coyote,1.91,Closed,,"County of Orange - OC Waste & Recycling, CA",Public,38999999,1990,Yes
+2084,30-AB-0018,Santiago Canyon Sanitary Landfill,273,Santiago Canyon SLF,1002318,name + location,canyon santiago,0.00,Closed,"County of Orange - OC Waste & Recycling, CA","County of Orange - OC Waste & Recycling, CA",Public,13512884,1996,Yes
+2085,30-AB-0019,Prima Deshecha Landfill,251,Prima Deshecha SLF,1002106,name + location,deshecha prima,0.00,Open,"County of Orange - OC Waste & Recycling, CA","County of Orange - OC Waste & Recycling, CA",Public,24966789,2022,Yes
+2093,30-AB-0035,Olinda Alpha Landfill,232,Olinda Alpha SLF,1002320,name + location,alpha olinda,0.24,Open,"County of Orange - OC Waste & Recycling, CA","County of Orange - OC Waste & Recycling, CA",Public,92800120,2022,Yes
+2103,30-AB-0360,Frank R. Bowerman Landfill,62,Frank R. Bowerman SLF,1002107,name + location,bowerman frank,0.63,Open,"County of Orange - OC Waste & Recycling, CA","County of Orange - OC Waste & Recycling, CA",Public,64319453,2022,Yes
+2273,31-AA-0210,Western Regional Landfill,247,Western Regional SLF,1006501,name + location,western,0.00,Open,"Western Placer Waste Management Authority, CA","Western Placer Waste Management Authority, CA",Public,9015211,2022,Yes
+2322,32-AA-0008,Gopher Hill Sanitary Landfill,163,Gopher Hill SLF,,name + location,gopher hill,0.91,Closed,"Plumas County, CA",Plumas National Forest Quincy Road,Public,283500,,No
+2323,32-AA-0009,Chester Sanitary Landfill,101,Chester SLF,,name + location,chester,0.00,Open,"Plumas County, CA","Plumas County, CA",Public,50000,2004,No
+2367,33-AA-0006,Badlands Sanitary Landfill,55,Badlands SLF,1000046,name + location,badlands,0.00,Open,"Riverside County, CA","Riverside County, CA",Public,17918231,2022,Yes
+2368,33-AA-0007,Lamb Canyon Sanitary Landfill,191,Lamb Canyon Sanitary Landfill,1002134,name + location,canyon lamb,0.00,Open,"Riverside County, CA","Riverside County, CA",Public,13842713,2022,Yes
+2369,33-AA-0008,Double Butte Disposal Site,136,Double Butte Disposal Site,1000367,name + location,butte double,0.23,Closed,"Riverside County, CA","Riverside County, CA",Public,2100000,,Yes
+2370,33-AA-0009,Mead Valley Disposal Site,210,Mead Valley Disposal Site,1000366,name + location,mead valley,0.33,Closed,"Riverside County, CA","Riverside County, CA",Public,2312837,,Yes
+2372,33-AA-0011,Edom Hill Sanitary Landfill,144,Edom Hill Disposal Site,1000368,name + location,edom hill,0.22,Closed,"Riverside County, CA","Riverside County, CA",Public,7323778,2004,Yes
+2373,33-AA-0012,Coachella Valley Disposal Site,120,Coachella Valley Disposal Site,1005654,name + location,coachella valley,0.19,Closed,"Riverside County, CA","Riverside County, CA",Public,3237845,1997,Yes
+2374,33-AA-0013,Anza Sanitary Landfill,48,Anza Disposal Site,,name + location,anza,4.04,Closed,"Riverside County, CA","Riverside County, CA",Public,381600,,No
+2376,33-AA-0015,Oasis Sanitary Landfill,229,Oasis Disposal Site,,name + location,oasis,0.04,Open,"Riverside County, CA","Riverside County, CA",Public,100000,2004,No
+2377,33-AA-0016,Desert Center Sanitary Landfill,139,Desert Center LF,,name + location,desert,0.00,Open,"Riverside County, CA","Riverside County, CA",Public,23000,,Yes
+2378,33-AA-0017,Blythe Sanitary Landfill,74,Blythe Disposal Site,,name + location,blythe,0.00,Open,"Riverside County, CA","Riverside County, CA",Public,732963,2015,Yes
+2396,33-AA-0071,Mecca II Sanitary Landfill,211,Mecca LF II,,name + location,mecca,0.00,Open,"Riverside County, CA","Riverside County, CA",Public,72000,,No
+2402,33-AA-0217,El Sobrante Landfill,147,El Sobrante SLF,1007693,name + location,el sobrante,0.00,Open,WM,WM,Private,61536484,2022,Yes
+2507,34-AA-0001,Sacramento County Landfill (Kiefer),265,Kiefer LF,1004037,name + location,sacramento,1.17,Open,"Sacramento County, CA","Sacramento County, CA",Public,34481556,2022,Yes
+2513,34-AA-0007,Dixon Pit Landfill,135,Dixon Pit LF,,name + location,dixon pit,1.86,Closed,"West Coast Building - Wrecking, Inc.","West Coast Building - Wrecking, Inc.",Private,214800,,Yes
+2524,34-AA-0020,L and D Landfill,189,L & D Landfill Company,,location only (<0.5 km) - please confirm,,0.00,Open,L & D Landfill Company,Fruitridge Road Land Company,Private,1453000,2002,Yes
+2583,35-AA-0001,John Smith Road Landfill,181,John Smith Road Class III Landfill,1002886,name + location,john road smith,0.08,Open,"Waste Connections, Inc.","San Benito County Public Works, CA",Public,666000,2002,Yes
+2637,36-AA-0017,California Street Landfill,90,California Street LF,1010207,name + location,california street,0.00,Open,"City of Redlands, CA","City of Redlands, CA",Public,3101393,2022,Yes
+2646,36-AA-0039,Newberry Springs Disposal Site,224,Newberry Springs Disposal Site,,name + location,newberry springs,2.52,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,13751,,No
+2648,36-AA-0041,Trona-Argus Refuse Disposal Site,295,Trona-Argus Refuse Disposal Site,,name + location,argus trona,1.12,Closed,,"San Bernardino County, CA",Public,445500,,No
+2651,36-AA-0044,Phelan Refuse Disposal Site,244,Phelan Refuse Disposal Site,,name + location,phelan,0.47,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,445500,,No
+2652,36-AA-0045,Victorville Sanitary Landfill,311,Victorville Sanitary Landfill,1007607,name + location,victorville,0.00,Open,BURRTEC,"San Bernardino County, CA",Public,13019199,2022,Yes
+2653,36-AA-0046,Barstow Sanitary Landfill,60,Barstow Sanitary Landfill,1004406,name + location,barstow,0.33,Open,"San Bernardino County, CA","San Bernardino County, CA",Public,3092102,2022,Shutdown
+2655,36-AA-0048,Apple Valley Disposal Site,49,Apple Valley Disposal Site,,name + location,apple valley,0.35,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,609750,,No
+2656,36-AA-0049,Baker Refuse Disposal Site,57,Baker Refuse Disposal Site,,name + location,baker,0.21,Closed,Recology,"San Bernardino County, CA",Public,158794,,No
+2657,36-AA-0050,Hesperia Solid Waste Disposal Facility,170,Hesperia Refuse Disposal Site,,name + location,hesperia,0.16,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,639000,,Yes
+2658,36-AA-0051,Colton Sanitary Landfill,124,Colton Sanitary Landfill,1004691,name + location,colton,0.67,Closed,BURRTEC,"San Bernardino County, CA",Public,9271166,2014,Yes
+2659,36-AA-0052,Yucaipa Refuse Disposal Site,10560,Yucaipa Refuse Disposal Site,,name + location,yucaipa,0.50,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,450000,,Yes
+2661,36-AA-0054,Milliken Sanitary Landfill,213,Milliken SLF,1006293,name + location,milliken,0.74,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,13973400,,Yes
+2662,36-AA-0055,Mid-Valley Sanitary Landfill,338,Mid-Valley Sanitary LF,1003918,name + location (generic or differing name words) - please confirm,mid valley,0.23,Open,BURRTEC,"San Bernardino County, CA",Public,27122097,2022,Yes
+2663,36-AA-0056,Big Bear Refuse Disposal Site,68,Big Bear Refuse Disposal Site,,name + location,bear big,4.99,Closed,BURRTEC,"San Bernardino County, CA",Public,540000,,No
+2664,36-AA-0057,Landers Sanitary Landfill,192,Landers Sanitary Landfill,1007424,name + location,landers,1.12,Open,,"San Bernardino County, CA",Public,2867899,2022,No
+2665,36-AA-0058,Morongo Disposal Site,218,Morongo Disposal Site,,name + location,morongo,0.09,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,43194,,No
+2667,36-AA-0060,Twentynine Palms Disposal Site,299,Twentynine Palms Disposal Site,,name + location,palms twentynine,0.16,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,553500,,No
+2668,36-AA-0061,Lenwood-Hinkley Refuse Disposal Site,198,Lenwood-Hinkley Refuse Disposal Site,,name + location,hinkley lenwood,1.13,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,405000,,No
+2669,36-AA-0062,Lucerne Valley Disposal Site,204,Lucerne Valley Disposal Site,,name + location,lucerne valley,0.00,Closed,"San Bernardino County, CA","San Bernardino County, CA",Public,60000,,No
+2674,36-AA-0068,Fort Irwin Sanitary Landfill,259,Fort Irwin Sanitary Landfill,,name + location,fort irwin,0.00,Open,United States Army,United States Army,Public,7577621,,No
+2685,36-AA-0084,Goldstone-Echo Class III Closed Landfill,162,Goldstone Deep Space Comm Complex,,name + location,echo goldstone,0.00,Closed,California Institute of Technology's Jet Propulsion Laboratory,,Public,25000,,No
+2688,36-AA-0087,San Timoteo Sanitary Landfill,270,San Timoteo Solid Waste Disposal Site,1004692,name + location,san timoteo,0.18,Open,"San Bernardino County, CA","San Bernardino County, CA",Public,7407795,2022,Yes
+2858,37-AA-0005,Ramona Landfill,253,Ramona Avenue Landfill,1004243,name + location,ramona,0.18,Closed,"Republic Services, Inc.","Republic Services, Inc.",Private,947800,2002,Yes
+2859,37-AA-0006,Borrego Landfill,77,Borrego Landfill,,name + location,borrego,0.15,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,107389,,No
+2861,37-AA-0008,San Marcos Landfill,268,San Marcos LF,1006215,name + location,marcos san,3.20,Closed,"County of San Diego, CA","County of San Diego, CA",Public,12902208,1997,Yes
+2863,37-AA-0010,Otay Landfill,236,Otay LF,1008030,name + location,otay,0.07,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,45777214,2022,Yes
+2868,37-AA-0020,West Miramar Sanitary Landfill,20794,North Miramar SLF,1007558,name + location (generic or differing name words) - please confirm,miramar,0.00,Closed,,"City of San Diego, CA",Public,6901184,1983,Yes
+2871,37-AA-0023,Sycamore Landfill,287,Sycamore SLF,1003680,name + location,sycamore,1.42,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,34499568,2022,Yes
+2900,37-AA-0902,San Onofre Landfill,269,San Onofre LF,,name + location,onofre san,0.00,Open,United States Marine Corps,United States Marine Corps,Public,238200,,No
+2901,37-AA-0903,Las Pulgas Landfill,193,Las Pulgas LF,1002224,name + location,las pulgas,0.00,Open,United States Marine Corps,United States Marine Corps,Public,2174965,2022,Yes
+3095,39-AA-0002,French Camp Landfill,157,French Camp Landfill,,name + location,camp french,0.46,Closed,"Republic Services, Inc.","Republic Services, Inc.",Private,400000,,No
+3097,39-AA-0004,Foothill Sanitary Landfill,153,"Foothill Sanitary Landfill, Inc.",1007198,name + location,foothill,0.68,Open,"Foothill Sanitary Landfill, Inc.","San Joaquin County, CA",Public,6179823,2020,Yes
+3106,39-AA-0015,"Forward Landfill, Inc.",11120,Forward Landfill,1004010,name + location,forward,0.44,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,31325862,2022,Yes
+3113,39-AA-0022,North County Landfill & Recycling Center,227,North County SLF,1007197,name + location (generic or differing name words) - please confirm,north,0.00,Open,"San Joaquin County, CA","San Joaquin County, CA",Public,4366706,2020,Yes
+3168,40-AA-0001,City Of Paso Robles Landfill,110,City of Paso Robles LF,,name + location,paso robles,0.02,Open,"Pacific Waste Services, Inc.","City of Paso Robles, CA",Public,1412595,2017,Yes
+3169,40-AA-0002,Camp Roberts Landfill,92,Camp Roberts Solid Waste Disposal Site,,name + location,camp roberts,0.00,Open,California National Guard,California National Guard,Public,865443,,No
+3171,40-AA-0004,"Cold Canyon Landfill, Inc.",122,Cold Canyon LF Solid Waste Disposal Site,1006322,name + location,canyon cold,0.00,Open,"Waste Connections, Inc.",Corral de Piedra Land Company,Private,7077576,2022,Yes
+3174,40-AA-0008,Chicago Grade Landfill,103,Chicago Grade LF,1013905,name + location,chicago grade,0.00,Open,"Chicago Grade Landfill, Inc.","Chicago Grade Landfill, Inc.",Private,2318410,2022,Yes
+3223,41-AA-0002,Corinda Los Trancos Landfill ( Ox Mtn),238,Ox Mountain SLF,1007112,name + location,corinda los trancos,0.21,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,38155932,2022,Yes
+3228,41-AA-0008,Hillside Class III Disposal Site,173,Hillside Solid Waste Disposal Site,,name + location,hillside iii,0.00,Closed,"Cypress-Amloc Land Company, Inc.","Cypress-Amloc Land Company, Inc.",Private,930000,2002,Yes
+3278,42-AA-0010,New Cuyama Sanitary Landfill,222,New Cuyama SLF,,name + location,cuyama new,2.54,Closed,"Santa Barbara County, CA","Santa Barbara County, CA",Public,50000,,No
+3280,42-AA-0012,Vandenberg AFB Landfill,308,Vandenberg Air Force Base LF,,name + location,vandenberg,0.00,Open,United States Air Force,United States Air Force,Public,896374,2009,No
+3283,42-AA-0015,Tajiguas  Sanitary Landfill and Resource Recovery Center,289,Tajiguas SLF,1002634,name + location,resource tajiguas,0.55,Open,"Santa Barbara County, CA","Santa Barbara County, CA",Public,11784454,2022,Yes
+3284,42-AA-0016,Santa Maria Regional Landfill,113,Santa Maria Regional Landfill,1004882,name + location,maria santa,0.30,Open,"City of Santa Maria, CA","City of Santa Maria, CA",Public,6391052,2022,Yes
+3285,42-AA-0017,City Of Lompoc Sanitary Landfill,108,City of Lompoc SLF,1004868,name + location,lompoc,4.77,Open,"City of Lompoc, CA","City of Lompoc, CA",Public,2451787,2022,Yes
+3372,43-AA-0004,Recology Pacheco Pass,239,Recology Pacheco Pass LF,1005041,name + location,pacheco pass recology,0.00,Closed,Recology,Recology,Private,1316000,2004,Yes
+3375,43-AA-0007,City Of Sunnyvale Landfill,114,Sunnyvale LF,1003386,name + location,sunnyvale,1.16,Closed,"City of Sunnyvale, CA","City of Sunnyvale, CA",Public,2300000,,Yes
+3385,43-AM-0001,City of Palo Alto Refuse Disposal Site,332,Palo Alto LF,1005865,name + location,alto palo,0.22,Closed,"City of Palo Alto, CA","City of Palo Alto, CA",Public,4738964,2011,Yes
+3388,43-AN-0003,Newby Island Sanitary Landfill,225,"Newby Island SLF Phases I, II, & III",1006179,name + location,island newby,0.00,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,35860073,2022,Yes
+3392,43-AN-0007,Zanker Road Resource Recovery Operation,331,Zanker Road (Nine Par) SLF,,name + location,road zanker,0.00,Open,Green Waste Recovery,Green Waste Recovery,Private,1000000,2004,No
+3393,43-AN-0008,Kirby Canyon Recycl.& Disp. Facility,188,Kirby Canyon Recycling & Disposal Facility,1007817,name + location,canyon kirby,0.00,Open,WM,WM,Private,12993080,2022,Yes
+3399,43-AN-0015,Guadalupe Sanitary Landfill,164,Guadalupe Rubbish Disposal Facility,1007837,name + location,guadalupe,0.46,Open,WM,WM,Private,11177649,2022,Yes
+3404,43-AO-0001,All Purpose Landfill,349,All Purpose Landfill,1004335,name + location,all purpose,0.00,Closed,"City of Santa Clara, CA","City of Santa Clara, CA",Public,5158633,1993,Yes
+3417,44-AA-0001,City of Santa Cruz Resource Recovery Fac,271,City of Santa Cruz SLF,1000339,name + location,cruz santa,0.00,Open,"City of Santa Cruz, CA","City of Santa Cruz, CA",Public,3024722,2009,Yes
+3418,44-AA-0002,City Of Watsonville Landfill,315,City of Watsonville Landfill,1004364,name + location,watsonville,0.00,Closed,"City of Watsonville, CA","City of Watsonville, CA",Public,1454016,2020,Yes
+3419,44-AA-0003,Ben Lomond Solid Waste Disposal Site,63,Ben Lomond Solid Waste Disposal Site,,name + location,ben lomond,0.00,Closed,"Santa Cruz County, CA","Santa Cruz County, CA",Public,1200000,1995,Yes
+3420,44-AA-0004,Buena Vista Drive Sanitary Landfill,83,Buena Vista Drive SLF,1006221,name + location,buena drive vista,0.00,Open,"Santa Cruz County, CA","Santa Cruz County, CA",Public,4474820,2022,Yes
+3463,45-AA-0043,West Central Landfill,319,West Central LF,1001819,name + location (generic or differing name words) - please confirm,central west,0.00,Open,"City of Redding, CA","Shasta County, CA",Public,5475597,2022,Yes
+3465,45-AA-0058,Twin Bridges Landfill,300,Twin Bridges LF,,name + location,bridges twin,0.95,Closed,Simpson Paper Company,,Private,114600,2002,No
+3490,46-AA-0001,Loyalton Landfill,203,Loyalton LF,,name + location,loyalton,0.00,Closed,"Sierra County, CA","Sierra County, CA",Public,56400,,No
+3512,47-AA-0001,McCloud Community Services District LF,207,McCloud Community Services District LF,,name + location,community mccloud,0.89,Closed,McCloud Community Services District,McCloud Community Services District,Public,50000,,No
+3513,47-AA-0002,Yreka Solid Waste Landfill,328,Yreka Solid Waste LF,,name + location,yreka,0.00,Closed,"Siskiyou County, CA","Siskiyou County, CA",Public,200000,2004,No
+3530,47-AA-0019,Weed Solid Waste Disposal Site,318,Weed Solid Waste Disposal Site,,name + location,weed,0.36,Closed,City of Weed Public Works,"Catellis Corp; Santa Fe Pac. Prop, Inc.",Private,25000,,No
+3532,47-AA-0026,Happy Camp Solid Waste Disposal Site,166,Happy Camp Solid Waste Disposal site,,name + location,camp happy,0.00,Closed,"Siskiyou County, CA",Landfill Owner of Happy Camp Solid Waste Disposal site,Private,10000,,No
+3537,47-AA-0031,Lava Beds Nat`l Monument Disp Site,195,Lava Beds Disposal Site,,name + location,beds lava,0.00,Closed,United States Department of the Interior - National Park Service,United States Department of the Interior - National Park Service,Public,10000,,No
+3582,48-AA-0002,Recology Hay Road,54,Recology Hay Road LF,1005042,name + location,hay recology road,0.59,Open,Recology,Recology,Private,9207695,2022,Yes
+3583,48-AA-0004,Rio Vista Sanitary Landfill,261,Rio Vista SLF,,name + location,rio vista,0.00,Closed,Rio Vista Sanitation Service,State Reclamation Board,Public,100000,,No
+3591,48-AA-0075,Potrero Hills Landfill,250,Potrero Hills SLF,1007345,name + location,hills potrero,1.30,Open,"Waste Connections, Inc.","Waste Connections, Inc.",Private,22869490,2022,Yes
+3621,49-AA-0001,Central Disposal Site,1929,Sonoma County Central Disposal Site,1004123,name + location (generic or differing name words) - please confirm,central,0.70,Open,"Republic Services, Inc.","Sonoma County, CA",Public,16633355,2022,Yes
+3622,49-AA-0002,Annapolis Landfill,46,Annapolis LF,,name + location,annapolis,2.61,Closed,"Sonoma County, CA","Sonoma County, CA",Public,45289,,No
+3629,49-AA-0009,Casa Grande Site,94,Casa Grande Site,,name + location,casa grande,0.00,Closed,City of Petaluma Street Department,City of Petaluma Street Department,Public,500000,,No
+3733,50-AA-0001,Fink Road Landfill,151,Fink Road LF,1003814,name + location,fink road,0.00,Open,"Stanislaus County, CA","Stanislaus County, CA",Public,4993370,2022,Yes
+3734,50-AA-0002,Geer Road Landfill,159,Geer Road SLF,1003813,name + location,geer road,0.00,Closed,,"City of Modesto, CA; Stanislaus County, CA",Public,4984513,1990,Yes
+3735,50-AA-0003,Bonzi Sanitation Landfill,75,Bonzi SLF,,name + location,bonzi,0.00,Closed,Rudi Bonzi Inc,Rudi Bonzi Inc,Private,1800000,,Yes
+3778,52-AA-0001,Tehama County/Red Bluff  Landfill,256,Tehama County/Red Bluff Landfill,1005368,name + location,bluff red tehama,0.09,Open,"Waste Connections, Inc.","City of Red Bluff, CA; Tehama County, CA",Public,2012613,2022,Yes
+3814,53-AA-0013,Weaverville Solid Waste Landfill,317,Weaverville LF Disposal Site,,name + location,weaverville,0.00,Closed,"County of Trinity, CA","County of Trinity, CA",Public,147000,,No
+3831,54-AA-0001,Earlimart Disposal Site,141,Earlimart Disposal Site,,name + location,earlimart,0.00,Closed,"Tulare County, CA","Tulare County, CA",Public,782400,,Yes
+3834,54-AA-0004,Teapot Dome Disposal Site,290,Teapot Dome Landfill,1004403,name + location,dome teapot,0.00,Closed,"Tulare County, CA","Tulare County, CA",Public,3868862,2022,Yes
+3838,54-AA-0008,Woodville Disposal Site,324,Woodville Landfill,1004402,name + location,woodville,0.00,Open,"Tulare County, CA","Tulare County, CA",Public,3009792,2022,Yes
+3839,54-AA-0009,Visalia Disposal Site,312,Visalia Landfill,1004548,name + location,visalia,0.00,Open,"Tulare County, CA","Tulare County, CA",Public,7835526,2022,Yes
+3841,54-AA-0011,Kennedy Meadows Disposal Site,186,Kennedy Meadows Disposal Site,,name + location,kennedy meadows,0.00,Closed,"Tulare County, CA",United States Bureau of Land Management,Public,25000,,No
+3893,55-AA-0001,Big Oak Flat Landfill,69,Big Oak Flat LF,,name + location,big flat oak,0.00,Closed,"County of Tuolumne, CA",United States Bureau of Land Management,Public,241200,,No
+3894,55-AA-0002,Tuolumne County Central Sanitary LF,298,Tuolumne County Central SLF,,name + location,central tuolumne,0.08,Closed,"County of Tuolumne, CA","County of Tuolumne, CA",Public,986400,,No
+3952,56-AA-0005,Toland Road Landfill,294,Toland Road SLF,1004743,name + location,road toland,0.00,Open,"Ventura Regional Sanitation District, CA","Ventura Regional Sanitation District, CA",Public,10944451,2022,Yes
+3954,56-AA-0007,Simi Valley Landfill & Recycling Center,279,Simi Valley LF,1007816,name + location,simi valley,0.00,Open,WM,WM,Private,37145906,2022,Yes
+3958,56-AA-0011,Bailard Landfill,56,Oxnard Landfills,1005092,name + location,bailard,0.00,Closed,"Ventura Regional Sanitation District, CA","City of Oxnard, CA; Ventura Regional Sanitation District, CA",Public,9244631,1996,Yes
+4033,57-AA-0001,Yolo County Central Landfill,327,Yolo County Central LF,1011371,name + location,central yolo,1.09,Open,"Yolo County, CA","Yolo County, CA",Public,9130278,2022,Yes
+4036,57-AA-0004,Univ Of Calif Davis Sanitary Landfill,303,University of California at Davis SLF,,name + location,davis,0.19,Closed,University of California at Davis,University of California at Davis,Private,534000,,Yes
+4070,58-AA-0005,Recology Yuba-Sutter Landfill,329,Recology Yuba-Sutter Landfill,1004959,name + location,recology sutter yuba,0.00,Closed,Recology,Recology,Private,2200000,,Yes
+4075,58-AA-0011,Recology Ostrom Road LF Inc.,1976,Recology Ostrom Road LF,1004745,name + location,ostrom recology road,0.17,Open,Recology,Recology,Private,8801706,2022,Yes
+4702,19-AA-2000,Sunshine Canyon City/County Landfill,286,Sunshine Canyon Landfill,1003679,name + location (generic or differing name words) - please confirm,canyon sunshine,1.18,Open,"Republic Services, Inc.","Republic Services, Inc.",Private,72985822,2022,Yes
