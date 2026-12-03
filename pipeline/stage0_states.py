@@ -4,7 +4,8 @@ Inputs (data/states/, see SOURCES.md): EPA LMOP database (all states) plus the s
 retrieved (AZ ADEQ GIS, NV NDEP list, UT DEQ lists, OR DEQ list via HIFLD 2019, WA Ecology 2024 disposal file). ID: LMOP only.
 
 Every record gets exactly one status: ELIGIBLE, UNRESOLVED (short gas/leachate-system or eligibility check) or EXCLUDED
-(with the reason). Customers are flagged and kept in scope. Other channel managers' sites -> "Excluded – not my territory".
+(with the reason). Customers stay in scope; which sites are customers is NOT written to the ledgers (David, 2026-12-03):
+matches go to states/customer_matches_local.csv, which is git-ignored and never pushed. Other channel managers' sites -> "Excluded – not my territory".
 Manual corrections live in config/state_overrides.csv (each with a source); nothing is changed silently.
 
 Usage: python pipeline/stage0_states.py            -> writes states/<ST>/ledger.csv and states/STAGE0_SUMMARY.md
@@ -16,7 +17,7 @@ from territory import not_mine, LABEL
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data/states"
 STATES = ["AZ", "NV", "UT", "ID", "OR", "WA"]
-COLS = ["site_id", "state", "site_name", "county", "city", "status", "reason", "is_customer", "lead_note",
+COLS = ["site_id", "state", "site_name", "county", "city", "status", "reason", "lead_note",
         "lmop_id", "epa_facility_id", "state_list_id", "state_list_name", "state_class", "lmop_status", "state_list_status",
         "ownership", "owner", "operator", "gccs_in_place", "lfg_wells", "waste_in_place_tons", "wip_year",
         "closure_year", "state_msw_tons", "state_total_tons", "lfg_projects", "lat", "lon", "sources", "match_note", "flags",
@@ -225,7 +226,7 @@ def main():
     cust = [c for c in csv.DictReader(open(ROOT / "config/customers.csv", encoding="utf-8")) if c["state"] in STATES]
     leads = {"AZ": {"glendale": "Lead: Glendale RFP 26-18 for LFG O&M (2026), ~82 gas wells and ~20 condensate sumps per RFP 21-01 (leads/out_of_state_leads.md)",
                     "los reales": "Lead: EPA Region 9 HOV letter for well EW71 (7/7/2026) (leads/out_of_state_leads.md)"}}
-    summary, today = [], datetime.date.today().isoformat()
+    summary, today, cmatch = [], datetime.date.today().isoformat(), []
     (ROOT / "states").mkdir(exist_ok=True)
     for ST in STATES:
         Ls = [L for L in lmop if L["State"] == ST]
@@ -253,12 +254,13 @@ def main():
             if L["Landfill ID"] in used: continue
             status, reason = lmop_rule(L)
             rows.append(build(ST, None, L, status, reason, "LMOP only" + ("" if lists[ST] else f" (no {ST} agency list available)")))
-        # flags, overrides, territory
+        # flags, overrides, territory (customer matches go to the local-only file, not the ledger)
         for r in rows:
             for c in cust:
                 ct = ctoks(c["site_name"])
                 if ct and ct <= (ctoks(r["site_name"]) | ctoks(r["state_list_name"])) and r["status"] != "EXCLUDED":
-                    r["is_customer"] = "Y"; r["flags"] = (r["flags"] + "; " if r["flags"] else "") + f"customer match: '{c['site_name']}' (please confirm)"
+                    cmatch.append(dict(state=ST, site_id=r["site_id"], site_name=r["site_name"], matched_to=c["site_name"],
+                                       note="matched by name - please confirm"))
             for k, msg in leads.get(ST, {}).items():
                 if k in r["site_name"].lower(): r["lead_note"] = msg
             for o in over.get(r["site_id"], []):
@@ -287,10 +289,13 @@ def main():
         assert all(v == 1 for v in ids.values()), [k for k, v in ids.items() if v > 1]
         assert all(r["status"] in ("ELIGIBLE", "UNRESOLVED", "EXCLUDED") for r in rows)
         assert all(r["status"] != "EXCLUDED" or r["reason"] for r in rows)
+        assert not any("custom" in str(v).lower() for r in rows for v in r.values()), f"{ST}: customer data in ledger"
         p.parent.mkdir(parents=True, exist_ok=True)
         with open(p, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, COLS); w.writeheader(); w.writerows(rows)
         summary.append((ST, rows, len(lists[ST]), len(Ls)))
+    with open(ROOT / "states/customer_matches_local.csv", "w", newline="", encoding="utf-8") as fh:  # git-ignored
+        w = csv.DictWriter(fh, ["state", "site_id", "site_name", "matched_to", "note"]); w.writeheader(); w.writerows(cmatch)
     write_summary(summary, today)
 
 
@@ -321,24 +326,24 @@ def build(ST, s, L, status, reason, note):
 def write_summary(summary, today):
     L = [f"# Draft site lists: AZ, NV, UT, ID, OR, WA (Stage 0) — {today}", "",
          "*Computed by `pipeline/stage0_states.py` from `data/states/` (sources in `data/states/SOURCES.md`). DRAFT: for David to confirm.*", "",
-         "| State | Agency list records | LMOP landfills | Ledger sites | Eligible | Unresolved (check) | Excluded | Customers |",
-         "|---|---|---|---|---|---|---|---|"]
+         "| State | Agency list records | LMOP landfills | Ledger sites | Eligible | Unresolved (check) | Excluded |",
+         "|---|---|---|---|---|---|---|"]
     tot = collections.Counter()
     for ST, rows, nl, nm in summary:
-        c = collections.Counter(r["status"] for r in rows); cu = sum(r["is_customer"] == "Y" for r in rows)
-        L.append(f"| {ST} | {nl or 'none available'} | {nm} | {len(rows)} | {c['ELIGIBLE']} | {c['UNRESOLVED']} | {c['EXCLUDED']} | {cu} |")
-        tot.update(c); tot["n"] += len(rows); tot["cu"] += cu
-    L.append(f"| **Total** | | | **{tot['n']}** | **{tot['ELIGIBLE']}** | **{tot['UNRESOLVED']}** | **{tot['EXCLUDED']}** | **{tot['cu']}** |")
+        c = collections.Counter(r["status"] for r in rows)
+        L.append(f"| {ST} | {nl or 'none available'} | {nm} | {len(rows)} | {c['ELIGIBLE']} | {c['UNRESOLVED']} | {c['EXCLUDED']} |")
+        tot.update(c); tot["n"] += len(rows)
+    L.append(f"| **Total** | | | **{tot['n']}** | **{tot['ELIGIBLE']}** | **{tot['UNRESOLVED']}** | **{tot['EXCLUDED']}** |")
     small = sum(1 for _, rows, _, _ in summary for r in rows if r["status"] == "ELIGIBLE" and not r["lmop_id"])
     L += ["", "## Largest sites in scope (by waste in place, EPA LMOP)", "",
-          "| State | Site | Status | Owner / operator | Waste in place (t) | GCCS | Customer |", "|---|---|---|---|---|---|---|"]
+          "| State | Site | Status | Owner / operator | Waste in place (t) | GCCS |", "|---|---|---|---|---|---|"]
     for ST, rows, nl, nm in summary:
         top = sorted((r for r in rows if r["status"] != "EXCLUDED" and r["waste_in_place_tons"]),
                      key=lambda r: -float(r["waste_in_place_tons"]))[:5]
         L += [f"| {ST} | {r['site_name']} | {r['status']} | {r['operator'] or r['owner'] or r['ownership']} | "
-              f"{float(r['waste_in_place_tons']):,.0f}{f' ({r[chr(119)+'ip_year']})' if r['wip_year'] else ''} | {r['gccs_in_place']} | {r['is_customer']} |" for r in top]
+              f"{float(r['waste_in_place_tons']):,.0f}{f' ({r[chr(119)+'ip_year']})' if r['wip_year'] else ''} | {r['gccs_in_place']} |" for r in top]
     L += ["", "## Decisions for David", "",
-          "1. **Customer matches:** confirm the matches flagged below (matched by name).",
+          "1. **Customer matches:** kept out of this repository; confirm them in `states/customer_matches_local.csv` (local only).",
           f"2. ~~Active MSW sites not in EPA LMOP ({small} sites)~~ DECIDED 2026-12-03: keep ELIGIBLE.",
           "3. **Utah closed sites of unknown class** (old town dumps not in LMOP) are excluded by rule. OK?",
           "4. **Other channel managers' sites** in these states, to add to `config/excluded_other_cm.txt`.",
@@ -349,7 +354,7 @@ def write_summary(summary, today):
         L += ["", f"## {ST}", "", "Exclusion reasons:", ""]
         for k, v in collections.Counter(re.sub(r"\(LMOP: .*?\)", "(LMOP)", r["reason"]) for r in rows if r["status"] == "EXCLUDED").most_common():
             L.append(f"- {v} × {k}")
-        flag = [r for r in rows if r["is_customer"] == "Y" or r["lead_note"] or "TIE" in r["match_note"] or "please confirm" in r["match_note"] or "check status" in r["reason"] or "override" in r["flags"]]
+        flag = [r for r in rows if r["lead_note"] or "TIE" in r["match_note"] or "please confirm" in r["match_note"] or "check status" in r["reason"] or "override" in r["flags"]]
         if flag:
             L += ["", "Flagged for David:", ""] + [f"- **{r['site_name']}** ({r['status']}): " + "; ".join(x for x in (r["flags"], r["lead_note"], r["match_note"] if ("TIE" in r["match_note"] or "please confirm" in r["match_note"]) else "", r["reason"] if "check status" in r["reason"] else "") if x) for r in flag]
     (ROOT / "states/STAGE0_SUMMARY.md").write_text("\n".join(L) + "\n", encoding="utf-8")
